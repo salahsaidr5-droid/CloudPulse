@@ -1,13 +1,16 @@
 # Cloud / DevOps / Cloud Security Writeups
 
-_Last updated: 2026-11-30 22:09 UTC · 134 posts from the last 30 days_
+_Last updated: 2026-11-30 22:14 UTC · 137 posts from the last 30 days_
 
 
 ## 2026-11-30
 
 - [Carry CapRover in Your Pocket](https://lazherrera.medium.com/carry-caprover-in-your-pocket-88a87dc32a30) · `docker`
+- [Your Biggest Customer Is Slowly Destroying Your SaaS Infrastructure](https://medium.com/prodrescue-business/your-biggest-customer-is-slowly-destroying-your-saas-infrastructure-0bcdd4e792ca) · `aws` `devops`
+- [Your Production System Has Been Corrupting Customer Data for Six Months. Nobody Noticed](https://medium.com/prodrescue-business/your-production-system-has-been-corrupting-customer-data-for-six-months-nobody-noticed-682105f823e4) · `devops`
 - [DevOps: Şirketlerin Daha Hızlı ve Daha Az Hatayla Çalışmasının Sırrı](https://medium.com/@alperend878/devops-%C5%9Firketlerin-daha-h%C4%B1zl%C4%B1-ve-daha-az-hatayla-%C3%A7al%C4%B1%C5%9Fmas%C4%B1n%C4%B1n-s%C4%B1rr%C4%B1-6bf77ce65358) · `ci-cd` `devops`
 - [Server-Sent Events in Laravel without tying up your PHP workers](https://medium.com/@arttecs/server-sent-events-in-laravel-without-tying-up-your-php-workers-c5bb5c047f20) · `kubernetes`
+- [Your agent has a keyring and a wallet now. Here’s the review checklist.](https://medium.com/@thomaseide/your-agent-has-a-keyring-and-a-wallet-now-heres-the-review-checklist-c0c5d4d7dffe) · `aws`
 - [Quiz: 3 Linux Questions Most Admins Get Wrong](https://s0sta.medium.com/quiz-3-linux-questions-most-admins-get-wrong-85bee7649a4e) · `devops`
 - [5 Troubleshooting Habits That Hide the Real Cause](https://s0sta.medium.com/5-troubleshooting-habits-that-hide-the-real-cause-45c3498c505f) · `devops`
 - [Know where logs go, and when they go away.](https://s0sta.medium.com/know-where-logs-go-and-when-they-go-away-bdf546780f57) · `devops`
