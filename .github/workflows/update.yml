@@ -23,7 +23,6 @@ jobs:
       - run: python fetch_feeds.py
         env:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
-          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}   # optional: owner, always subscribed
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
