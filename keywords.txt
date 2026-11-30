@@ -1,14 +1,23 @@
-kubernetes
-k8s
-docker
-terraform
+# One Medium tag per line. Lines starting with # are ignored.
+# Check each tag in the browser first: https://medium.com/feed/tag/<tag>
+
+# Cloud providers
 aws
 gcp
+google-cloud-platform
 azure
-linux
-devops
-ci/cd
-github actions
-security
+
+# Cloud security
+cloud-security
+aws-security
+devsecops
+cloud-pentesting
 iam
-cloud
+
+# DevOps
+devops
+kubernetes
+terraform
+docker
+ci-cd
+sre
