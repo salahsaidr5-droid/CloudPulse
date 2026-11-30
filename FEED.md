@@ -1,6 +1,6 @@
 # Cloud / DevOps / Cloud Security Writeups
 
-_Last updated: 2026-11-30 21:51 UTC · 132 posts from the last 30 days_
+_Last updated: 2026-11-30 21:54 UTC · 132 posts from the last 30 days_
 
 
 ## 2026-11-30
