@@ -1,10 +1,11 @@
 # Cloud / DevOps / Cloud Security Writeups
 
-_Last updated: 2026-11-30 22:05 UTC · 133 posts from the last 30 days_
+_Last updated: 2026-11-30 22:09 UTC · 134 posts from the last 30 days_
 
 
 ## 2026-11-30
 
+- [Carry CapRover in Your Pocket](https://lazherrera.medium.com/carry-caprover-in-your-pocket-88a87dc32a30) · `docker`
 - [DevOps: Şirketlerin Daha Hızlı ve Daha Az Hatayla Çalışmasının Sırrı](https://medium.com/@alperend878/devops-%C5%9Firketlerin-daha-h%C4%B1zl%C4%B1-ve-daha-az-hatayla-%C3%A7al%C4%B1%C5%9Fmas%C4%B1n%C4%B1n-s%C4%B1rr%C4%B1-6bf77ce65358) · `ci-cd` `devops`
 - [Server-Sent Events in Laravel without tying up your PHP workers](https://medium.com/@arttecs/server-sent-events-in-laravel-without-tying-up-your-php-workers-c5bb5c047f20) · `kubernetes`
 - [Quiz: 3 Linux Questions Most Admins Get Wrong](https://s0sta.medium.com/quiz-3-linux-questions-most-admins-get-wrong-85bee7649a4e) · `devops`
