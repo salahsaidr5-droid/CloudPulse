@@ -1,6 +1,6 @@
 # Cloud / DevOps / Cloud Security Writeups
 
-_Last updated: 2026-11-30 22:26 UTC · 124 posts from the last 30 days_
+_Last updated: 2026-11-30 22:31 UTC · 123 posts from the last 30 days_
 
 
 ## 2026-11-30
@@ -23,7 +23,6 @@ _Last updated: 2026-11-30 22:26 UTC · 124 posts from the last 30 days_
 - [Docker Agent: Build AI Agents with a Single YAML File](https://medium.com/@leocrispindev/docker-agent-build-ai-agents-with-a-single-yaml-file-78cf0bcd3b4d) · `docker`
 - [Claude Code “Don’t Ask Again” Secrets: Find Them, Then Block Them](https://medium.com/@mehdigolzari.official/claude-code-dont-ask-again-secrets-ca4aaa622663) · `devops`
 - [How to deploy and secure a web server on AWS: a hands-on tutorial](https://techwriterb.medium.com/how-to-deploy-and-secure-a-web-server-on-aws-a-hands-on-tutorial-393e2b91efaf) · `aws` `devops`
-- [Deploying a Web Application Firewall That Actually Blocks: Placement, Sizing and a Pilot](https://medium.com/@kazemmortazavi/deploying-a-web-application-firewall-that-actually-blocks-placement-sizing-and-a-pilot-575d04539bb1) · `devops`
 - [Score Your Portfolio: Which Apps Move to AWS First?](https://medium.com/@galaanomar/score-your-portfolio-which-apps-move-to-aws-first-5b447c6eabf7) · `aws`
 - [The questions I’m taking into re:Invent](https://tebs85.medium.com/the-questions-im-taking-into-re-invent-ccfccef8125f) · `aws`
 - [ECS Fargate Production Architecture on AWS](https://medium.com/@vaikuntaraojagalingi/ecs-fargate-production-architecture-on-aws-eac509c4477e) · `aws`
