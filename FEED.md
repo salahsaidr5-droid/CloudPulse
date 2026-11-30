@@ -1,10 +1,11 @@
 # Cloud / DevOps / Cloud Security Writeups
 
-_Last updated: 2026-11-30 22:21 UTC · 123 posts from the last 30 days_
+_Last updated: 2026-11-30 22:26 UTC · 124 posts from the last 30 days_
 
 
 ## 2026-11-30
 
+- [Your Company Promised Zero Data Loss. Your Disaster Recovery Architecture Cannot Deliver It](https://medium.com/prodrescue-business/your-company-promised-zero-data-loss-your-disaster-recovery-architecture-cannot-deliver-it-f9b6977712ad) · `devops`
 - [Carry CapRover in Your Pocket](https://lazherrera.medium.com/carry-caprover-in-your-pocket-88a87dc32a30) · `docker`
 - [Your Biggest Customer Is Slowly Destroying Your SaaS Infrastructure](https://medium.com/prodrescue-business/your-biggest-customer-is-slowly-destroying-your-saas-infrastructure-0bcdd4e792ca) · `aws` `devops`
 - [Your Production System Has Been Corrupting Customer Data for Six Months. Nobody Noticed](https://medium.com/prodrescue-business/your-production-system-has-been-corrupting-customer-data-for-six-months-nobody-noticed-682105f823e4) · `devops`
