@@ -278,11 +278,6 @@ def main():
 
     added = sync_subscribers(token, subs)
 
-    # owner (optional secret) is always subscribed
-    owner = os.environ.get("TG_CHAT_ID", "").strip()
-    if owner.lstrip("-").isdigit() and int(owner) not in subs["chats"]:
-        subs["chats"].append(int(owner))
-
     # 1) new subscribers get what was published in the last FRESH_HOURS
     backlog = recent_items(db, kws)
     if added and backlog:
