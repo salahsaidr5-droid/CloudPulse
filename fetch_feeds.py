@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pull Medium tag RSS feeds, keep the last N days, render README.md."""
+"""Pull Medium tag RSS feeds, keep the last N days, render FEED.md, notify Telegram grouped by tag."""
 import html
 import json
 import os
@@ -17,8 +17,9 @@ DB = ROOT / "data" / "posts.json"
 OUT = ROOT / "FEED.md"
 KEYWORDS = ROOT / "keywords.txt"   # optional: one keyword per line, empty = send everything
 KEEP_DAYS = 30
-MAX_NOTIFY = 15
+MAX_NOTIFY = 30
 FRESH_HOURS = 48
+TG_LIMIT = 3800                    # Telegram max is 4096, keep a safety margin
 UA = "Mozilla/5.0 (compatible; cloud-writeups-feed/1.0)"
 
 
@@ -60,29 +61,62 @@ def load_keywords():
     ]
 
 
-def notify(items):
-    """Send one Telegram digest message. Skipped if secrets are not set."""
+def group_by_tag(items, tag_order):
+    """items: list of (title, link, tags). Each post appears ONCE, under its first matching tag
+    (by feeds.txt order). Other tags are shown next to the title."""
+    rank = {t: i for i, t in enumerate(tag_order)}
+    groups = {}
+    for title, link, tags in items:
+        tags = sorted(tags, key=lambda t: rank.get(t, 999))
+        groups.setdefault(tags[0], []).append((title, link, tags[1:]))
+    return sorted(groups.items(), key=lambda kv: rank.get(kv[0], 999))
+
+
+def build_messages(items, tag_order):
+    """Return a list of Telegram HTML messages (split if too long)."""
+    items = items[:MAX_NOTIFY]
+    header = f"<b>CloudPulse: {len(items)} new</b>"
+    blocks = []
+    for tag, posts in group_by_tag(items, tag_order):
+        lines = [f"\U0001F4C2 <b>{html.escape(tag.upper())}</b> ({len(posts)})"]
+        for title, link, others in posts:
+            extra = f" <i>· {html.escape(', '.join(others))}</i>" if others else ""
+            lines.append(f'• <a href="{html.escape(link)}">{html.escape(title[:110])}</a>{extra}')
+        blocks.append("\n".join(lines))
+
+    messages, current = [], header
+    for block in blocks:
+        if len(current) + len(block) + 2 > TG_LIMIT:
+            messages.append(current)
+            current = block
+        else:
+            current += "\n\n" + block
+    messages.append(current)
+    return messages
+
+
+def notify(items, tag_order):
+    """Send Telegram digest grouped by tag. Skipped if secrets are not set."""
     token = os.environ.get("TG_BOT_TOKEN")
     chat = os.environ.get("TG_CHAT_ID")
     if not (token and chat and items):
         return
-    lines = [f"<b>CloudPulse: {len(items)} new</b>", ""]
-    for title, link in items[:MAX_NOTIFY]:
-        lines.append(f'• <a href="{html.escape(link)}">{html.escape(title[:110])}</a>')
-    data = urllib.parse.urlencode({
-        "chat_id": chat,
-        "text": "\n".join(lines),
-        "parse_mode": "HTML",
-        "disable_web_page_preview": "true",
-    }).encode()
-    try:
-        urllib.request.urlopen(
-            urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=data),
-            timeout=30,
-        )
-        print(f"telegram: sent {min(len(items), MAX_NOTIFY)} items")
-    except Exception as e:
-        print(f"telegram FAIL: {e}")
+    for text in build_messages(items, tag_order):
+        data = urllib.parse.urlencode({
+            "chat_id": chat,
+            "text": text,
+            "parse_mode": "HTML",
+            "disable_web_page_preview": "true",
+        }).encode()
+        try:
+            urllib.request.urlopen(
+                urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=data),
+                timeout=30,
+            )
+            print("telegram: message sent")
+        except Exception as e:
+            print(f"telegram FAIL: {e}")
+        time.sleep(1)
 
 
 def esc(s: str) -> str:
@@ -113,9 +147,10 @@ def main():
     db = json.loads(DB.read_text()) if DB.exists() else {}
     first_run = not db
     fresh_after = datetime.now(timezone.utc) - timedelta(hours=FRESH_HOURS)
-    new_items = {}
+    new_items = {}          # link -> title
+    tag_order = load_tags()
 
-    for tag in load_tags():
+    for tag in tag_order:
         url = f"https://medium.com/feed/tag/{tag}"
         try:
             for title, link, dt in parse(fetch(url)):
@@ -139,13 +174,15 @@ def main():
     OUT.write_text(render(db))
     print(f"{len(db)} posts written to {OUT.name}")
 
+    # Tags are read from db AFTER the loop, so a post that appears in several tags
+    # carries all of them.
     kws = load_keywords()
     to_send = [
-        (t, l) for l, t in new_items.items()
-        if not kws or any(k in t.lower() for k in kws)
+        (t, l, db[l]["tags"]) for l, t in new_items.items()
+        if l in db and (not kws or any(k in t.lower() for k in kws))
     ]
     if not first_run:
-        notify(to_send)
+        notify(to_send, tag_order)
 
 
 if __name__ == "__main__":
