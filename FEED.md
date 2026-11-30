@@ -1,10 +1,11 @@
 # Cloud / DevOps / Cloud Security Writeups
 
-_Last updated: 2026-11-30 21:43 UTC · 131 posts from the last 30 days_
+_Last updated: 2026-11-30 21:51 UTC · 132 posts from the last 30 days_
 
 
 ## 2026-11-30
 
+- [Server-Sent Events in Laravel without tying up your PHP workers](https://medium.com/@arttecs/server-sent-events-in-laravel-without-tying-up-your-php-workers-c5bb5c047f20) · `kubernetes`
 - [Quiz: 3 Linux Questions Most Admins Get Wrong](https://s0sta.medium.com/quiz-3-linux-questions-most-admins-get-wrong-85bee7649a4e) · `devops`
 - [5 Troubleshooting Habits That Hide the Real Cause](https://s0sta.medium.com/5-troubleshooting-habits-that-hide-the-real-cause-45c3498c505f) · `devops`
 - [Know where logs go, and when they go away.](https://s0sta.medium.com/know-where-logs-go-and-when-they-go-away-bdf546780f57) · `devops`
