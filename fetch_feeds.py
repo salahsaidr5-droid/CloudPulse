@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Pull Medium tag RSS feeds, keep the last N days, render README.md."""
+import html
 import json
+import os
 import time
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -12,7 +15,10 @@ ROOT = Path(__file__).parent
 FEEDS = ROOT / "feeds.txt"
 DB = ROOT / "data" / "posts.json"
 OUT = ROOT / "FEED.md"
+KEYWORDS = ROOT / "keywords.txt"   # optional: one keyword per line, empty = send everything
 KEEP_DAYS = 30
+MAX_NOTIFY = 15
+FRESH_HOURS = 48
 UA = "Mozilla/5.0 (compatible; cloud-writeups-feed/1.0)"
 
 
@@ -44,6 +50,41 @@ def load_tags():
     ]
 
 
+def load_keywords():
+    if not KEYWORDS.exists():
+        return []
+    return [
+        l.strip().lower()
+        for l in KEYWORDS.read_text().splitlines()
+        if l.strip() and not l.strip().startswith("#")
+    ]
+
+
+def notify(items):
+    """Send one Telegram digest message. Skipped if secrets are not set."""
+    token = os.environ.get("TG_BOT_TOKEN")
+    chat = os.environ.get("TG_CHAT_ID")
+    if not (token and chat and items):
+        return
+    lines = [f"<b>CloudPulse: {len(items)} new</b>", ""]
+    for title, link in items[:MAX_NOTIFY]:
+        lines.append(f'• <a href="{html.escape(link)}">{html.escape(title[:110])}</a>')
+    data = urllib.parse.urlencode({
+        "chat_id": chat,
+        "text": "\n".join(lines),
+        "parse_mode": "HTML",
+        "disable_web_page_preview": "true",
+    }).encode()
+    try:
+        urllib.request.urlopen(
+            urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=data),
+            timeout=30,
+        )
+        print(f"telegram: sent {min(len(items), MAX_NOTIFY)} items")
+    except Exception as e:
+        print(f"telegram FAIL: {e}")
+
+
 def esc(s: str) -> str:
     return s.replace("[", "(").replace("]", ")").replace("|", "/")
 
@@ -70,11 +111,16 @@ def render(db: dict) -> str:
 
 def main():
     db = json.loads(DB.read_text()) if DB.exists() else {}
+    first_run = not db
+    fresh_after = datetime.now(timezone.utc) - timedelta(hours=FRESH_HOURS)
+    new_items = {}
 
     for tag in load_tags():
         url = f"https://medium.com/feed/tag/{tag}"
         try:
             for title, link, dt in parse(fetch(url)):
+                if link not in db and dt >= fresh_after:
+                    new_items[link] = title
                 entry = db.setdefault(
                     link, {"title": title, "date": dt.isoformat(), "tags": []}
                 )
@@ -92,6 +138,14 @@ def main():
     DB.write_text(json.dumps(db, indent=1, ensure_ascii=False))
     OUT.write_text(render(db))
     print(f"{len(db)} posts written to {OUT.name}")
+
+    kws = load_keywords()
+    to_send = [
+        (t, l) for l, t in new_items.items()
+        if not kws or any(k in t.lower() for k in kws)
+    ]
+    if not first_run:
+        notify(to_send)
 
 
 if __name__ == "__main__":
