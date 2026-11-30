@@ -43,6 +43,12 @@ def parse(xml_bytes: bytes):
         yield title, link, dt
 
 
+def is_english(title: str) -> bool:
+    """Reject titles containing non-ASCII letters (Turkish, Arabic, Cyrillic, accents...).
+    Typographic punctuation (’ “ ” — emoji) is allowed."""
+    return not any(c.isalpha() and ord(c) > 127 for c in title)
+
+
 def load_tags():
     return [
         l.strip()
@@ -154,6 +160,8 @@ def main():
         url = f"https://medium.com/feed/tag/{tag}"
         try:
             for title, link, dt in parse(fetch(url)):
+                if not is_english(title):
+                    continue
                 if link not in db and dt >= fresh_after:
                     new_items[link] = title
                 entry = db.setdefault(
