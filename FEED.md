@@ -1,11 +1,15 @@
 # Cloud / DevOps / Cloud Security Writeups
 
-_Last updated: 2026-11-30 21:02 UTC · 127 posts from the last 30 days_
+_Last updated: 2026-11-30 21:43 UTC · 131 posts from the last 30 days_
 
 
 ## 2026-11-30
 
+- [Quiz: 3 Linux Questions Most Admins Get Wrong](https://s0sta.medium.com/quiz-3-linux-questions-most-admins-get-wrong-85bee7649a4e) · `devops`
+- [5 Troubleshooting Habits That Hide the Real Cause](https://s0sta.medium.com/5-troubleshooting-habits-that-hide-the-real-cause-45c3498c505f) · `devops`
+- [Know where logs go, and when they go away.](https://s0sta.medium.com/know-where-logs-go-and-when-they-go-away-bdf546780f57) · `devops`
 - [Un GPU ne s’arrête pas quand le calcul s’arrête : ce que j’ai mesuré sur une A10](https://medium.com/@iacker/un-gpu-ne-sarr%C3%AAte-pas-quand-le-calcul-s-arr%C3%AAte-ce-que-j-ai-mesur%C3%A9-sur-une-a10-80d462ff8d73) · `kubernetes`
+- [On the way to autonomous coding agents with Docker Sandboxes (part 2)](https://medium.com/@aschetinin/on-the-way-to-autonomous-coding-agents-with-docker-sandboxes-part-2-0693256d7b58) · `docker`
 - [What Does a Platform Engineer Even Do?](https://valentevidal.medium.com/what-does-a-platform-engineer-even-do-1e962c415e9b) · `devops`
 - [庫存扣了，訂單卻不見了 — — 當每個服務都有自己的資料庫](https://medium.com/@razycano/%E5%BA%AB%E5%AD%98%E6%89%A3%E4%BA%86-%E8%A8%82%E5%96%AE%E5%8D%BB%E4%B8%8D%E8%A6%8B%E4%BA%86-%E7%95%B6%E6%AF%8F%E5%80%8B%E6%9C%8D%E5%8B%99%E9%83%BD%E6%9C%89%E8%87%AA%E5%B7%B1%E7%9A%84%E8%B3%87%E6%96%99%E5%BA%AB-425f22b014b1) · `aws`
 - [What CQRS on AWS looks like](https://medium.com/@rmliantsoa/what-cqrs-on-aws-looks-like-ad68d6936709) · `aws`
