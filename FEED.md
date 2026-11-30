@@ -1,6 +1,6 @@
 # Cloud / DevOps / Cloud Security Writeups
 
-_Last updated: 2026-11-30 22:19 UTC · 137 posts from the last 30 days_
+_Last updated: 2026-11-30 22:21 UTC · 123 posts from the last 30 days_
 
 
 ## 2026-11-30
@@ -8,36 +8,27 @@ _Last updated: 2026-11-30 22:19 UTC · 137 posts from the last 30 days_
 - [Carry CapRover in Your Pocket](https://lazherrera.medium.com/carry-caprover-in-your-pocket-88a87dc32a30) · `docker`
 - [Your Biggest Customer Is Slowly Destroying Your SaaS Infrastructure](https://medium.com/prodrescue-business/your-biggest-customer-is-slowly-destroying-your-saas-infrastructure-0bcdd4e792ca) · `aws` `devops`
 - [Your Production System Has Been Corrupting Customer Data for Six Months. Nobody Noticed](https://medium.com/prodrescue-business/your-production-system-has-been-corrupting-customer-data-for-six-months-nobody-noticed-682105f823e4) · `devops`
-- [DevOps: Şirketlerin Daha Hızlı ve Daha Az Hatayla Çalışmasının Sırrı](https://medium.com/@alperend878/devops-%C5%9Firketlerin-daha-h%C4%B1zl%C4%B1-ve-daha-az-hatayla-%C3%A7al%C4%B1%C5%9Fmas%C4%B1n%C4%B1n-s%C4%B1rr%C4%B1-6bf77ce65358) · `ci-cd` `devops`
 - [Server-Sent Events in Laravel without tying up your PHP workers](https://medium.com/@arttecs/server-sent-events-in-laravel-without-tying-up-your-php-workers-c5bb5c047f20) · `kubernetes`
 - [Your agent has a keyring and a wallet now. Here’s the review checklist.](https://medium.com/@thomaseide/your-agent-has-a-keyring-and-a-wallet-now-heres-the-review-checklist-c0c5d4d7dffe) · `aws`
 - [Quiz: 3 Linux Questions Most Admins Get Wrong](https://s0sta.medium.com/quiz-3-linux-questions-most-admins-get-wrong-85bee7649a4e) · `devops`
 - [5 Troubleshooting Habits That Hide the Real Cause](https://s0sta.medium.com/5-troubleshooting-habits-that-hide-the-real-cause-45c3498c505f) · `devops`
 - [Know where logs go, and when they go away.](https://s0sta.medium.com/know-where-logs-go-and-when-they-go-away-bdf546780f57) · `devops`
-- [Un GPU ne s’arrête pas quand le calcul s’arrête : ce que j’ai mesuré sur une A10](https://medium.com/@iacker/un-gpu-ne-sarr%C3%AAte-pas-quand-le-calcul-s-arr%C3%AAte-ce-que-j-ai-mesur%C3%A9-sur-une-a10-80d462ff8d73) · `kubernetes`
 - [On the way to autonomous coding agents with Docker Sandboxes (part 2)](https://medium.com/@aschetinin/on-the-way-to-autonomous-coding-agents-with-docker-sandboxes-part-2-0693256d7b58) · `docker`
 - [What Does a Platform Engineer Even Do?](https://valentevidal.medium.com/what-does-a-platform-engineer-even-do-1e962c415e9b) · `devops`
-- [庫存扣了，訂單卻不見了 — — 當每個服務都有自己的資料庫](https://medium.com/@razycano/%E5%BA%AB%E5%AD%98%E6%89%A3%E4%BA%86-%E8%A8%82%E5%96%AE%E5%8D%BB%E4%B8%8D%E8%A6%8B%E4%BA%86-%E7%95%B6%E6%AF%8F%E5%80%8B%E6%9C%8D%E5%8B%99%E9%83%BD%E6%9C%89%E8%87%AA%E5%B7%B1%E7%9A%84%E8%B3%87%E6%96%99%E5%BA%AB-425f22b014b1) · `aws`
 - [What CQRS on AWS looks like](https://medium.com/@rmliantsoa/what-cqrs-on-aws-looks-like-ad68d6936709) · `aws`
 - [Every Public IP Is a Line on Your Bill and a Door to Your Network](https://awstip.com/every-public-ip-is-a-line-on-your-bill-and-a-door-to-your-network-d3433ab92ada) · `aws` `cloud-security`
-- [On the way to autonomous coding agents with Docker Sandboxes (1 of 2)](https://medium.com/@aschetinin/on-the-way-to-autonomous-coding-agents-with-docker-sandboxes-1-of-2-99e4691f8e2b) · `docker`
+- [On the way to autonomous coding agents with Docker Sandboxes (part 1)](https://medium.com/@aschetinin/on-the-way-to-autonomous-coding-agents-with-docker-sandboxes-1-of-2-99e4691f8e2b) · `docker`
 - [What a circuit breaker on AWS looks like](https://medium.com/@rmliantsoa/what-a-circuit-breaker-on-aws-looks-like-bbd5ced1b5bf) · `aws`
 - [Docker Agent: Build AI Agents with a Single YAML File](https://medium.com/@leocrispindev/docker-agent-build-ai-agents-with-a-single-yaml-file-78cf0bcd3b4d) · `docker`
 - [Claude Code “Don’t Ask Again” Secrets: Find Them, Then Block Them](https://medium.com/@mehdigolzari.official/claude-code-dont-ask-again-secrets-ca4aaa622663) · `devops`
 - [How to deploy and secure a web server on AWS: a hands-on tutorial](https://techwriterb.medium.com/how-to-deploy-and-secure-a-web-server-on-aws-a-hands-on-tutorial-393e2b91efaf) · `aws` `devops`
 - [Deploying a Web Application Firewall That Actually Blocks: Placement, Sizing and a Pilot](https://medium.com/@kazemmortazavi/deploying-a-web-application-firewall-that-actually-blocks-placement-sizing-and-a-pilot-575d04539bb1) · `devops`
 - [Score Your Portfolio: Which Apps Move to AWS First?](https://medium.com/@galaanomar/score-your-portfolio-which-apps-move-to-aws-first-5b447c6eabf7) · `aws`
-- [Como construir un sólido proceso de pruebas en la era del desarrollo de Ia agente](https://medium.com/@fabio.concha/como-construir-un-s%C3%B3lido-proceso-de-pruebas-en-la-era-del-desarrollo-de-ia-agente-2ddbe18a825e) · `devops`
 - [The questions I’m taking into re:Invent](https://tebs85.medium.com/the-questions-im-taking-into-re-invent-ccfccef8125f) · `aws`
-- [Five Bugs, One Chain: How GeoServer’s Small Mistakes Added Up to Exploited Unauthenticated RCE…](https://sagarvd01.medium.com/five-bugs-one-chain-how-geoservers-small-mistakes-added-up-to-exploited-unauthenticated-rce-1ebf4d0d782c) · `devops`
-- [Kubernetes Eğitim Notları: Bir Sayfalık Karalamadan Production Mimarisine](https://medium.com/@emreozgoz/kubernetes-e%C4%9Fitim-notlar%C4%B1-bir-sayfal%C4%B1k-karalamadan-production-mimarisine-74dd1e5c4bb0) · `devops` `kubernetes`
 - [ECS Fargate Production Architecture on AWS](https://medium.com/@vaikuntaraojagalingi/ecs-fargate-production-architecture-on-aws-eac509c4477e) · `aws`
-- [ALB vs. NLB vs. CloudFront: Where Should Your Incoming Traffic Land First?](https://medium.com/@sinemayk/alb-vs-nlb-vs-cloudfront-where-should-your-incoming-traffic-land-first-b8029535f3f8) · `aws` `devops`
 - [License Management, Security Attributes, and User Provisioning in Microsoft Entra ID](https://medium.com/@Kwindisch/license-management-security-attributes-and-user-provisioning-in-microsoft-entra-id-3623ec680a24) · `iam`
-- [Custom-Metric-Based Auto Scaling Architecture on AWS](https://medium.com/@vaikuntaraojagalingi/custom-metric-based-auto-scaling-architecture-on-aws-040facf49e2a) · `aws`
 - [Dataproc & Managed Service for Apache Spark in GCP: Explained in 3 Levels](https://medium.com/@okanyenigun/dataproc-managed-service-for-apache-spark-in-gcp-explained-in-3-levels-fdda0f402002) · `google-cloud-platform`
-- [tofu validate passed, tofu plan found three bugs: OpenTofu traps from one week](https://medium.com/@eftech93/tofu-validate-passed-tofu-plan-found-three-bugs-opentofu-traps-from-one-week-ecfdd98d9510) · `devops`
-- [From kubectl to K9s: Transforming Kubernetes Operations for DevOps, SRE and Platform Engineers](https://medium.com/@kdeepak99/from-kubectl-to-k9s-transforming-kubernetes-operations-for-devops-sre-and-platform-engineers-7d883946a86d) · `devops` `kubernetes` `sre`
+- [From kubectl to K9s: Transforming Kubernetes Operations for DevOps, SRE and Platform Engineers](https://medium.com/@kdeepak99/from-kubectl-to-k9s-transforming-kubernetes-operations-for-devops-sre-and-platform-engineers-7d883946a86d) · `kubernetes` `sre`
 - [SQL Server to BigQuery: Four Routes, and the Question That Picks Between Them](https://medium.com/@shubham_7842/sql-server-to-bigquery-four-routes-and-the-question-that-picks-between-them-a30b1a15034b) · `google-cloud-platform`
 - [Enterprise Network Security and VPC Flow Logs Architecture](https://medium.com/@vaikuntaraojagalingi/enterprise-network-security-and-vpc-flow-logs-architecture-32bb56de5c24) · `cloud-security` `devsecops`
 - [OpenAI on Google Cloud: The “One Cloud, One Model” Myth Is Officially Dead](https://medium.com/@asametdurann/openai-on-google-cloud-the-one-cloud-one-model-myth-is-officially-dead-1c4546d4e673) · `google-cloud-platform`
@@ -62,7 +53,6 @@ _Last updated: 2026-11-30 22:19 UTC · 137 posts from the last 30 days_
 - [DevOps Concepts 22/25 — Kubernetes pod.yaml Breakdown: Understanding Every Important Field](https://medium.com/@anubhavbhatt/devops-concepts-22-25-kubernetes-pod-yaml-breakdown-understanding-every-important-field-99766d13ef59) · `kubernetes`
 - [Before You Give an AI Agent Production Access, Build Its Kill-Switch (A 5-Part Guardrail Blueprint)](https://grain.saltindex.com/before-you-give-an-ai-agent-production-access-build-its-kill-switch-a-5-part-guardrail-blueprint-efc8002c4597) · `devsecops`
 - [Your First Cloud Resource with Terraform: S3 & EC2 Hands-on (Part 2/3)](https://medium.com/@florishdevbkk/your-first-cloud-resource-with-terraform-s3-ec2-hands-on-part-2-83c884e8166e) · `terraform`
-- [Argo CD Promotion by Pull Request: Build Once, Roll Back by PR (Part 3)](https://medium.com/@mendel.sabb27/argo-cd-promotion-by-pull-request-build-once-roll-back-by-pr-part-3-d2198630a95f) · `kubernetes`
 - [When Paris Goes Dark: A Controlled Cross-Region DR Workflow for Amazon EFS, Driven by One Terraform…](https://medium.com/@dskcloudsolutions/when-paris-goes-dark-a-controlled-cross-region-dr-workflow-for-amazon-efs-driven-by-one-terraform-be762967e003) · `terraform`
 - [sandboxing your ai agent — from first principles / Part 3](https://medium.com/@SinghDevHub/sandboxing-your-ai-agent-from-first-principles-part-3-a4ae625dd793) · `docker`
 - [Docker Compose 5.6: Up Doesn’t Mean the Job Ran](https://ntrongtin11702.medium.com/docker-compose-5-6-up-doesnt-mean-the-job-ran-c234063a32e1) · `docker`
@@ -77,11 +67,9 @@ _Last updated: 2026-11-30 22:19 UTC · 137 posts from the last 30 days_
 - [How to Build an AWS VPC With Terraform: Subnets, NAT and Bastion](https://mohanedmoh.medium.com/how-to-build-an-aws-vpc-with-terraform-subnets-nat-and-bastion-487e051bc9d6) · `terraform`
 - [Beyond the IDE: Installing & Running Google Cloud Data Agent Kit in the Antigravity App](https://medium.com/google-cloud/beyond-the-ide-installing-running-google-cloud-data-agent-kit-in-the-antigravity-app-c526b1aede32) · `google-cloud-platform`
 - [From docker compose to AWS: Deploying My First Full-Stack App (Part 1)](https://medium.com/@egbejesam/from-docker-compose-to-aws-deploying-my-first-full-stack-app-part-1-a097833f408d) · `docker`
-- [Docker Troubleshooting on Linux: 15 Commands to Fix Container, Networking and Storage Problems](https://medium.com/@harristarstech/docker-troubleshooting-on-linux-15-commands-to-fix-container-networking-and-storage-problems-734f04c9fa58) · `docker`
 - [AWS IAM Least Privilege Without Breaking Production](https://medium.com/@IAMUnderFire/aws-iam-least-privilege-without-breaking-production-ab040db9b62a) · `cloud-security`
 - [Encryption Isn’t Enough: Who Holds the Authority to Decrypt?](https://medium.com/@raymonepping/encryption-isnt-enough-who-holds-the-authority-to-decrypt-cdaf3038d977) · `devsecops`
 - [MuleSoft vs Azure API Management (APIM) POC Checklist & Comparison (2026)](https://medium.com/@niranjanpotter1997/mulesoft-vs-azure-api-management-apim-poc-checklist-comparison-2026-b55fb35e3db9) · `azure`
-- [How to Install Wazuh with Docker Compose](https://medium.com/@julen.sistemas/how-to-install-wazuh-with-docker-compose-e9475476b6c4) · `docker`
 - [Killing the VPN with Google Workspace and GCP](https://nicholas-parks.medium.com/killing-the-vpn-with-google-workspace-and-gcp-08ab9ed25265) · `cloud-security`
 - [Architecting a Multi-Cloud SOC from Scratch: How I Built an Enterprise Detection Pipeline Across…](https://medium.com/@davidace200/architecting-a-multi-cloud-soc-from-scratch-how-i-built-an-enterprise-detection-pipeline-across-fedd7bc311da) · `cloud-security`
 - [They Got Inside 1Password. The Vaults Stayed Shut.](https://medium.com/@nicholas.lorizio/they-got-inside-1password-the-vaults-stayed-shut-1fd82ae5e015) · `devsecops`
@@ -153,15 +141,10 @@ _Last updated: 2026-11-30 22:19 UTC · 137 posts from the last 30 days_
 
 - [Kubernetes Is Only One Piece of the DevOps Puzzle](https://medium.com/@mannchandarana/kubernetes-is-only-one-piece-of-the-devops-puzzle-e9df2cc1679f) · `ci-cd`
 - [Kubernetes Is Only One Piece: Persistent Data, Deploying on AWS EKS and the DevOps Toolchain Around…](https://medium.com/@mannchandarana/kubernetes-is-only-one-piece-persistent-data-deploying-on-aws-eks-and-the-devops-toolchain-around-98fabc940a54) · `ci-cd`
-- [GitHub Actions from zero: workflows, jobs, steps and triggers](https://fenaravindhan.medium.com/github-actions-from-zero-workflows-jobs-steps-and-triggers-895eb0dbd157) · `ci-cd`
 
 ## 2026-11-22
 
 - [Architecture Essentials — Securing Your AWS Application (A Design Review Guide for Teams)](https://medium.com/@sandeepsharmaster/architecture-essentials-securing-your-aws-application-a-design-review-guide-for-teams-72ea1962395f) · `aws-security`
-
-## 2026-11-13
-
-- [Nestlé — Unauthenticated Access to AWS QuickSight BI Dashboard](https://medium.com/@zabedullahpoyel/nestl%C3%A9-unauthenticated-access-to-aws-quicksight-bi-dashboard-726111f8dd49) · `aws-security`
 
 ## 2026-11-10
 
