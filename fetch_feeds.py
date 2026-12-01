@@ -234,21 +234,40 @@ def build_messages(items, name_order, label="new"):
     return messages
 
 
-def deliver(token, chats, messages):
-    """Send messages to every chat. Returns (chats that blocked the bot, messages sent OK)."""
+def deliver(token, chats, db, candidates, name_order):
+    """Send each subscriber ONLY the posts they have not received yet.
+    Delivery is tracked per subscriber in db[link]["sent_to"], so one failing
+    subscriber never affects the others. db is saved after every subscriber.
+    candidates: (title, link, tags, cat). Returns (blocked chats, messages sent OK)."""
     blocked = []
     sent = failed = 0
+    cache = {}      # same pending set -> same messages, build once
     for cid in chats:
+        key = str(cid)
+        pending = [c for c in candidates if key not in db[c[1]].setdefault("sent_to", [])]
+        if not pending:
+            continue
+        ck = tuple(c[1] for c in pending)
+        if ck not in cache:
+            cache[ck] = build_messages(pending, name_order)
+        messages = cache[ck]
+        ok_all = True
         for text in messages:
             res = tg_send(token, cid, text)
             if res == "ok":
                 sent += 1
             else:
                 failed += 1
+                ok_all = False
             if res == "blocked":
                 blocked.append(cid)
                 break
             time.sleep(0.5)
+        if ok_all:
+            # build_messages() caps at MAX_NOTIFY posts: only those were really sent
+            for _, l, _, _ in pending[:MAX_NOTIFY]:
+                db[l]["sent_to"].append(key)
+        DB.write_text(json.dumps(db, indent=1, ensure_ascii=False))   # persist progress
     log(f"telegram: sent={sent} failed={failed} blocked={len(blocked)}")
     return blocked, sent
 
@@ -309,7 +328,7 @@ def main():
                 # "sent": False = still waiting to be delivered (retried on later runs)
                 entry = db.setdefault(
                     link, {"title": title, "date": dt.isoformat(), "tags": [], "cat": src["cat"],
-                           "sent": first_run or dt < fresh_after}
+                           "sent": first_run or dt < fresh_after, "sent_to": []}
                 )
                 if src["name"] not in entry["tags"]:
                     entry["tags"].append(src["name"])
@@ -376,11 +395,13 @@ def main():
         DB.write_text(json.dumps(db, indent=1, ensure_ascii=False))
         return
 
-    blocked, sent = deliver(token, chats, build_messages(to_send, name_order))
-    if sent:
-        for _, l, _, _ in to_send:
+    blocked, sent = deliver(token, chats, db, to_send, name_order)
+    # A post is finished once every subscriber that is still active has it.
+    active = {str(c) for c in chats} - {str(b) for b in blocked}
+    for _, l, _, _ in to_send:
+        if active <= set(db[l].get("sent_to", [])):
             db[l]["sent"] = True
-    else:
+    if not sent:
         log("nothing delivered: posts stay pending and will be retried next run")
     DB.write_text(json.dumps(db, indent=1, ensure_ascii=False))
     if blocked:
