@@ -26,6 +26,7 @@ jobs:
           WORKER_URL: ${{ secrets.WORKER_URL }}
           API_KEY: ${{ secrets.API_KEY }}
       - name: Commit changes
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
