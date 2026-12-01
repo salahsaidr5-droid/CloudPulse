@@ -25,7 +25,8 @@ KEYWORDS = ROOT / "keywords.txt"          # applied to COMMUNITY sources only; e
 KEEP_DAYS = 30
 MAX_NOTIFY = 80          # max posts per digest
 MAX_PER_GROUP = 8        # max posts shown under one heading (rest: "+N more")
-FRESH_HOURS = 48
+FRESH_HOURS = 48         # a post is "new" if published within this window when first seen
+RETRY_HOURS = 96         # unsent posts are retried until they are this old
 TG_LIMIT = 3800          # Telegram max is 4096, keep a safety margin
 UA = "Mozilla/5.0 (compatible; cloud-writeups-feed/1.0)"
 
@@ -234,7 +235,7 @@ def build_messages(items, name_order, label="new"):
 
 
 def deliver(token, chats, messages):
-    """Send messages to every chat. Returns chats that blocked the bot."""
+    """Send messages to every chat. Returns (chats that blocked the bot, messages sent OK)."""
     blocked = []
     sent = failed = 0
     for cid in chats:
@@ -249,7 +250,7 @@ def deliver(token, chats, messages):
                 break
             time.sleep(0.5)
     log(f"telegram: sent={sent} failed={failed} blocked={len(blocked)}")
-    return blocked
+    return blocked, sent
 
 
 def recent_items(db, kws, hours=FRESH_HOURS):
@@ -305,8 +306,10 @@ def main():
                 count += 1
                 if link not in db and dt >= fresh_after:
                     new_items[link] = title
+                # "sent": False = still waiting to be delivered (retried on later runs)
                 entry = db.setdefault(
-                    link, {"title": title, "date": dt.isoformat(), "tags": [], "cat": src["cat"]}
+                    link, {"title": title, "date": dt.isoformat(), "tags": [], "cat": src["cat"],
+                           "sent": first_run or dt < fresh_after}
                 )
                 if src["name"] not in entry["tags"]:
                     entry["tags"].append(src["name"])
@@ -338,32 +341,48 @@ def main():
         log("TG_BOT_TOKEN / WORKER_URL / API_KEY missing: skipping Telegram")
         return
 
+    # Pending = never delivered yet (works across failures / missed runs).
+    # Old entries without a "sent" flag count as already sent.
+    retry_after = (datetime.now(timezone.utc) - timedelta(hours=RETRY_HOURS)).isoformat()
     to_send = []
-    for l, t in new_items.items():
-        if l in db:
-            cat = db[l].get("cat", "community")
-            if passes_keywords(t, cat, kws):
-                to_send.append((t, l, db[l]["tags"], cat))
+    for l, p in db.items():
+        if p.get("sent", True):
+            continue
+        cat = p.get("cat", "community")
+        if p["date"] < retry_after or not passes_keywords(p["title"], cat, kws):
+            p["sent"] = True          # too old or filtered out: stop retrying
+            continue
+        to_send.append((p["title"], l, p["tags"], cat))
 
     log(f"new_items={len(new_items)} to_send={len(to_send)} first_run={first_run}")
     if first_run:
         log("first run: skipping send")
+        DB.write_text(json.dumps(db, indent=1, ensure_ascii=False))
         return
     if not to_send:
         log("nothing new to send")
+        DB.write_text(json.dumps(db, indent=1, ensure_ascii=False))
         return
 
     try:
         chats = worker_call("/subscribers")
     except Exception as e:
         log(f"worker FAIL: {e}")
+        DB.write_text(json.dumps(db, indent=1, ensure_ascii=False))
         return
     log(f"subscribers: {len(chats)}")
     if not chats:
-        log("no subscribers: nothing sent")
+        log("no subscribers: posts stay pending")
+        DB.write_text(json.dumps(db, indent=1, ensure_ascii=False))
         return
 
-    blocked = deliver(token, chats, build_messages(to_send, name_order))
+    blocked, sent = deliver(token, chats, build_messages(to_send, name_order))
+    if sent:
+        for _, l, _, _ in to_send:
+            db[l]["sent"] = True
+    else:
+        log("nothing delivered: posts stay pending and will be retried next run")
+    DB.write_text(json.dumps(db, indent=1, ensure_ascii=False))
     if blocked:
         log(f"removing blocked chats: {blocked}")
         try:
