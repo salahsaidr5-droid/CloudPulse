@@ -15,7 +15,7 @@ CloudPulse: 12 new
 🚨 OUTAGES & STATUS
 📂 AWS Status (1)
 
-🏢 OFFICIAL UPDATES
+☁️ CLOUD PROVIDERS
 📂 AWS (4)
 📂 Google Cloud (2)
 📂 Azure (1)
@@ -31,7 +31,7 @@ CloudPulse: 12 new
 | Category | Sources |
 |---|---|
 | Outages & status | AWS, Google Cloud, Azure, IBM Cloud, Cloudflare, GitHub, DigitalOcean status feeds |
-| Official updates | AWS, Google Cloud, Azure (announcements, release notes, blogs, security bulletins) |
+| Cloud providers | AWS, Google Cloud, Azure (announcements, release notes, blogs, security bulletins) |
 | Tools | Kubernetes, Docker, HashiCorp / Terraform, GitHub, CNCF, Cloudflare |
 | Community | Medium tags, dev.to, The New Stack, Huawei |
 
@@ -72,7 +72,7 @@ tools | Kubernetes | https://kubernetes.io/feed.xml
 terraform
 ```
 
-- Categories: `status`, `official`, `tools`, `community`.
+- Categories: `status`, `official` (shown as Cloud providers), `tools`, `community`.
 - `name` is the heading shown in Telegram. Several feeds can share one name (for example, several AWS blogs under `AWS`).
 - Check a feed in the browser first. After a run, the Actions log shows `ok` or `FAIL` for every source, so a broken URL never stops the others.
 
