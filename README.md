@@ -2,7 +2,7 @@
 
 A Telegram bot and a public feed that collect new **cloud, DevOps and cloud security** content from official provider blogs, tool blogs and the community, and deliver it every 12 hours, organised by category and topic.
 
-**Bot:** CloudPulse on Telegram: [@CloudPulseAlertBot](https://t.me/CloudPulseAlertBot). Send it any message to subscribe, `/stop` to unsubscribe.
+**Bot:** CloudPulse on Telegram: [@CloudPulseAlertBot](https://t.me/CloudPulseAlertBot). Send it any message to subscribe, `/stop` to unsubscribe, `/help` for the commands.
 **Feed:** [FEED.md](FEED.md) (everything collected in the last 30 days)
 
 ## What you get
@@ -33,28 +33,32 @@ CloudPulse: 12 new
 | Outages & status | AWS, Google Cloud, Azure, IBM Cloud, Cloudflare, GitHub, DigitalOcean status feeds |
 | Official updates | AWS, Google Cloud, Azure (announcements, release notes, blogs, security bulletins) |
 | Tools | Kubernetes, Docker, HashiCorp / Terraform, GitHub, CNCF, Cloudflare |
-| Community | Medium tags, dev.to, The New Stack |
+| Community | Medium tags, dev.to, The New Stack, Huawei |
 
 A post that appears in several sources is sent once, under its first source, with the others shown next to the title.
 
 ## How it works
 
 ```
-GitHub Actions (every 12 hours)
+Cloudflare Worker (worker.js)
+  ├─ Cron Trigger (every 12 hours): starts the GitHub workflow on time
+  ├─ Telegram webhook: subscribes / unsubscribes people instantly
+  ├─ sends new subscribers the last 48 hours (data/recent.json), once
+  └─ stores subscribers in Workers KV (never in this repository)
+
+GitHub Actions (update-feed, every 12 hours; runs never overlap)
   └─ fetch_feeds.py
        ├─ reads feeds.txt (RSS / Atom feeds and Medium tags)
        ├─ keeps English posts, de-duplicates by link, keeps the last 30 days
        ├─ writes FEED.md, data/posts.json, data/recent.json
+       ├─ checks source health (data/health.json) and alerts the admin
        ├─ asks the Worker for the subscriber list
-       └─ sends the digest through the Telegram Bot API
-
-Cloudflare Worker (worker.js)
-  ├─ Telegram webhook: subscribes / unsubscribes people instantly
-  ├─ sends new subscribers the last 48 hours (data/recent.json)
-  └─ stores subscribers in Workers KV (never in this repository)
+       └─ sends each subscriber only the posts they have not received yet
 ```
 
-Subscribers are stored only in Cloudflare KV, so this repository can stay public.
+Subscribers are stored only in Cloudflare KV, so this repository can stay public. While a post is still being delivered, `data/posts.json` tracks who received it with a keyed hash of the chat id (never the real id); that tracking is deleted once every subscriber has the post. If sending to one subscriber fails, only that subscriber is retried on the next run.
+
+Source health: a source that fails, or returns 0 posts (status feeds excepted), for 4 runs in a row triggers one Telegram message to `ADMIN_CHAT_ID`, and another when it recovers.
 
 ## Add or remove sources
 
@@ -82,11 +86,12 @@ terraform
 2. **Cloudflare Worker:** create a Worker from `worker.js`, bind a KV namespace named `SUBS`, and set:
    - secrets `BOT_TOKEN`, `WEBHOOK_SECRET`, `API_KEY`
    - variable `RECENT_URL` = the raw URL of `data/recent.json` in this repository
+   - Cron Trigger `0 */12 * * *` (Settings > Triggers), secret `GH_TOKEN` (fine-grained token for this repo only, Actions: read & write), optional variables `GH_REPO` and `GH_WORKFLOW`. GitHub's own cron is also in `update.yml` as a backup; runs never overlap.
 3. **Webhook:** point Telegram at the Worker:
    ```
    https://api.telegram.org/bot<BOT_TOKEN>/setWebhook?url=<WORKER_URL>/webhook&secret_token=<WEBHOOK_SECRET>
    ```
-4. **GitHub secrets:** `TG_BOT_TOKEN`, `WORKER_URL` (without `/webhook`), `API_KEY` (same value as in the Worker).
+4. **GitHub secrets:** `TG_BOT_TOKEN`, `WORKER_URL` (without `/webhook`), `API_KEY` (same value as in the Worker). Optional: `ADMIN_CHAT_ID` (your own Telegram chat id) to receive source-health alerts.
 5. Run the **update-feed** workflow once from the Actions tab, then message the bot.
 
 ## Run locally
@@ -107,6 +112,8 @@ At the top of `fetch_feeds.py`:
 | `FRESH_HOURS` | How old a post can be and still count as new | 48 |
 | `MAX_NOTIFY` | Maximum posts in one digest | 80 |
 | `MAX_PER_GROUP` | Maximum posts shown under one heading | 8 |
+| `RETRY_HOURS` | Undelivered posts are retried until they are this old | 96 |
+| `HEALTH_RUNS` | Bad runs in a row before the admin is alerted | 4 |
 
 ## Credits
 
