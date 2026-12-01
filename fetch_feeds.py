@@ -71,17 +71,21 @@ def clean_link(url: str) -> str:
 
 
 def parse_date(text):
+    """Publish date in UTC. Never in the future: some feeds (e.g. Cloudflare status) list
+    SCHEDULED maintenance with a future date, which would pin those posts to the top of
+    FEED.md and into every new subscriber's backlog for weeks."""
+    now = datetime.now(timezone.utc)
     if text:
         try:
-            return parsedate_to_datetime(text).astimezone(timezone.utc)
+            return min(parsedate_to_datetime(text).astimezone(timezone.utc), now)
         except Exception:
             pass
         try:
             dt = datetime.fromisoformat(text.strip().replace("Z", "+00:00"))
-            return (dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)).astimezone(timezone.utc)
+            return min((dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)).astimezone(timezone.utc), now)
         except Exception:
             pass
-    return datetime.now(timezone.utc)
+    return now
 
 
 def title_from_html(raw: str, limit=110) -> str:
@@ -354,9 +358,12 @@ def update_health(results, token):
 # ---------------------------------------------------------------- main
 def main():
     db = json.loads(DB.read_text()) if DB.exists() else {}
-    for p in db.values():                    # finished posts keep no per-subscriber data
-        if p.get("sent", True):
+    now_iso = datetime.now(timezone.utc).isoformat()
+    for p in db.values():
+        if p.get("sent", True):              # finished posts keep no per-subscriber data
             p.pop("sent_to", None)
+        if p["date"] > now_iso:              # old entries stored with a future date
+            p["date"] = now_iso
     first_run = not db
     fresh_after = datetime.now(timezone.utc) - timedelta(hours=FRESH_HOURS)
     new_items = {}          # link -> title
