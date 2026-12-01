@@ -1925,7 +1925,8 @@
   "tags": [
    "AWS"
   ],
-  "cat": "official"
+   "cat": "official",
+  "sent": false
  },
  "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/": {
   "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances",
