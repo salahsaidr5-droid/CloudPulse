@@ -1,6 +1,6 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-01 11:48 UTC · 968 posts from the last 30 days_
+_Last updated: 2026-12-01 11:58 UTC · 974 posts from the last 30 days_
 
 
 ## 2026-12-15
@@ -51,6 +51,12 @@ _Last updated: 2026-12-01 11:48 UTC · 968 posts from the last 30 days_
 
 ## 2026-12-01
 
+- [Ship Lambda updates to 10% first and let alarms undo bad releases](https://dev.to/sascha-ms/ship-lambda-updates-to-10-first-and-let-alarms-undo-bad-releases-511h) · `dev.to devops`
+- [Gate MeowShield High or VM options behind an explicit allow-list in CI](https://dev.to/veilvm/gate-meowshield-high-or-vm-options-behind-an-explicit-allow-list-in-ci-1g62) · `dev.to devops`
+- [Version the MeowShield-protected artifact with its options file, not as a silently overwritten bundle](https://dev.to/veilvm/version-the-meowshield-protected-artifact-with-its-options-file-not-as-a-silently-overwritten-1j9f) · `dev.to devops`
+- [Buying Your First VPS with USDC or USDT: What to Verify Before You Pay](https://dev.to/tovahub/buying-your-first-vps-with-usdc-or-usdt-what-to-verify-before-you-pay-4f2e) · `dev.to devops`
+- [Google Cloud Security Audit Checklist 2026](https://medium.com/@amishasinghania57/google-cloud-security-audit-checklist-2026-92b136b950b3) · `cloud-security`
+- [Dedicated Entry Metal: Hetzner AX42 at €99 a Month, ENTRONYX CORE-R7 at €65.54, and the Setup Line](https://dev.to/entronyx/dedicated-entry-metal-hetzner-ax42-at-eu99-a-month-entronyx-core-r7-at-eu6554-and-the-setup-line-4cpd) · `dev.to devops`
 - [I Built a Private ChatGPT with LibreChat, LiteLLM and Bedrock. Here Are the Bugs That Bit Me](https://dev.to/abhaygawade/i-built-a-private-chatgpt-with-librechat-litellm-and-bedrock-here-are-the-bugs-that-bit-me-apa) · `dev.to devops`
 - [Microsoft Azure AI Training / Microsoft Azure AI Course](https://medium.com/@naveenkvisualpath/microsoft-azure-ai-training-microsoft-azure-ai-course-85644be54697) · `azure`
 - [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@herminiqcbreitenunq32/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-37b94a6e047b) · `devops`
