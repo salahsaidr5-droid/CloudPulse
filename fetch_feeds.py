@@ -16,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 FEEDS = ROOT / "feeds.txt"
 DB = ROOT / "data" / "posts.json"
+OUT = ROOT / "FEED.md"
 RECENT = ROOT / "data" / "recent.json"   # ready-made messages the Worker sends to new subscribers
 KEYWORDS = ROOT / "keywords.txt"   # one keyword per line, empty = send everything
 KEEP_DAYS = 30
