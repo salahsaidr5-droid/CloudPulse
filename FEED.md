@@ -1,6 +1,6 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-01 10:21 UTC · 905 posts from the last 30 days_
+_Last updated: 2026-12-01 10:26 UTC · 913 posts from the last 30 days_
 
 
 ## 2026-12-15
@@ -51,7 +51,15 @@ _Last updated: 2026-12-01 10:21 UTC · 905 posts from the last 30 days_
 
 ## 2026-12-01
 
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@williewhfeilusn977/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-7617bf544b44) · `devops`
+- [The 2-Minute Evening Reset That Makes Tomorrow Easy](https://medium.com/@walidchaddad0651/the-2-minute-evening-reset-that-makes-tomorrow-easy-b30cbde98014) · `kubernetes`
+- [Your AI Roadmap Isn’t Slow Because of the Models. It is Slow Because of…](https://medium.com/@niti99320/your-ai-roadmap-isnt-slow-because-of-the-models-it-is-slow-because-of-02be4a43fd30) · `azure`
+- [Everyone knows ,Gemini, Claude ,ChatGPT..](https://medium.com/@pandyashashank7/everyone-knows-gemini-claude-chatgpt-9ade005eee18) · `devops`
+- [Three Calculated Traffic Examples on the ENTRONYX Price List, Next to a US Reading of the Same Rules](https://dev.to/entronyx/three-calculated-traffic-examples-on-the-entronyx-price-list-next-to-a-us-reading-of-the-same-rules-4db) · `dev.to devops`
+- [Private Cloud Is Sold as a Platform. It’s Delivered as a Project.](https://medium.com/@yaa.meir/private-cloud-is-sold-as-a-platform-its-delivered-as-a-project-ff33817af253) · `devops`
+- [How do you manage quality when AI agents write code faster than humans can review it?](https://dev.to/izgorodin/how-do-you-manage-quality-when-ai-agents-write-code-faster-than-humans-can-review-it-36c8) · `dev.to devops`
 - [What the ENTRONYX S3 API Supports, and What It Does Not, on the Frankfurt Object-Storage List](https://dev.to/entronyx/what-the-entronyx-s3-api-supports-and-what-it-does-not-on-the-frankfurt-object-storage-list-477i) · `dev.to cloud` `dev.to devops`
+- [Run a weekly canary post to catch a scheduler that broke silently](https://medium.com/@a1lane/run-a-weekly-canary-post-to-catch-a-scheduler-that-broke-silently-12e2e499d5db) · `devops`
 - [Hypothetical: A Self-Managed VPN Endpoint on DigitalOcean and on ENTRONYX](https://dev.to/entronyx/hypothetical-a-self-managed-vpn-endpoint-on-digitalocean-and-on-entronyx-8bl) · `dev.to cloud` `dev.to devops`
 - [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@natashajesipesxrv68/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-f9fca4d9b39a) · `devops`
 - [easyDNS Data Breach Exposes AWS Keys and Passwords](https://medium.com/@swatidg18/easydns-data-breach-exposes-aws-keys-and-passwords-31d3eec6e3f1) · `aws-security` `cloud-security`
