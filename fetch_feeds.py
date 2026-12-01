@@ -16,23 +16,13 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 FEEDS = ROOT / "feeds.txt"
 DB = ROOT / "data" / "posts.json"
-SUBS = ROOT / "data" / "subscribers.json"
-OUT = ROOT / "FEED.md"
+RECENT = ROOT / "data" / "recent.json"   # ready-made messages the Worker sends to new subscribers
 KEYWORDS = ROOT / "keywords.txt"   # one keyword per line, empty = send everything
 KEEP_DAYS = 30
 MAX_NOTIFY = 30
 FRESH_HOURS = 48
 TG_LIMIT = 3800                    # Telegram max is 4096, keep a safety margin
 UA = "Mozilla/5.0 (compatible; cloud-writeups-feed/1.0)"
-
-WELCOME = (
-    "<b>Welcome to CloudPulse</b> \u2601\ufe0f\n"
-    "You'll get new English Cloud / DevOps / Cloud Security writeups from Medium "
-    "every 6 hours, grouped by topic.\n"
-    "Send /stop anytime to unsubscribe."
-)
-GOODBYE = "Unsubscribed. Send any message to subscribe again."
-
 
 # ---------------------------------------------------------------- feeds
 def fetch(url: str) -> bytes:
@@ -110,51 +100,18 @@ def tg_send(token, chat_id, text):
         return "fail"
 
 
-def load_subs():
-    if SUBS.exists():
-        try:
-            return json.loads(SUBS.read_text())
-        except Exception:
-            pass
-    return {"offset": 0, "chats": []}
-
-
-def save_subs(subs):
-    SUBS.parent.mkdir(exist_ok=True)
-    SUBS.write_text(json.dumps(subs, indent=1))
-
-
-def sync_subscribers(token, subs):
-    """Read messages sent to the bot since the last run.
-    /stop -> unsubscribe, anything else -> subscribe. Returns the newly added chat ids."""
-    added = []
-    try:
-        res = tg_api(token, "getUpdates", {
-            "offset": subs["offset"],
-            "timeout": 0,
-            "allowed_updates": json.dumps(["message"]),
-        })
-    except Exception as e:
-        print(f"getUpdates FAIL: {e}")
-        return added
-    for u in res.get("result", []):
-        subs["offset"] = u["update_id"] + 1
-        msg = u.get("message") or {}
-        chat = msg.get("chat") or {}
-        if chat.get("type") != "private":
-            continue
-        cid = chat["id"]
-        text = (msg.get("text") or "").strip().lower()
-        if text.startswith("/stop"):
-            if cid in subs["chats"]:
-                subs["chats"].remove(cid)
-            tg_send(token, cid, GOODBYE)
-        elif cid not in subs["chats"]:
-            subs["chats"].append(cid)
-            added.append(cid)
-            tg_send(token, cid, WELCOME)
-    print(f"subscribers: {len(subs['chats'])} total, {len(added)} new")
-    return added
+def worker_call(path, payload=None):
+    """Talk to the Cloudflare Worker that stores subscribers (KV)."""
+    base = os.environ["WORKER_URL"].rstrip("/")
+    headers = {
+        "x-api-key": os.environ["API_KEY"],
+        "Content-Type": "application/json",
+        "User-Agent": UA,
+    }
+    data = json.dumps(payload).encode() if payload is not None else None
+    req = urllib.request.Request(base + path, data=data, headers=headers)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read())
 
 
 def group_by_tag(items, tag_order):
@@ -191,15 +148,17 @@ def build_messages(items, tag_order, label="new"):
     return messages
 
 
-def deliver(token, subs, chats, messages):
-    for cid in list(chats):
+def deliver(token, chats, messages):
+    """Send messages to every chat. Returns chats that blocked the bot."""
+    blocked = []
+    for cid in chats:
         for text in messages:
             status = tg_send(token, cid, text)
             if status == "blocked":
-                if cid in subs["chats"]:
-                    subs["chats"].remove(cid)
+                blocked.append(cid)
                 break
             time.sleep(0.5)
+    return blocked
 
 
 def recent_items(db, kws, hours=FRESH_HOURS):
@@ -270,29 +229,37 @@ def main():
     OUT.write_text(render(db))
     print(f"{len(db)} posts written to {OUT.name}")
 
-    token = os.environ.get("TG_BOT_TOKEN")
-    if not token:
-        return
     kws = load_keywords()
-    subs = load_subs()
 
-    added = sync_subscribers(token, subs)
-
-    # 1) new subscribers get what was published in the last FRESH_HOURS
+    # What the Worker sends instantly to anyone who just subscribed (last 48h, filtered)
     backlog = recent_items(db, kws)
-    if added and backlog:
-        deliver(token, subs, added, build_messages(backlog, tag_order, "recent"))
+    RECENT.write_text(json.dumps(
+        build_messages(backlog, tag_order, "recent") if backlog else []
+    ))
 
-    # 2) everyone else gets only the new posts
+    token = os.environ.get("TG_BOT_TOKEN")
+    if not (token and os.environ.get("WORKER_URL") and os.environ.get("API_KEY")):
+        print("TG_BOT_TOKEN / WORKER_URL / API_KEY missing: skipping Telegram")
+        return
+
     to_send = [
         (t, l, db[l]["tags"]) for l, t in new_items.items()
         if l in db and matches(t, kws)
     ]
-    others = [c for c in subs["chats"] if c not in added]
-    if to_send and others and not first_run:
-        deliver(token, subs, others, build_messages(to_send, tag_order))
-
-    save_subs(subs)
+    if not to_send or first_run:
+        return
+    try:
+        chats = worker_call("/subscribers")
+    except Exception as e:
+        print(f"worker FAIL: {e}")
+        return
+    print(f"subscribers: {len(chats)}")
+    blocked = deliver(token, chats, build_messages(to_send, tag_order))
+    if blocked:
+        try:
+            worker_call("/remove", {"ids": blocked})
+        except Exception as e:
+            print(f"worker remove FAIL: {e}")
 
 
 if __name__ == "__main__":
