@@ -1108,7 +1108,8 @@
   "title": "Building a flight recorder for Kubernetes incidents",
   "date": "2026-12-01T03:30:37+00:00",
   "tags": [
-   "sre"
+   "sre",
+   "kubernetes"
   ]
  },
  "https://dantorbz.medium.com/frame-before-you-solve-bf0a0baca367": {
@@ -1117,5 +1118,4741 @@
   "tags": [
    "sre"
   ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/": {
+  "title": "AWS Interconnect - last mile is now generally available with AT&T",
+  "date": "2026-11-30T19:30:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes": {
+  "title": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision",
+  "date": "2026-11-30T17:01:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes": {
+  "title": "Amazon EBS now supports multi-Availability Zone volumes",
+  "date": "2026-11-30T16:45:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/": {
+  "title": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
+  "date": "2026-11-30T14:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/": {
+  "title": "Reintroducing AWS Amplify for web apps that go live in under a minute",
+  "date": "2026-11-30T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/": {
+  "title": "Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs",
+  "date": "2026-11-30T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes/": {
+  "title": "AWS Transform now supports EBS Adaptive Volumes",
+  "date": "2026-11-30T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/": {
+  "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+  "date": "2026-11-30T06:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/": {
+  "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
+  "date": "2026-11-30T02:51:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/": {
+  "title": "New features for AWS Quick include Kiro integration and a shared license",
+  "date": "2026-11-30T00:58:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content": {
+  "title": "Find, buy, and pull premium container content on Amazon ECR Public",
+  "date": "2026-11-29T23:19:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/": {
+  "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
+  "date": "2026-11-29T22:49:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/": {
+  "title": "AWS Certificate Manager announces Essentials and Pro plans",
+  "date": "2026-11-29T22:30:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/": {
+  "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
+  "date": "2026-11-29T21:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/": {
+  "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
+  "date": "2026-11-29T21:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/": {
+  "title": "Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results",
+  "date": "2026-11-29T20:18:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/": {
+  "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
+  "date": "2026-11-29T20:05:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/": {
+  "title": "Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor models",
+  "date": "2026-11-29T18:56:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/": {
+  "title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
+  "date": "2026-11-29T18:51:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/": {
+  "title": "AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets",
+  "date": "2026-11-29T18:29:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/": {
+  "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
+  "date": "2026-11-29T18:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-attributes-evaluation-scores-self-service-ai-agents/": {
+  "title": "Amazon Connect Customer now attributes evaluation scores to specific self-service AI agents",
+  "date": "2026-11-29T18:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider/": {
+  "title": "AWS publishes an open-source Terraform provider for agentic CX designer",
+  "date": "2026-11-29T18:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/": {
+  "title": "AWS Quick now includes Quick Docs (Preview)",
+  "date": "2026-11-29T17:37:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/": {
+  "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
+  "date": "2026-11-29T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/": {
+  "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
+  "date": "2026-11-29T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables/": {
+  "title": "Amazon S3 Metadata removes the monthly fee for live inventory tables",
+  "date": "2026-11-29T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-storage-lens-supports-s3-tables-metrics/": {
+  "title": "Amazon S3 Storage Lens now supports metrics for S3 Tables",
+  "date": "2026-11-29T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/": {
+  "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+  "date": "2026-11-29T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/": {
+  "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost",
+  "date": "2026-11-29T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/": {
+  "title": "AgentCore payments introduces agentic commerce capabilities, with Stripe, PayPal and Amazon Pay",
+  "date": "2026-11-29T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-ai-case-assistance/": {
+  "title": "Amazon Connect Customer helps agents resolve cases faster with AI-powered case assistance",
+  "date": "2026-11-29T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/": {
+  "title": "Simplified external tool integration for AgentCore harness is now available in preview",
+  "date": "2026-11-29T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-m9i-instances-preview/": {
+  "title": "Announcing Amazon EC2 M9i instances (Preview)",
+  "date": "2026-11-29T16:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support/": {
+  "title": "Amazon Bedrock AgentCore runtime adds x86 support",
+  "date": "2026-11-29T16:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-system-tables/": {
+  "title": "Amazon EMR introduces system tables for observability, auditing, and usage analytics",
+  "date": "2026-11-29T16:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/announces-amazon-ec2-at-the-edge-preview/": {
+  "title": "AWS announces gated preview of Amazon EC2 at the edge",
+  "date": "2026-11-29T16:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-c9a-instances-preview/": {
+  "title": "Announcing new Amazon EC2 compute optimized C9a instances (Preview)",
+  "date": "2026-11-29T16:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/": {
+  "title": "Amazon Virtual Private Cloud (Amazon VPC) SSE connect helps secure network access",
+  "date": "2026-11-29T16:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/": {
+  "title": "Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview)",
+  "date": "2026-11-29T10:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/": {
+  "title": "AWS announces the public preview of AWS IAM Credential Broker",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-on-premises-self-managed-workloads/": {
+  "title": "AWS Backup now protects on-premises and self-managed workloads",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/": {
+  "title": "Amazon CloudWatch now supports profiles (preview)",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/multicloud-placement-advisor/": {
+  "title": "AWS announces the Multicloud Placement Advisor",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga/": {
+  "title": "AWS Systems Manager Cloud Extensions is now generally available",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-simulate-synthetic-customers/": {
+  "title": "Amazon Connect Customer now enables you to validate experiences with simulated end-customers",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-predictive-intent-signals/": {
+  "title": "Amazon Connect Customer Profiles announces predictive insights with new intent signals",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-expands-system-tables-20-services/": {
+  "title": "AWS expands system tables to 20 AWS services and adds analytics visualizations",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables/": {
+  "title": "Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-realtime-data-integration/": {
+  "title": "Amazon Connect Customer agent workspace now supports real-time data integration",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-ai-agent-workspace/": {
+  "title": "Amazon Connect Customer now offers an AI-driven experience in the agent workspace",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-embed-guides-website/": {
+  "title": "Amazon Connect Customer now supports embedding step-by-step guides on your website",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-chat-with-data-ga/": {
+  "title": "Chatting with your data in Amazon Connect Customer is now generally available",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent/": {
+  "title": "AWS Transform for mainframe introduces a modernization build agent (preview)",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview/": {
+  "title": "Observations in Amazon CloudWatch for proactive incident detection (Preview)",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/": {
+  "title": "Announcing Amazon EC2 High Memory U8inh instances",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payments-manager/": {
+  "title": "AWS announces Payments Manager",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging/": {
+  "title": "Amazon SageMaker AI now supports automatic cataloging of AI assets in AWS Glue Data Catalog",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview/": {
+  "title": "AWS Quick now includes specialized plugins, agents, skills, and connectors for industry verticals (Preview)",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners/": {
+  "title": "AWS introduces Forward Deployed Engineering Competency for Services Partners",
+  "date": "2026-11-29T07:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster/": {
+  "title": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters",
+  "date": "2026-11-27T22:30:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/": {
+  "title": "Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost",
+  "date": "2026-11-27T21:03:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available": {
+  "title": "Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically",
+  "date": "2026-11-27T19:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-postgresql-18-7-17-12-16-16-15-20-14-25/": {
+  "title": "Amazon RDS for PostgreSQL supports minor versions 18.7, 17.12, 16.16, 15.20, and 14.25",
+  "date": "2026-11-26T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/": {
+  "title": "AWS Lambda now supports orchestrating MicroVMs with Lambda durable functions",
+  "date": "2026-11-25T20:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-omni-pagerduty/": {
+  "title": "Amazon CloudWatch Omni now integrates with PagerDuty",
+  "date": "2026-11-25T20:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-m8g-instances-telaviv-region/": {
+  "title": "Amazon EC2 M8g instances are now available in Israel (Tel Aviv)",
+  "date": "2026-11-25T17:15:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-m9gd-asiapacific-seoul/": {
+  "title": "Amazon EC2 M9gd instances are now available in Asia Pacific (Seoul)",
+  "date": "2026-11-25T17:10:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-service-publish-s3-tables": {
+  "title": "Amazon OpenSearch Service optimised engine now publishes data to Amazon S3 Tables",
+  "date": "2026-11-25T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-c9gd-instances-additional-regions/": {
+  "title": "Amazon EC2 C9gd instances now available in additional regions",
+  "date": "2026-11-25T16:49:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-c9g-instances-additional-regions/": {
+  "title": "Amazon EC2 C9g instances are now available in additional regions",
+  "date": "2026-11-25T16:17:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-m9g-instances-additional-regions/": {
+  "title": "Amazon EC2 M9g instances now available in additional regions",
+  "date": "2026-11-25T16:06:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/elastic-load-balancing-for-envoy-generally-available": {
+  "title": "Elastic Load Balancing for Envoy is now generally available",
+  "date": "2026-11-25T16:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/": {
+  "title": "Amazon Transcribe Turbo: more accurate transcripts and natural turn-taking for voice agents, now in public preview",
+  "date": "2026-11-25T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iot-core-dedicated-ipv6-ranges/": {
+  "title": "AWS IoT Core now uses dedicated IPv6 address ranges for the HTTP rule action",
+  "date": "2026-11-25T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iot-core-quota-usage-monitoring/": {
+  "title": "AWS IoT Core quotas and usage are now visible in AWS Service Quotas console",
+  "date": "2026-11-25T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/device-farm-virtual-devices/": {
+  "title": "AWS Device Farm now supports Android emulators and iOS simulators",
+  "date": "2026-11-25T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/": {
+  "title": "AWS IAM extends trusted identity propagation to IAM federation and IAM Roles Anywhere, and simplifies it in IAM Identity Center",
+  "date": "2026-11-25T06:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/": {
+  "title": "Amazon Bedrock adds bedrock-runtime endpoint support for OpenAI Daybreak Red in AWS GovCloud (US)",
+  "date": "2026-11-24T21:27:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-serverless-available-cape-town-region/": {
+  "title": "Amazon OpenSearch Serverless is now available in the Africa (Cape Town) Region",
+  "date": "2026-11-24T20:22:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-coverage-expansion/": {
+  "title": "AWS CloudFormation makes resource coverage comprehensive with 206 new types",
+  "date": "2026-11-24T20:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-time-interval/": {
+  "title": "Amazon Connect Customer dashboards now support grouping historical metrics by time interval",
+  "date": "2026-11-24T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-service-distributed-joins": {
+  "title": "Amazon OpenSearch Service optimized engine supports high-cardinality query and DSL",
+  "date": "2026-11-24T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sqlserver-supports-500-databases-per-instance": {
+  "title": "Amazon RDS for SQL Server now supports up to 500 databases per instance",
+  "date": "2026-11-24T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-x8i-new-zealand/": {
+  "title": "Amazon EC2 X8i instances are now available in the Asia Pacific (New Zealand) Region",
+  "date": "2026-11-23T23:21:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/configurable-aws-sign-in-duration/": {
+  "title": "AWS Sign-In introduces configurable Sign-in duration of up to 90 days",
+  "date": "2026-11-23T23:14:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-hyperpod-extensions/": {
+  "title": "Amazon SageMaker HyperPod now supports managed observability and user management extensions for Slurm clusters",
+  "date": "2026-11-23T20:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-api-gateway-announces-api-portal/": {
+  "title": "Amazon API Gateway announces API Portal",
+  "date": "2026-11-23T20:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-opensearch-3-9": {
+  "title": "Amazon OpenSearch Service now supports OpenSearch version 3.9",
+  "date": "2026-11-23T19:30:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-waf-introduces-simplified-pricing/": {
+  "title": "AWS WAF introduces simplified pricing",
+  "date": "2026-11-23T18:51:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/waf-ai-endpoint-discovery-protection/": {
+  "title": "AWS WAF announces automated discovery and protection for LLM, MCP, and A2A endpoints using Amazon Bedrock Guardrails",
+  "date": "2026-11-23T18:47:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-force-logout/": {
+  "title": "Amazon Connect Customer launches the ability to force logout agents directly from the analytics dashboard",
+  "date": "2026-11-23T18:35:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-test-ai-model-version-upgrades-automated-evaluations": {
+  "title": "Amazon Connect Customer now lets you test AI model version upgrades for automated evaluations",
+  "date": "2026-11-23T18:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-expands-automated-performance-evaluations-new-languages/": {
+  "title": "Amazon Connect Customer expands automated performance evaluations to 45 new languages",
+  "date": "2026-11-23T18:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudfront-european-sovereign-cloud": {
+  "title": "Amazon CloudFront is now available in the AWS European Sovereign Cloud",
+  "date": "2026-11-23T18:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/partner-analytics-agent-s3/": {
+  "title": "AWS Partner Central expands analytics access with Partner Central Agents and Data Subscriptions",
+  "date": "2026-11-23T17:36:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-instances-govcloud": {
+  "title": "AgentCore runtime instances are now generally available in the AWS GovCloud (US-West) Region",
+  "date": "2026-11-23T17:21:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/01/amazon-cloudfront-http2-origins/": {
+  "title": "Amazon CloudFront Announces HTTP/2 Support for Connections to Origins",
+  "date": "2026-11-23T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-snowflake-databricks-3lo-end-user-permissions/": {
+  "title": "AWS Quick adds identity-aware access via 3LO for Snowflake and Databricks structured data sources",
+  "date": "2026-11-23T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-slurm-hung-jobs/": {
+  "title": "Amazon SageMaker HyperPod now detects and recovers hung training jobs on Slurm clusters",
+  "date": "2026-11-23T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/": {
+  "title": "AWS builds new paths from idea to app for developers",
+  "date": "2026-12-01T03:30:48+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/": {
+  "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances",
+  "date": "2026-11-18T19:39:07+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/aws/four-continents-four-new-aws-heroes-closing-out-2026/": {
+  "title": "Four Continents, Four New AWS Heroes: Closing Out 2026",
+  "date": "2026-11-17T17:06:43+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-nitro-sandboxes-aws-emulator-and-more-november-16-2026/": {
+  "title": "AWS Weekly Roundup: AWS Nitro Sandboxes, AWS Emulator, and more (November 16, 2026)",
+  "date": "2026-11-16T17:55:46+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/": {
+  "title": "Test your applications against AWS locally with AWS Emulator",
+  "date": "2026-11-11T19:00:44+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-agentcore-runtime-v2-amazon-dynamodb-bulk-put-items-and-more-november-9-2026/": {
+  "title": "AWS Weekly Roundup: AgentCore Runtime V2, Amazon DynamoDB bulk put items, and more (November 9, 2026)",
+  "date": "2026-11-09T17:55:26+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/aws/amazon-s3-tables-now-offer-managed-migration-of-apache-hive-tables-to-apache-iceberg/": {
+  "title": "Amazon S3 Tables now offer managed migration of Apache Hive tables to Apache Iceberg",
+  "date": "2026-11-04T23:34:52+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/": {
+  "title": "AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as agent tools, and more (November 2, 2026)",
+  "date": "2026-11-02T16:45:48+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/make-post-quantum-cryptography-updates-routine-with-aws-lc/": {
+  "title": "Make post-quantum cryptography updates routine with AWS-LC",
+  "date": "2026-11-26T00:15:29+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/icymi-october-2026-aws-security/": {
+  "title": "ICYMI: October 2026 @AWS Security",
+  "date": "2026-11-25T23:04:26+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/": {
+  "title": "Secure agentic access to AWS with Enterprise-Managed Authorization",
+  "date": "2026-11-25T21:00:37+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/reduce-operational-overhead-by-migrating-from-aws-cloudhsm-to-aws-kms/": {
+  "title": "Reduce operational overhead by migrating from AWS CloudHSM to AWS KMS",
+  "date": "2026-11-25T19:54:52+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/planning-for-99-99-percent-availability-with-the-amazon-cognito-plus-feature-plan/": {
+  "title": "Planning for 99.99 percent availability with the Amazon Cognito Plus feature plan",
+  "date": "2026-11-25T17:50:39+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/introducing-context-aware-rules-for-aws-network-firewall/": {
+  "title": "Introducing context-aware rules for AWS Network Firewall",
+  "date": "2026-11-25T01:19:20+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/introducing-aws-network-firewall-next-generation-policy/": {
+  "title": "Introducing AWS Network Firewall Next Generation policy",
+  "date": "2026-11-25T01:11:09+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/aws-network-firewall-introduces-automated-internet-firewall-mode-preview/": {
+  "title": "AWS Network Firewall introduces automated internet firewall mode (Preview)",
+  "date": "2026-11-24T21:30:20+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/delegate-user-access-to-ai-agents-with-amazon-cognito-token-exchange/": {
+  "title": "Delegate user access to AI agents with Amazon Cognito token exchange",
+  "date": "2026-11-24T20:01:08+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/aws-completed-its-second-iso-iec-420012023-surveillance-audit/": {
+  "title": "AWS completed its second ISO/IEC 42001:2023 surveillance audit",
+  "date": "2026-11-24T18:32:21+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/know-the-identity-behind-the-role-authorize-and-audit-with-trusted-identity-propagation/": {
+  "title": "Know the identity behind the role: Authorize and audit with trusted identity propagation",
+  "date": "2026-11-24T02:52:38+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/introducing-aws-waf-simplified-pricing/": {
+  "title": "Introducing AWS WAF simplified pricing",
+  "date": "2026-11-23T20:35:03+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/introducing-api-and-ai-security-on-aws-from-discovery-to-protection/": {
+  "title": "Introducing API and AI security on AWS, from discovery to protection",
+  "date": "2026-11-23T20:25:17+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/protect-identity-data-with-point-in-time-recovery-in-amazon-cognito/": {
+  "title": "Protect identity data with point-in-time recovery in Amazon Cognito",
+  "date": "2026-11-23T16:43:50+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/scope-down-permissions-of-existing-sessions-using-aws-sts-getscopedcredentials/": {
+  "title": "Scope down permissions of existing sessions using AWS STS GetScopedCredentials",
+  "date": "2026-11-20T22:57:22+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/": {
+  "title": "Chinese-nexus actor’s Cairn AI agents found a zero-day on their own",
+  "date": "2026-11-20T17:30:13+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/your-aws-security-identity-and-governance-guide-to-reinvent-2026/": {
+  "title": "Your AWS Security, Identity, and Governance guide to re:Invent 2026",
+  "date": "2026-11-19T22:31:34+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/introducing-the-new-aws-waf-security-analytics-dashboard/": {
+  "title": "Introducing the new AWS WAF security analytics dashboard",
+  "date": "2026-11-19T21:10:43+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/security/how-aws-security-incident-response-triages-your-security-findings/": {
+  "title": "How AWS Security Incident Response triages your security findings",
+  "date": "2026-11-19T19:20:58+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/devops/announcing-custom-execution-roles-for-aws-cloudformation-stacksets/": {
+  "title": "Announcing custom execution roles for AWS CloudFormation StackSets",
+  "date": "2026-11-20T00:46:23+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/devops/track-aws-cloudformation-stacksets-deployments-with-progress-visibility/": {
+  "title": "Track AWS CloudFormation StackSets deployments with progress visibility",
+  "date": "2026-11-20T00:40:44+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/devops/whats-new-in-aws-transform-continuous-modernization-for-reinvent-2026/": {
+  "title": "What’s new in AWS Transform – continuous modernization for re:Invent 2026",
+  "date": "2026-11-19T23:01:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/devops/get-more-from-your-kiro-investment-with-credit-pooling-a-guide-for-admins/": {
+  "title": "Get more from your Kiro investment with credit pooling: A guide for admins",
+  "date": "2026-11-18T23:49:12+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/devops/reducing-database-incident-mttr-by-73-with-a-custom-aws-devops-agent-skill/": {
+  "title": "Reducing database incident MTTR by 73% with a custom AWS DevOps Agent Skill",
+  "date": "2026-11-17T22:27:48+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/devops/enforcing-zero-trust-dependency-policies-in-aws-codebuild-with-jfrog-curation/": {
+  "title": "Enforcing zero-trust dependency policies in AWS CodeBuild with JFrog Curation",
+  "date": "2026-11-17T20:08:18+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/devops/secure-mcp-integrations-for-aws-devops-agent-with-amazon-bedrock-agentcore/": {
+  "title": "Secure MCP integrations for AWS DevOps Agent with Amazon Bedrock AgentCore",
+  "date": "2026-11-17T18:24:37+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/devops/building-a-gated-review-pipeline-for-ai-coding-agents-on-aws/": {
+  "title": "Building a gated review pipeline for AI coding agents on AWS",
+  "date": "2026-11-17T17:29:01+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/devops/how-british-airways-is-accelerating-the-modernization-of-its-java-services/": {
+  "title": "How British Airways is accelerating the modernization of its Java services",
+  "date": "2026-11-16T20:16:41+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/devops/a-governed-ai-driven-development-lifecycle-for-financial-services-with-kiro-and-aws-frontier-agents/": {
+  "title": "A governed AI-driven development lifecycle for financial services with Kiro and AWS Frontier Agents",
+  "date": "2026-11-16T17:33:13+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/devops/php2shell-using-aws-transform-to-move-legacy-php-onto-a-patched-runtime/": {
+  "title": "PHP2Shell: Using AWS Transform to move legacy PHP onto a patched runtime",
+  "date": "2026-11-16T16:09:17+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/devops/aws-graviton-support-for-java-in-aws-transform-continuous-modernization/": {
+  "title": "AWS Graviton support for Java in AWS Transform continuous modernization",
+  "date": "2026-11-13T00:29:31+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/devops/a-coordination-framework-for-formal-proof-development-with-kiro/": {
+  "title": "A coordination framework for formal proof development with Kiro",
+  "date": "2026-11-12T18:31:29+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/devops/your-guide-to-the-developer-tools-track-at-aws-reinvent-2026/": {
+  "title": "Your Guide to the Developer Tools Track at AWS re:Invent 2026",
+  "date": "2026-11-06T18:20:09+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/blogs/devops/run-maestro-tests-on-real-android-devices-using-aws-device-farm/": {
+  "title": "Run Maestro tests on real Android devices using AWS Device Farm",
+  "date": "2026-11-06T18:13:33+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-173-aws/": {
+  "title": "CVE-2026-122193 - Issue with Trusted Remote Execution Setup Guide - OS command injection in the example SSM documents in Trusted Remote Execution (REX)",
+  "date": "2026-11-06T17:19:55+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-174-aws/": {
+  "title": "CVE-2026-124033 - Relative path traversal in the log export commands in AWS ParallelCluster CLI",
+  "date": "2026-11-09T21:12:17+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-175-aws/": {
+  "title": "CVE-2026-124034, CVE-2026-124035: Issues with Amazon Braket SDK",
+  "date": "2026-11-09T22:42:12+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-176-aws/": {
+  "title": "CVE-2026-125271 - AWS API MCP Server Security Policy Bypass via Incorrect Operation Name Normalization",
+  "date": "2026-11-10T16:42:37+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-177-aws/": {
+  "title": "CVE-2026-126087 - Untrusted search path in OpenJD Sessions for Python and the AWS Deadline Cloud worker agent",
+  "date": "2026-11-10T18:53:11+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-178-aws/": {
+  "title": "CVE-2026-124848 - Incorrect default permissions on session transcripts and prompt history in Kiro CLI",
+  "date": "2026-11-10T20:05:36+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-179-aws/": {
+  "title": "CVE-2026-100307 - Missing authorization on the external management API in mcp-gateway-registry enables privilege escalation to registry administrator",
+  "date": "2026-11-11T21:03:02+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-180-aws/": {
+  "title": "CVE-2026-125926 - Server-side request forgery in the server registration and update API in mcp-gateway-registry",
+  "date": "2026-11-11T21:04:56+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-181-aws/": {
+  "title": "CVE-2026-127119 - Unverified ownership of the default EMR cluster log location in AWS SDK for pandas",
+  "date": "2026-11-12T19:07:08+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-182-aws/": {
+  "title": "CVE-2026-126793 - Privilege escalation in Aurora PostgreSQL dialect detection in AWS Advanced Go Wrapper",
+  "date": "2026-11-12T21:11:28+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-183-aws/": {
+  "title": "CVE-2026-129266 - Arbitrary local file read via unvalidated resource location in model archive metadata in Deep Java Library",
+  "date": "2026-11-16T18:37:04+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-184-aws/": {
+  "title": "CVE-2026-126816 - Path traversal and arbitrary file write in the cost report generator of aws-pricing-mcp-server",
+  "date": "2026-11-16T20:12:51+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-185-aws/": {
+  "title": "CVE-2026-126681 - Improper restriction of intended endpoints in AWS Labs Timestream for InfluxDB MCP Server",
+  "date": "2026-11-16T21:03:04+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-186-aws/": {
+  "title": "CVE-2026-130621- Time-of-check time-of-use race condition in the port selection in AWS efs-utils",
+  "date": "2026-11-17T19:18:32+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-187-aws/": {
+  "title": "CVE-2026-130622 and CVE-2026-130623 - Incorrect authorization in credential loading and handling for namespace-scoped issuers in AWS Private CA Connector for Kubernetes (aws-privateca-issuer)",
+  "date": "2026-11-17T20:11:26+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-188-aws/": {
+  "title": "CVE-2026-130638 - Path traversal in the object detection dataset preparation tool in AutoGluon MultiModal",
+  "date": "2026-11-18T18:18:11+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-189-aws/": {
+  "title": "CVE-2026-114938 - OpenJDK Base64 Decoder Intrinsic Out-of-Bounds Write Issue",
+  "date": "2026-11-19T03:02:28+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-190-aws/": {
+  "title": "PHP Foundation Security Releases – November 19, 2026",
+  "date": "2026-11-19T18:30:09+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-191-aws/": {
+  "title": "CVE-2026-132607 - GCM authentication tag length downgrade in Amazon S3 Encryption Client for PHP",
+  "date": "2026-11-19T21:46:07+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-192-aws/": {
+  "title": "Issue with nginx HTTP/2 Implementation",
+  "date": "2026-11-19T22:48:05+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-193-aws/": {
+  "title": "CVE-2026-132825 and related issues – Ruby regular expression engine and string case conversion",
+  "date": "2026-11-19T23:06:34+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-194-aws/": {
+  "title": "CVE-2026-133199 - Incorrect privilege assignment on reused e-mail addresses or group names in AWS ssosync",
+  "date": "2026-11-20T16:41:29+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-195-aws/": {
+  "title": "CVE-2026-130901 - Improper limitation of a pathname to a restricted directory in Amazon awslabs.document-loader-mcp-server",
+  "date": "2026-11-20T18:45:40+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-196-aws/": {
+  "title": "CVE-2026-134056 - Out-of-bounds write in padded block cipher decryption in AWS-LC",
+  "date": "2026-11-23T20:29:41+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-197-aws/": {
+  "title": "CVE-2026-134069 - Use of a default cryptographic key in the instance registration of Amazon SSM Agent on AWS Windows Server AMIs",
+  "date": "2026-11-23T21:54:18+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-198-aws/": {
+  "title": "CVE-2026-134068 - Stack-based buffer overflow in replication origin name parsing in AWS pgactive",
+  "date": "2026-11-24T18:09:02+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-199-aws/": {
+  "title": "CVE-2026-134066 - Query injection via schema-derived identifiers in Graph Explorer",
+  "date": "2026-11-24T18:44:47+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-200-aws/": {
+  "title": "CVE-2026-135614 - Sensitive data redaction bypass in the troubleshooting tool in Amazon ECS MCP Server",
+  "date": "2026-11-24T19:27:19+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-201-aws/": {
+  "title": "CVE-2026-135414 - Server-side request forgery in snapshot repository registration in Amazon OpenSearch Service",
+  "date": "2026-11-24T19:27:19+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-202-aws/": {
+  "title": "CVE-2026-136267 - Improper neutralization of special elements used in an OS command in Kiro Web",
+  "date": "2026-11-25T17:08:36+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-203-aws/": {
+  "title": "CVE-2026-134070 - Improper input sanitization in the AWS Config remediation runbook AWSConfigRemediation-EnableSystemsManagerSessionManagerAuditLogsToS3",
+  "date": "2026-11-25T19:41:20+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/": {
+  "title": "CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools",
+  "date": "2026-11-30T20:10:27+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_30_2026": {
+  "title": "Google Cloud: Agent Platform Workbench Feature Antigravity CLI in Agent Platform Workbench instances is generally available ",
+  "date": "2026-11-30T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_29_2026": {
+  "title": "Google Cloud: Cortex Framework Deprecated Version 7.1 deprecates the following command and legacy configuration options: Ren",
+  "date": "2026-11-29T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_27_2026": {
+  "title": "Google Cloud: Google Cloud Contact Center as a Service Announcement Google Cloud CCaaS 6.38 We've released version 6.38 of G",
+  "date": "2026-11-27T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_26_2026": {
+  "title": "Google Cloud: Managed Service for Apache Airflow Feature Agentic upgrade check is available in Managed Airflow. Before upgra",
+  "date": "2026-11-26T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_25_2026": {
+  "title": "Google Cloud: BigQuery Feature You can use cross-cloud connections to query data in AWS, Azure, and Salesforce Data 360 from",
+  "date": "2026-11-25T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_24_2026": {
+  "title": "Google Cloud: Apigee hybrid Announcement v1.15.11 On November 24, 2026, we released an updated version of the Apigee hybrid ",
+  "date": "2026-11-24T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_23_2026": {
+  "title": "Google Cloud: Apigee Edge for Public Cloud Announcement Released Edge Microgateway 3.3.13. Component Version microgateway 3.",
+  "date": "2026-11-23T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_21_2026": {
+  "title": "Google Cloud: App Engine flexible environment PHP Security The following runtime language contains important security update",
+  "date": "2026-11-21T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_20_2026": {
+  "title": "Google Cloud: Apigee hybrid Announcement v1.17.5 On November 20, 2026 we released an updated version of the Apigee hybrid so",
+  "date": "2026-11-20T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_19_2026": {
+  "title": "Google Cloud: Agent Registry Feature Agent Registry supports Model Context Protocol (MCP) tool protocol-level metadata, incl",
+  "date": "2026-11-19T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_18_2026": {
+  "title": "Google Cloud: API Gateway Feature Model routers can route to Google API endpoints on different hosts A model router can now ",
+  "date": "2026-11-18T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_17_2026": {
+  "title": "Google Cloud: Access Context Manager Feature Extended session length for Workforce Identity Federation is generally availabl",
+  "date": "2026-11-17T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_16_2026": {
+  "title": "Google Cloud: Agent Platform Workbench Change 20261115.00_p0 Release Change Installed latest packages from upstream dependen",
+  "date": "2026-11-16T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_15_2026": {
+  "title": "Google Cloud: Agent Platform Workbench Change 20261115-2230-rc0 Release Change 20261115-2230-rc0 Release Change Installed la",
+  "date": "2026-11-15T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_14_2026": {
+  "title": "Google Cloud: Access Approval Feature Service Usage is generally available ( GA ). Access Transparency Feature Service Usage",
+  "date": "2026-11-14T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_13_2026": {
+  "title": "Google Cloud: Access Approval Feature Cloud Quotas is generally available ( GA ). Access Transparency Feature Cloud Quotas i",
+  "date": "2026-11-13T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_12_2026": {
+  "title": "Google Cloud: API Keys API Feature The API Keys remote Model Context Protocol (MCP) server is generally available (GA) . You",
+  "date": "2026-11-12T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_11_2026": {
+  "title": "Google Cloud: Apigee Edge for Public Cloud Announcement On November 11, 2026, we began releasing Edge UI updates for Apigee ",
+  "date": "2026-11-11T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_10_2026": {
+  "title": "Google Cloud: API Gateway Feature MCP method and tool name in request logs API Gateway request logs now include the Model Co",
+  "date": "2026-11-10T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_09_2026": {
+  "title": "Google Cloud: AI Hypercomputer Feature Generally available : Pathways on Cloud is now generally available on Google Kubernet",
+  "date": "2026-11-09T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_08_2026": {
+  "title": "Google Cloud: Cloud Asset Inventory Feature The following resource type is publicly available through the SearchAllResources",
+  "date": "2026-11-08T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_07_2026": {
+  "title": "Google Cloud: Google SecOps SOAR Announcement Release 6.3.105 is now available for all regions.",
+  "date": "2026-11-07T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_06_2026": {
+  "title": "Google Cloud: Agent Registry Feature Skill security scanning and governance in Agent Registry are available. You can automat",
+  "date": "2026-11-06T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_05_2026": {
+  "title": "Google Cloud: Apigee Edge for Public Cloud Announcement Scheduled maintenance of Management/Control Plane for the Apigee Edg",
+  "date": "2026-11-05T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_04_2026": {
+  "title": "Google Cloud: API Gateway Announcement Negative backend deadlines are no longer deprecated The deprecation of negative backe",
+  "date": "2026-11-04T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_03_2026": {
+  "title": "Google Cloud: API Gateway Feature Call Google Cloud APIs from streaming gateways Streaming gateways can now call Google Clou",
+  "date": "2026-11-03T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_02_2026": {
+  "title": "Google Cloud: Agent Platform Workbench Change 20261101.00_p0 Release Change Installed latest packages from upstream dependen",
+  "date": "2026-11-02T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://docs.cloud.google.com/release-notes#November_01_2026": {
+  "title": "Google Cloud: Agent Platform Workbench Change 20261101-2230-rc0 Release Change 20261101-2230-rc0 Release Change Installed la",
+  "date": "2026-11-01T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/": {
+  "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
+  "date": "2026-12-01T03:44:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/": {
+  "title": "What’s new in AI infrastructure and orchestration in November",
+  "date": "2026-11-30T17:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/": {
+  "title": "Govern AI agents on GKE: a deep dive into Gemini platform agent governance",
+  "date": "2026-11-30T17:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/": {
+  "title": "Cloud CISO Perspectives: Security Summit 2026: A CISO's guide to machine-speed defense",
+  "date": "2026-11-30T16:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/": {
+  "title": "Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE",
+  "date": "2026-11-30T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/": {
+  "title": "What’s new with Google Cloud",
+  "date": "2026-11-27T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise/": {
+  "title": "Built for trust and control: Powering the next wave of AI agents across Google Workspace and Google Cloud",
+  "date": "2026-11-24T17:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/products/chrome-enterprise/enabling-zero-trust-allens-move-to-chrome-enterprise-premium/": {
+  "title": "Enabling zero trust: ALLEN’s move to Chrome Enterprise Premium",
+  "date": "2026-11-24T15:02:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/products/databases/alloydb-omni-integration-with-local-models/": {
+  "title": "Data + AI Anywhere: AlloyDB Omni integration with local models",
+  "date": "2026-11-23T17:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/products/identity-security/google-is-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/": {
+  "title": "Google is named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM",
+  "date": "2026-11-23T17:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/products/networking/ambient-networking-for-gke-sidecarless-service-mesh/": {
+  "title": "Introducing ambient networking for GKE",
+  "date": "2026-11-20T17:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/products/data-analytics/vodafone-cuts-data-pipeline-costs-30-via-data-engineeringagent/": {
+  "title": "How Vodafone is using the Data Engineering Agent to improve their data pipelines",
+  "date": "2026-11-20T17:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/products/data-analytics/a-data-simulator-to-test-agents/": {
+  "title": "Frontier and Center: Why your data agents need a “wind tunnel”",
+  "date": "2026-11-20T17:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/products/databases/dynaport-modernizes-with-alloydb/": {
+  "title": "DynaPORT modernization on Google Cloud with AlloyDB for PostgreSQL and GKE",
+  "date": "2026-11-20T17:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/products/data-analytics/scaling-airflow-pipelines-with-ai-agents-on-managed-airflow/": {
+  "title": "Drowning in clicks: Scaling Black Friday pipelines with Managed Airflow agents",
+  "date": "2026-11-20T17:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/products/data-analytics/whats-new-in-managed-service-for-apache-spark-4-0/": {
+  "title": "What’s new in Managed Service for Apache Spark 4.0",
+  "date": "2026-11-20T17:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/topics/developers-practitioners/how-to-fix-your-teams-api-keys/": {
+  "title": "Ultimate guide for fixing your team’s API keys",
+  "date": "2026-11-20T17:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/products/databases/how-spanner-graph-detects-google-ads-fraud-and-abuse/": {
+  "title": "How Spanner Graph detects ads fraud and abuse at Google at multi-billion node scale",
+  "date": "2026-11-20T17:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/products/identity-security/how-to-simplify-cloud-access-with-unified-access-policies/": {
+  "title": "How to simplify cloud access with Unified Access Policies, now in preview",
+  "date": "2026-11-20T17:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.google.com/blog/products/gaming/kult-built-a-gaming-companion-with-gemini-that-actually-knows-your-game/": {
+  "title": "The Blueprint: How Kult built a gaming companion that actually knows your game",
+  "date": "2026-11-19T23:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=582185": {
+  "title": "[In preview] Public Preview: PITR Immutability",
+  "date": "2026-11-30T22:16:45+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=582195": {
+  "title": "[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale",
+  "date": "2026-11-30T21:03:47+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=582067": {
+  "title": "[Launched] Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 – Azure Database for MySQL",
+  "date": "2026-11-30T19:59:11+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=582247": {
+  "title": "[In preview] Public Preview: IPv6 support for Azure Storage",
+  "date": "2026-11-30T19:57:41+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=582307": {
+  "title": "Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East and Mexico Central",
+  "date": "2026-11-30T17:41:29+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=582326": {
+  "title": "[In preview] Public Preview: ECMP Nexthop",
+  "date": "2026-11-25T23:14:20+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=568586": {
+  "title": "Retirement: Support for Java 8, 11 and 17 in Azure Functions ends on September 1, 2027",
+  "date": "2026-11-25T21:53:30+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=582171": {
+  "title": "[Launched] Generally Available: Azure Site Recovery support for zonal disaster recovery for Ultra disks",
+  "date": "2026-11-24T17:48:22+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581483": {
+  "title": "[In preview] Public Preview: Optimize agents from insights in Foundry Agent Service",
+  "date": "2026-11-24T16:52:07+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581498": {
+  "title": "[In preview] Public Preview: Govern MCP tools with your own gateway in Microsoft Foundry Agent Service",
+  "date": "2026-11-24T16:50:47+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581303": {
+  "title": "[Launched] Generally Available: Use Azure Storage permissions in Azure AI Search and Foundry IQ",
+  "date": "2026-11-24T16:49:39+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581313": {
+  "title": "[In preview] Public Preview: Native A2A passthrough for hosted agents in Foundry Agent Service",
+  "date": "2026-11-24T16:48:25+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581318": {
+  "title": "[In preview] Public Preview: Azure Developer CLI extension for Azure Document Intelligence and Content Understanding in Foundry Tools",
+  "date": "2026-11-24T16:45:59+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581323": {
+  "title": "[In preview] Public Preview: Cost controls for model and agent spending in Microsoft Foundry",
+  "date": "2026-11-24T16:43:40+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581328": {
+  "title": "[In preview] Public Preview: Central governance of hosted-agent outbound domains in Foundry Agent Service",
+  "date": "2026-11-24T16:42:20+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581333": {
+  "title": "[In preview] Public Preview: Enterprise Knowledge Graph in Foundry IQ",
+  "date": "2026-11-23T21:16:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581338": {
+  "title": "[In preview] Public Preview: Updated Guardrails experience in Microsoft Foundry",
+  "date": "2026-11-23T21:15:04+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581343": {
+  "title": "[In preview] Public Preview: IQ Retriever Zero in Foundry IQ",
+  "date": "2026-11-23T21:13:44+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581353": {
+  "title": "[Launched] Public Preview: Style and instruction control for HD V3 voices in Azure Speech in Foundry Tools",
+  "date": "2026-11-23T21:12:25+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581358": {
+  "title": "[In preview] Public Preview: Human annotation for agent evaluations in Microsoft Foundry",
+  "date": "2026-11-23T21:11:23+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581363": {
+  "title": "[Launched] Generally Available: Agent insights in Microsoft Foundry",
+  "date": "2026-11-23T21:10:07+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581368": {
+  "title": "[Launched] Generally Available: Files knowledge source for Foundry IQ",
+  "date": "2026-11-23T21:08:46+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581378": {
+  "title": "[In preview] Public Preview: Call model router without a deployment in Microsoft Foundry",
+  "date": "2026-11-23T20:32:57+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581383": {
+  "title": "[In preview] Public Preview: Use the Messages API with model router in Microsoft Foundry",
+  "date": "2026-11-23T20:31:40+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581388": {
+  "title": "[In preview] Public Preview: Use your model deployments with model router in Microsoft Foundry",
+  "date": "2026-11-23T20:29:36+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581393": {
+  "title": "[Launched] Generally Available: Model router now supports the Responses API protocol in Microsoft Foundry",
+  "date": "2026-11-23T20:28:24+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581398": {
+  "title": "[In preview] Public Preview: Use model router with AI Gateway",
+  "date": "2026-11-23T20:15:53+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581478": {
+  "title": "[Launched] Generally Available: Deploy hosted agents from your own container registry in Foundry Toolkit for VS Code",
+  "date": "2026-11-23T20:13:42+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=582030": {
+  "title": "[Launched] Generally Available: Wildcard domain support in Azure Firewall network rules",
+  "date": "2026-11-23T18:51:31+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=577474": {
+  "title": "Retirement: Azure AI Content Safety selected features will be retired on April 30, 2027",
+  "date": "2026-11-23T18:11:31+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=574535": {
+  "title": "[In preview] Public Preview: Azure Database for PostgreSQL enhanced Burstable tier (Basv2)",
+  "date": "2026-11-23T18:09:39+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579280": {
+  "title": "[Launched] Generally Available: WAF Insights for Azure Application Gateway",
+  "date": "2026-11-23T18:02:38+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579285": {
+  "title": "[Launched] Generally Available: WAF Insights for Azure Front Door",
+  "date": "2026-11-23T18:01:19+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581463": {
+  "title": "[Launched] Generally Available: Governance policy guidance in Foundry Canvas and VS Code",
+  "date": "2026-11-21T00:45:13+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581468": {
+  "title": "[In preview] Public Preview: Microsoft Copilot harness support in Foundry Toolkit for VS Code",
+  "date": "2026-11-21T00:43:13+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579952": {
+  "title": "Retirement: Support for Azure Functions OpenAI Extension ends on April 20, 2027",
+  "date": "2026-11-20T23:16:31+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581713": {
+  "title": "[In preview] Public Preview: Programmed Training in Microsoft Foundry",
+  "date": "2026-11-20T22:58:28+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581746": {
+  "title": "[In preview] Public Preview: Multi-turn evaluation in Microsoft Foundry",
+  "date": "2026-11-20T22:56:51+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581963": {
+  "title": "[In preview] Public Preview: Azure Firewall for Containers",
+  "date": "2026-11-20T20:05:17+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580700": {
+  "title": "Announcing: Multiparty private offers in Microsoft Marketplace expands to Malaysia and Saudi Arabia",
+  "date": "2026-11-20T00:00:14+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581907": {
+  "title": "[Launched] Generally Available: Soft delete in Azure Compute Gallery",
+  "date": "2026-11-19T23:47:55+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=574587": {
+  "title": "[In preview] Public Preview: PostgreSQL 19 on Azure Database for PostgreSQL",
+  "date": "2026-11-19T23:25:49+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581254": {
+  "title": "[In preview] Public Preview: Zone resilience for Azure VMs",
+  "date": "2026-11-19T20:34:19+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579579": {
+  "title": "[In preview] Public Preview: Database Agent for Azure Database for PostgreSQL",
+  "date": "2026-11-19T17:25:28+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581604": {
+  "title": "[In preview] Public Preview: AI bot ruleset for Azure Front Door Premium WAF",
+  "date": "2026-11-18T18:27:29+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581645": {
+  "title": "Announcing: The new Azure Databricks on Azure Government is now in Beta",
+  "date": "2026-11-18T18:01:03+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581048": {
+  "title": "[Launched] Generally Available: Cross-subscription backup for Azure Virtual Machines in Azure Backup",
+  "date": "2026-11-18T18:00:04+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579943": {
+  "title": "[In preview] Public Preview: AI-powered application and database modernization with Modernize CLI",
+  "date": "2026-11-18T17:58:45+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581503": {
+  "title": "[In preview] Public Preview: Immutable snapshots for Azure Disk Storage",
+  "date": "2026-11-18T00:00:09+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581227": {
+  "title": "Announcing: Azure Boost observability for NVMe disks",
+  "date": "2026-11-18T00:00:09+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579590": {
+  "title": "[Launched] Generally Available: Intel and AMD v6 with temp disk for Azure Database for PostgreSQL",
+  "date": "2026-11-17T23:52:49+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579595": {
+  "title": "[Launched] Generally Available: Intel and AMD v5 diskless tier for Azure Database for PostgreSQL",
+  "date": "2026-11-17T23:51:44+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579585": {
+  "title": "[Launched] Generally Available: Cobalt 200 compute for Azure Database for PostgreSQL",
+  "date": "2026-11-17T23:50:40+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=574168": {
+  "title": "[Launched] Generally Available: Geo-redundant backup and restore for Azure HorizonDB",
+  "date": "2026-11-17T23:47:55+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=574163": {
+  "title": "[In preview] Generally Available: Customize backup retention from 1 to 35 days in Azure HorizonDB",
+  "date": "2026-11-17T23:46:26+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=571488": {
+  "title": "[Launched] Generally Available: Throughput buckets in Azure Cosmos DB",
+  "date": "2026-11-17T23:44:26+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=563097": {
+  "title": "[In preview] Limited Preview: AI model management in Azure HorizonDB",
+  "date": "2026-11-17T23:42:10+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=577520": {
+  "title": "[Launched] Generally Available: Semantic Reranker in Azure Cosmos DB",
+  "date": "2026-11-17T23:07:42+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581120": {
+  "title": "[In preview] Public Preview: Pod Sandboxing kata-vm-isolation-v2 runtime class",
+  "date": "2026-11-17T23:00:02+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581634": {
+  "title": "[In preview] Pulic Preview: Azure Elastic SAN Next Generation",
+  "date": "2026-11-17T22:54:18+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581209": {
+  "title": "[In preview] Limited Preview: Azure Workload Center for SAP and Azure Copilot Run SAP Agent",
+  "date": "2026-11-17T22:48:10+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581214": {
+  "title": "[In preview] Limited Preview: Azure Workload Center for Oracle and Azure Copilot Run Oracle Agent",
+  "date": "2026-11-17T22:46:30+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580091": {
+  "title": "[In preview] Public Preview: Database Agent for SQL with contextual Copilot",
+  "date": "2026-11-17T22:43:01+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579644": {
+  "title": "[Launched] Generally Available: Database Hub real-time performance dashboards",
+  "date": "2026-11-17T22:42:06+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581308": {
+  "title": "[In development] Private Preview: Azure DH/EHasv8 VMs based on 6th Gen AMD EPYC™ (“Venice”) processors",
+  "date": "2026-11-17T22:40:50+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579221": {
+  "title": "[In preview] Public Preview: Azure SQL DB Hyperscale Cross Database Querying",
+  "date": "2026-11-17T22:35:29+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579349": {
+  "title": "[Launched] Generally Available: Near-instant provisioning for Azure DocumentDB clusters",
+  "date": "2026-11-17T21:57:41+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581130": {
+  "title": "[Launched] Generally Available: Confidential VMs with Intel TDX support on AKS",
+  "date": "2026-11-17T21:00:05+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581125": {
+  "title": "[In preview] Public Preview: Confidential VMs with OS Disk Encryption support on AKS",
+  "date": "2026-11-17T21:00:05+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=574153": {
+  "title": "[In preview] Generally Available: Private endpoint support for Azure HorizonDB clusters",
+  "date": "2026-11-17T20:56:06+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579201": {
+  "title": "[In preview] Public Preview: Service tags for inbound rules in network security perimeter",
+  "date": "2026-11-17T20:52:28+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579206": {
+  "title": "[In preview] Public Preview: Perimeter link (cross perimeter) in network security perimeter",
+  "date": "2026-11-17T20:51:13+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580684": {
+  "title": "[In preview] Public Preview: Agent Grid helping secure AI agent communications",
+  "date": "2026-11-17T20:47:31+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580689": {
+  "title": "[In preview] Public Preview: Azure Adaptive Virtual Patching",
+  "date": "2026-11-17T20:29:13+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580694": {
+  "title": "[In preview] Public Preview: AI Security add-on for Azure Firewall Premium",
+  "date": "2026-11-17T20:27:29+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580699": {
+  "title": "[In preview] Public Preview: Azure Bastion RDP and SSH vision",
+  "date": "2026-11-17T20:25:18+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581277": {
+  "title": "[In preview] Public Preview: Azure API Management Application",
+  "date": "2026-11-17T20:15:03+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580926": {
+  "title": "[In preview] Public Preview: Scale ExpressRoute Direct connectivity with link groups",
+  "date": "2026-11-17T20:15:03+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580916": {
+  "title": "[In preview] Public Preview: Agent Sandbox cluster extension",
+  "date": "2026-11-17T20:15:03+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581259": {
+  "title": "[Launched] Generally Available: IBM Spectrum LSF integration with Azure Compute Fleet",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581249": {
+  "title": "[In preview] Public Preview: Azure Artifact Validation for VM images",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581244": {
+  "title": "[In preview] Public Preview: VM adaptive placement",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581226": {
+  "title": "[Launched] Generally Available: Discover Data Guardian from Sovereign Control Panel",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581221": {
+  "title": "Announcing: Production Touch Ledger (PTL) Assessment Report",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581220": {
+  "title": "[In preview] Public Preview: Sovereign Control Panel",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581199": {
+  "title": "[In development] Private Preview: Azure confidential VMs on 5th Gen AMD EPYC processors (DCasv7 and ECasv7 series)",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581193": {
+  "title": "[In development] Private Preview: Project Nova",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581180": {
+  "title": "[Launched] Generally Available: Azure Policy support for Azure HorizonDB",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581175": {
+  "title": "[In preview] Public Preview: Azure DDoS Protection peacetime telemetry",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581170": {
+  "title": "[Launched] Generally Available: Azure HorizonDB System Managed Maintenance Window",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581165": {
+  "title": "[Launched] Generally Available: Azure Linux 4.0",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581160": {
+  "title": "[Launched] Generally Available: Azure Ebsv6 and Ebdsv6",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581145": {
+  "title": "[In preview] Public Preview: Azure Compute Spot plus",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581140": {
+  "title": "[Launched] Generally Available: Rename Server in Azure Database for MySQL",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=581135": {
+  "title": "[In preview] Public Preview: Windows Server 2028",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580975": {
+  "title": "[In preview] Public Preview: Native AWS and Google Cloud support in Azure SRE Agent",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580921": {
+  "title": "[In preview] Public Preview: Pod snapshot cluster extension",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580862": {
+  "title": "[In preview] Public Preview: Azure DDoS Protection support for NAT Gateway v2 IP",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580852": {
+  "title": "[In preview] Generally Available: Azure DDoS Protection custom policy",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580768": {
+  "title": "[In development] Private Preview: Slack integration for Azure SRE Agent",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580763": {
+  "title": "[In preview] Public Preview: Microsoft Entra Agent ID and Agent 365 for Azure SRE Agent",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580758": {
+  "title": "[In preview] Public Preview: Agent-to-Agent (A2A) protocol support in Azure SRE Agent",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580753": {
+  "title": "[In preview] Public Preview: Microsoft Teams integration for Azure SRE Agent",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580748": {
+  "title": "[Launched] Generally Available: Azure Infrastructure Resiliency Manager",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580589": {
+  "title": "[In preview] Public Preview: New integration, hybrid deployment, and observability capabilities in Azure Logic Apps",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580559": {
+  "title": "[In preview] Public Preview: Enhanced developer experience in Azure Logic Apps Automation",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580554": {
+  "title": "[In preview] Public Preview: Managed AI Models in Logic Apps Automation",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580549": {
+  "title": "[In preview] Public Preview: Virtual network integration in Logic Apps Automation",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580544": {
+  "title": "[In preview] Public Preview: New built-in Azure automation connectors in Logic Apps Automation",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580539": {
+  "title": "[In preview] Public Preview: Decision actions in Azure Logic Apps Automation",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580428": {
+  "title": "[In preview] Public Preview: Next-generation elastic architecture for Azure Application Gateway v2",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580423": {
+  "title": "[In preview] Public Preview: Advanced load balancing in Azure Application Gateway",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580418": {
+  "title": "[In preview] Public Preview: Centralized user authentication + JWT validation for Azure Application Gateway",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580306": {
+  "title": "[In preview] Public Preview: Session-based authentication for Azure Blob and Data Lake Storage",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580261": {
+  "title": "[Launched] Generally Available: Azure Monitor Health Models",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580184": {
+  "title": "[In preview] Public Preview: Azure Monitor traces and Trace Analytics",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580136": {
+  "title": "[Launched] Generally Available: Azure Red Hat OpenShift with hosted control planes",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580080": {
+  "title": "[Launched] Generally Available: Azure AI Gateway",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580055": {
+  "title": "[Launched] Generally Available: Microsoft Agent 365 integration with Azure API Management and Azure AI Gateway",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580046": {
+  "title": "[Launched] Generally Available: Azure API Management Premium v2",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580041": {
+  "title": "[Launched] Generally Available: Azure Connector Namespace",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=580036": {
+  "title": "[Launched] Generally Available: Unified Model API in Azure API Management",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579938": {
+  "title": "[Launched] Generally Available:  Azure HorizonDB now integrates with Azure Advisor",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579933": {
+  "title": "[Launched] Generally Available: Azure HorizonDB Monitoring via Alerts",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579928": {
+  "title": "[Launched] Generally Available: Azure HorizonDB Auditing",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579766": {
+  "title": "[Launched] Generally Available: Azure Multicloud Interconnect new cloud service provider support",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579680": {
+  "title": "[Launched] Generally Available: Microsoft Foundry Support for Business Applications in Work IQ",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579665": {
+  "title": "[In preview] Public Preview: Azure SQL Database container provisioning in SQL Server Management Studio",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579660": {
+  "title": "[Launched] Generally Available: Improved Apache AGE graph query and ingestion performance on Azure HorizonDB",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579649": {
+  "title": "[In preview] Public Preview: Azure Application Gateway confidential compute support",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579607": {
+  "title": "[In preview] Public Preview: Migrate Oracle databases to Azure Database for PostgreSQL using Azure Database Migration Service",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579602": {
+  "title": "[In preview] Public Preview: Build Knowledge Graphs with AI pipeline in Azure HorizonDB",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579574": {
+  "title": "[Launched] Generally Available: Azure HorizonDB Generic Log Analytics Integration",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579540": {
+  "title": "[In preview] Public Preview: Encryption at rest with customer-managed keys in Azure HorizonDB",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579525": {
+  "title": "[In preview] Public Preview: Build with Azure SQL Database container locally without an Azure subscription or credit card",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579440": {
+  "title": "[Launched] Generally Available: Managed Connectors in Azure Functions",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579435": {
+  "title": "[In preview] Public Preview: Bring-your-own image and Cosmos DB MCP server in Azure Connector Namespace hosted MCP​",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579388": {
+  "title": "[Launched] Generally Available: Azure HorizonDB",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579374": {
+  "title": "[Launched] Generally Available: Symmetric keys on Azure Key Vault Premium",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579369": {
+  "title": "[In preview] Public Preview: Azure Files NFS shares on HDD",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579359": {
+  "title": "[In preview] Public Preview: Azure SQL updates for mid-November 2026",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579354": {
+  "title": "[Launched] Generally Available: Azure DocumentDB elasticity—query from any node",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579324": {
+  "title": "[In preview] Public Preview: Azure Application Gateway advanced routing rules",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579231": {
+  "title": "[In preview] Public Preview: AI Assisted Oracle-to-PostgreSQL Application Code Migration",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579226": {
+  "title": "[In preview] Public Preview: Migrate Oracle databases to Azure HorizonDB using Azure Database Migration Service",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579216": {
+  "title": "[Launched] Generally Available: Database Hub in Microsoft Fabric",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579147": {
+  "title": "[Launched] Generally Available: Azure Backup for Azure Cosmos DB",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579040": {
+  "title": "[Launched] Generally Available: Smart Tier (Azure Blob and Data Lake Storage) in Azure Government and China regions",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579031": {
+  "title": "[In preview] Public Preview: Azure Blob Storage turbo tier",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579014": {
+  "title": "[In preview] Public Preview: MSSQL extension for Visual Studio Code - local-to-cloud deployment wizard",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579009": {
+  "title": "[In preview] Public Preview: MSSQL extension for Visual Studio Code- Azure SQL Database container provisioning",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=579004": {
+  "title": "[In preview] Public Preview: MSSQL extension for Visual Studio Code performance dashboard",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578998": {
+  "title": "[Launched] Generally Available: Fuzzy string match is available across Microsoft SQL offerings",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578989": {
+  "title": "[In preview] Public Preview: Task Queues for Azure Functions durable task scheduler",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578980": {
+  "title": "[In preview] Public Preview: Azure Functions Network Troubleshooter v2",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578975": {
+  "title": "[In preview] Public Preview: OS-level dependency support via containers for Azure Functions Flex Consumption",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578845": {
+  "title": "[In preview] Public Preview: Hosted Skill and Agent Bindings for Azure Functions",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578839": {
+  "title": "[In preview] Public Preview: Geo-redundancy on Azure App Service",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578829": {
+  "title": "[Launched] Generally Available: Durable Task extension for Microsoft Agent Framework",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578824": {
+  "title": "[Launched] Generally Available: Private endpoints for Azure Functions durable task scheduler",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578817": {
+  "title": "[In preview] Public Preview: Azure App Service Builder",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578812": {
+  "title": "[Launched] Generally Available: Golang support on Azure Functions Flex Consumption",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578807": {
+  "title": "[In preview] Public Preview: Azure Functions support for Node.js 26",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578802": {
+  "title": "[In preview] Public Preview: Azure Functions support for Python 3.15",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578797": {
+  "title": "[In preview] Public Preview: Network Watcher rule recommendation",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578792": {
+  "title": "[In preview] Public Preview: Network Watcher Private Link support",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578787": {
+  "title": "[In preview] Public Preview: Network Watcher VNet Flow Logs enriched with networkInterfaceIP field",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578768": {
+  "title": "[Launched] Generally Available: Customer-managed keys for Azure Functions durable task scheduler",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578762": {
+  "title": "[In preview] Public Preview: Native disaster recovery for Azure Functions durable task scheduler",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578748": {
+  "title": "[In preview] Public Preview: Durable Task SDK for Go",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578623": {
+  "title": "[In preview] Public Preview: Azure Network Watcher – Resource health and topology in connection monitor tests",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578617": {
+  "title": "[In preview] Public Preview: Azure Network Watcher – Connection analyzer",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578611": {
+  "title": "[In preview] Public Preview: Azure Network Watcher – Auto-create connection monitor",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578602": {
+  "title": "[In preview] Public Preview: Azure Network Watcher – AI summary of connection troubleshoot results",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578579": {
+  "title": "[In preview] Public Preview: SQL Server 2025 support on Ubuntu 26.04 LTS",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578471": {
+  "title": "[Launched] Generally Available: Azure SQL updates for mid-November 2026",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578465": {
+  "title": "[Launched] Generally Available: Azure SQL Managed Instance updates for mid-November 2026",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578444": {
+  "title": "[In preview] Public Preview:  AI-assisted data modeler and other updates in Azure Cosmos DB extension for VS Code",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578439": {
+  "title": "[Launched] Generally Available: Azure Cosmos DB Shell",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578434": {
+  "title": "[In preview] Public Preview: Managed MCP Server in Azure Cosmos DB",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578314": {
+  "title": "[Launched] Generally Available: Azure HorizonDB now available in 15 regions",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578262": {
+  "title": "[In preview] Public Preview: Fine-grained role-based access control for databases and collections in Azure DocumentDB",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578255": {
+  "title": "[In preview] Public Preview: DocumentDB on Azure Local",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578242": {
+  "title": "[In preview] Public Preview: DocumentDB enabled by Azure Arc",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578237": {
+  "title": "[Launched] Generally Available: DocumentDB extension for VS Code",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578232": {
+  "title": "[In preview] Public Preview: Full-text search in Azure DocumentDB",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578172": {
+  "title": "[In preview] Public Preview: Azure Network Watcher – Packet capture insights",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578054": {
+  "title": "[Launched] Generally Available: Azure Cosmos DB SDK for Rust",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578049": {
+  "title": "[In preview] Public Preview: Embedding generation in Azure Cosmos DB",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578044": {
+  "title": "[Launched] Generally Available: Azure Backup for Azure Cosmos DB",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578033": {
+  "title": "[Launched] Generally Available: Zone-redundant Next-gen GP tier in Azure SQL Managed Instance",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=578028": {
+  "title": "[Launched] Generally Available: Azure SQL Managed Instance link support for availability groups with multiple databases",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=577599": {
+  "title": "[In preview] Public Preview: Shard-level metrics in Azure Managed Redis",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=577594": {
+  "title": "[In preview] Public Preview: Redis 8 in Azure Managed Redis",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/updates?id=577589": {
+  "title": "[In preview] Public Preview: IP filtering in Azure Managed Redis",
+  "date": "2026-11-17T20:00:32+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/": {
+  "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
+  "date": "2026-11-17T18:35:00+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/": {
+  "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
+  "date": "2026-11-17T18:35:00+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/": {
+  "title": "Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI",
+  "date": "2026-11-17T18:35:00+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/": {
+  "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
+  "date": "2026-11-17T18:20:00+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/": {
+  "title": "Continuous improvement comes to Microsoft Foundry",
+  "date": "2026-11-17T18:15:00+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/": {
+  "title": "Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent",
+  "date": "2026-11-17T18:05:00+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032": {
+  "title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry",
+  "date": "2026-11-06T19:08:44+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/en-us/blog/stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous-discipline/": {
+  "title": "Stop treating agents as one-off projects and start running them as a continuous discipline",
+  "date": "2026-11-05T17:00:00+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/": {
+  "title": "Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200",
+  "date": "2026-11-05T16:00:00+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://azure.microsoft.com/en-us/blog/predicting-and-detecting-failures-how-azure-strengthens-reliability-for-mission-critical-workloads/": {
+  "title": "Predicting and detecting failures: How Azure strengthens reliability for mission-critical workloads",
+  "date": "2026-11-04T16:00:00+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official"
+ },
+ "https://www.digitalocean.com/blog/now-generally-available-insights": {
+  "title": "DigitalOcean Insights is now generally available: Unified observability across every layer of your stack",
+  "date": "2026-11-24T14:30:00.047000+00:00",
+  "tags": [
+   "DigitalOcean"
+  ],
+  "cat": "official"
+ },
+ "https://www.digitalocean.com/blog/v5-droplets-vs-dedicated-premium-benchmark": {
+  "title": "Benchmarking v5 Droplets: what the numbers say across real workloads",
+  "date": "2026-11-19T19:38:30.752000+00:00",
+  "tags": [
+   "DigitalOcean"
+  ],
+  "cat": "official"
+ },
+ "https://www.digitalocean.com/blog/cve-2026-99312-kvm-patch": {
+  "title": "Virtualization, Responsible Disclosure, and CVE-2026-99312",
+  "date": "2026-11-19T17:13:35.207000+00:00",
+  "tags": [
+   "DigitalOcean"
+  ],
+  "cat": "official"
+ },
+ "https://www.digitalocean.com/blog/ai-agents-incident-response-microvms": {
+  "title": "Build an On-Call Team of AI Agents on DigitalOcean MicroVMs",
+  "date": "2026-11-18T22:22:27.698000+00:00",
+  "tags": [
+   "DigitalOcean"
+  ],
+  "cat": "official"
+ },
+ "https://www.digitalocean.com/blog/different-by-design": {
+  "title": "Different by Design: Why We Built the AI-Native Cloud",
+  "date": "2026-11-18T18:15:00.045000+00:00",
+  "tags": [
+   "DigitalOcean"
+  ],
+  "cat": "official"
+ },
+ "https://www.digitalocean.com/blog/qm-ycombinator-digitalocean-one-click": {
+  "title": "QM, Y Combinator's Open-Source Agent Harness, Now Deploys in One Click on DigitalOcean",
+  "date": "2026-11-10T18:25:56.251000+00:00",
+  "tags": [
+   "DigitalOcean"
+  ],
+  "cat": "official"
+ },
+ "https://www.digitalocean.com/blog/introducing-cuttlefish": {
+  "title": "Introducing DigitalOcean Cuttlefish: Get more done with agents on the go",
+  "date": "2026-11-05T14:05:00.057000+00:00",
+  "tags": [
+   "DigitalOcean"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=Planned+Maintenance+%E2%80%93+Security+Credential+Updates+for+OpenPages&selected=announcement": {
+  "title": "Planned Maintenance – Security Credential Updates for OpenPages",
+  "date": "2026-11-19T13:39:07+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=Jobs+with+QPY+versions+older+than+13+are+no+longer+supported&selected=announcement": {
+  "title": "Jobs with QPY versions older than 13 are no longer supported",
+  "date": "2026-11-05T21:01:00+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=ACTION+REQUIRED%3A+Migrate+Direct+Link+Keys+from+HPCS+to+Secrets+Manager&selected=announcement": {
+  "title": "ACTION REQUIRED: Migrate Direct Link Keys from HPCS to Secrets Manager",
+  "date": "2026-11-23T20:03:42+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=Announcing+availability+of+Vault+Dedicated+Plan+from+IBM+Cloud+Secrets+Manager&selected=announcement": {
+  "title": "Announcing availability of Vault Dedicated Plan from IBM Cloud Secrets Manager",
+  "date": "2026-11-02T17:47:44+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=Upcoming+Public+TLS+Certificate+Lifetime+Changes+for+IBM+Cloud+Secrets+Manager+Customers&selected=announcement": {
+  "title": "Upcoming Public TLS Certificate Lifetime Changes for IBM Cloud Secrets Manager Customers",
+  "date": "2026-11-18T15:04:35+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=End+of+Maintenance+%28EoM%29+and+End+of+Life+%28EoL%29%3A+Citrix+ADC+Firmware+13.1+&selected=announcement": {
+  "title": "End of Maintenance (EoM) and End of Life (EoL): Citrix ADC Firmware 13.1",
+  "date": "2026-11-17T18:12:20+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=Announcing+scheduled+database+%28Db2%29+maintenance+for+IBM+OpenPages+as+a+Service&selected=announcement": {
+  "title": "Announcing scheduled database (Db2) maintenance for IBM OpenPages as a Service",
+  "date": "2026-11-10T12:45:24+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=Cloud+Shell+is+transitioning+to+IBM+Paver+Shell&selected=announcement": {
+  "title": "Cloud Shell is transitioning to IBM Paver Shell",
+  "date": "2026-11-10T12:41:22+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=End+of+Support+Notices+%E2%80%93+November+2026&selected=announcement": {
+  "title": "End of Support Notices – November 2026",
+  "date": "2026-11-18T22:08:55+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=Announcing+scheduled+Db2+database+maintenance+for+IBM+watsonx.governance&selected=announcement": {
+  "title": "Announcing scheduled Db2 database maintenance for IBM watsonx.governance",
+  "date": "2026-11-10T12:46:40+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=Announcing+Site-to-Site+VPN+with+Cross-Zone+High+Availability+&selected=announcement": {
+  "title": "Announcing Site-to-Site VPN with Cross-Zone High Availability",
+  "date": "2026-11-02T21:53:32+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=ibm_chicago%2C+our+latest+Nighthawk+r2+QPU%2C+is+now+available&selected=announcement": {
+  "title": "ibm_chicago, our latest Nighthawk r2 QPU, is now available",
+  "date": "2026-11-03T17:42:47+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=Functional+updates+and+fixes+made+available+on+10+Nov+2026+are+now+available+in+more+regions&selected=release-notes": {
+  "title": "Functional updates and fixes made available on 10 Nov 2026 are now available in more regions",
+  "date": "2026-11-17T00:00:00+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=Openshift+AI+cluster+addon+patch+updates&selected=release-notes": {
+  "title": "Openshift AI cluster addon patch updates",
+  "date": "2026-11-10T00:00:00+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=Satellite+Connector+agent+image+version+code1215code&selected=release-notes": {
+  "title": "Satellite Connector agent image version code1215code",
+  "date": "2026-11-03T00:00:00+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=New+IBM+Cloud+Kubernetes+Service+version+137&selected=release-notes": {
+  "title": "New IBM Cloud Kubernetes Service version 137",
+  "date": "2026-11-03T00:00:00+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=Operator+management+capabilities+in+the+IBM+Cloud+catalog+are+being+deprecated&selected=release-notes": {
+  "title": "Operator management capabilities in the IBM Cloud catalog are being deprecated",
+  "date": "2026-11-25T00:00:00+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=New+Migrate+Classic+clusters+to+VPC+by+using+the+migration+wizard&selected=release-notes": {
+  "title": "New Migrate Classic clusters to VPC by using the migration wizard",
+  "date": "2026-11-02T00:00:00+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=Unified+email+domain+management+and+SMTP+configurations&selected=release-notes": {
+  "title": "Unified email domain management and SMTP configurations",
+  "date": "2026-11-06T00:00:00+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=Expanded+boot+volume+capacity+for+firstgeneration+profiles+select+availability&selected=release-notes": {
+  "title": "Expanded boot volume capacity for firstgeneration profiles select availability",
+  "date": "2026-11-06T00:00:00+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=Expansion+of+Flex+profiles+select+availability&selected=release-notes": {
+  "title": "Expansion of Flex profiles select availability",
+  "date": "2026-11-02T00:00:00+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://cloud.ibm.com/status?query=Connect+with+a+live+support+engineer+from+IBM+Paver&selected=release-notes": {
+  "title": "Connect with a live support engineer from IBM Paver",
+  "date": "2026-11-03T00:00:00+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2026/11/atf-connectivity-solution-award": {
+  "title": "Huawei's Real 5G Microwave Backhaul Solution Wins \"Connectivity Solution of the Year\" at Africa Tech Festival 2026",
+  "date": "2026-11-30T15:55:19.732144+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2026/11/wireless-documentary": {
+  "title": "Huawei Chronicles 30 Years of Wireless Innovation in a Documentary for the First Time",
+  "date": "2026-11-26T11:29:52.008172+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2026/11/datastorage-gartner": {
+  "title": "Huawei Recognized as a Market Shaper in the November 2026 Gartner® Emerging Market Quadrant™ for AI Data Storage — Established Vendors",
+  "date": "2026-11-26T09:46:06.240654+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2026/11/5ga-skyline-tourism": {
+  "title": "Turkcell and Huawei Deploy World First 5G-A Low-Altitude Commercial Network for Skyline Tourism in Cappadocia",
+  "date": "2026-11-25T15:04:25.520536+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2026/11/innovation-ip-forum": {
+  "title": "Invent to Excel, Open to Empower",
+  "date": "2026-11-25T09:55:57.359331+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2026/11/statement-on-jury-verdict": {
+  "title": "Statement on the Jury Verdict in the U.S. District Court for the Eastern District of New York",
+  "date": "2026-11-25T05:42:47.754670+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2026/11/ipnetwork-africa-forum": {
+  "title": "Strengthening Africa's Network Security and Resilience Foundation for Digital Growth in the AI Era",
+  "date": "2026-11-24T14:16:30.660251+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2019/10/huawei-ai-data-protection-challenges-responses-data-regulators": {
+  "title": "Huawei Explores AI and Data Protection Challenges and Responses with Data Regulators",
+  "date": "2026-11-23T14:27:26.263677+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2016/5/uks-leading-smart-cities": {
+  "title": "London and Bristol crowned UK’s leading smart cities",
+  "date": "2026-11-23T14:09:15.799870+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2026/11/adn-ais-innovation-center": {
+  "title": "AIS and Huawei Jointly Launch the First AN Innovation Center Outside China, Opening a New Chapter in L4 Commercial Deployment",
+  "date": "2026-11-20T14:35:07.956472+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2026/11/otf-agentic-operations": {
+  "title": "Establishing Telecom-Grade Secure and Reliable Network Operations in AI Era to Steadily Advance Agentic Operations",
+  "date": "2026-11-20T14:33:00.014447+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2026/11/agenticcore-whitepaper": {
+  "title": "Huawei Launches Next-Gen Core Evolution White Paper and AgenticCore Solution",
+  "date": "2026-11-19T17:17:44.207730+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2026/11/u6ghz-vitaaau-retinamimo": {
+  "title": "Vodacom and Huawei Unveil U6GHz Innovations, Building a Solid Wireless Connectivity Foundation for Africa's Digital Economy",
+  "date": "2026-11-19T14:40:58.820741+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2026/11/real5g-elaa-easyseries": {
+  "title": "Real 5G Cross-Gen Experience Lights Up Africa's Digital Economy",
+  "date": "2026-11-19T11:55:04.845418+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2026/11/5ga-wind-farm": {
+  "title": "China Unicom and Huawei Build a \"5G-AxAI\" Smart Wind Farm Cluster Benchmark for Inner Mongolia Energy Group",
+  "date": "2026-11-17T15:26:27.807467+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2026/11/globaldata-small-cell-soleleader": {
+  "title": "Huawei Retains Top Spot as Sole Leader in GlobalData's 2026 Small Cells Competitiveness Landscape Assessment",
+  "date": "2026-11-16T09:39:39.055895+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2026/11/5ga-10gigabit-thermal": {
+  "title": "China Unicom and Huawei Build the Industry's First Dual Ten-Gigabit Smart Thermal Power Private Network",
+  "date": "2026-11-13T16:46:21.015930+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2026/3/mwc-green-resilience": {
+  "title": "Huawei Hosted Green &amp; Resilience Elite Club: Accelerating Green &amp; Resilient Networks to Enable CHB Collaborative Development",
+  "date": "2026-11-12T20:22:06.562934+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2022/7/spark-thailand-startup-competition": {
+  "title": "Huawei Launches Spark Ignite 2022 for Thai Start-ups",
+  "date": "2026-11-12T20:22:06.558943+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://www.huawei.com/en/news/2019/4/huawei-design-guide-campus-wi-fi-networks": {
+  "title": "Huawei Releases “Design Guide for Campus Wi-Fi Networks in the Wi-Fi 6 Era v1.0” White Paper",
+  "date": "2026-11-12T20:22:06.469339+00:00",
+  "tags": [
+   "Huawei News"
+  ],
+  "cat": "official"
+ },
+ "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/": {
+  "title": "Kubernetes v1.38 Sneak Peek",
+  "date": "2026-11-23T16:00:00+00:00",
+  "tags": [
+   "Kubernetes"
+  ],
+  "cat": "tools"
+ },
+ "https://kubernetes.io/blog/2026/11/16/ipvs-removal/": {
+  "title": "Scheduling the removal of the kube-proxy IPVS backend",
+  "date": "2026-11-16T18:35:00+00:00",
+  "tags": [
+   "Kubernetes"
+  ],
+  "cat": "tools"
+ },
+ "https://www.docker.com/blog/prove-your-ai-agent-guardrails-work/": {
+  "title": "Prove your AI agent guardrails work",
+  "date": "2026-11-25T16:57:00+00:00",
+  "tags": [
+   "Docker"
+  ],
+  "cat": "tools"
+ },
+ "https://www.docker.com/blog/docker-patches-java4shell-and-the-nginx-http-2-with-docker-hardened-images/": {
+  "title": "Docker patches Java4Shell and the NGINX HTTP/2 with Docker Hardened Images",
+  "date": "2026-11-19T17:38:08+00:00",
+  "tags": [
+   "Docker"
+  ],
+  "cat": "tools"
+ },
+ "https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/": {
+  "title": "Meet the New Docker: Built to Run on Trust",
+  "date": "2026-11-19T17:00:00+00:00",
+  "tags": [
+   "Docker"
+  ],
+  "cat": "tools"
+ },
+ "https://www.docker.com/blog/agentic-ai-security-docker-governance/": {
+  "title": "The Trust Layer: Securing Agentic AI with Docker AI Governance",
+  "date": "2026-11-18T14:00:00+00:00",
+  "tags": [
+   "Docker"
+  ],
+  "cat": "tools"
+ },
+ "https://www.docker.com/blog/docker-sandboxes-firecrawl-web-access/": {
+  "title": "Give sandboxed agents live web access with the Firecrawl kit for Docker Sandboxes",
+  "date": "2026-11-16T14:00:00+00:00",
+  "tags": [
+   "Docker"
+  ],
+  "cat": "tools"
+ },
+ "https://www.docker.com/blog/docker-sandboxes-vs-containers/": {
+  "title": "Docker Sandboxes vs. Containers: Choosing the Right Isolation for AI Agents",
+  "date": "2026-11-06T03:17:04+00:00",
+  "tags": [
+   "Docker"
+  ],
+  "cat": "tools"
+ },
+ "https://www.docker.com/blog/docker-activestate-trusted-content/": {
+  "title": "Docker and ActiveState Extending Secure Defaults to the Packages Developers Install",
+  "date": "2026-11-05T15:28:22+00:00",
+  "tags": [
+   "Docker"
+  ],
+  "cat": "tools"
+ },
+ "https://www.docker.com/blog/cncf-score-project-improved-its-security-posture-by-joining-the-docker-sponsored-open-source-program/": {
+  "title": "CNCF Score project improved its security posture by joining the Docker-Sponsored Open Source Program",
+  "date": "2026-11-05T14:00:00+00:00",
+  "tags": [
+   "Docker"
+  ],
+  "cat": "tools"
+ },
+ "https://www.docker.com/blog/docker-blueprint-alliance-agent-baseline/": {
+  "title": "The Ecosystem is the Answer: Docker, the Blueprint Alliance, and the Importance of Collaboration in the Agentic Era",
+  "date": "2026-11-02T14:00:00+00:00",
+  "tags": [
+   "Docker"
+  ],
+  "cat": "tools"
+ },
+ "https://www.docker.com/blog/docker-sandbox-code-checkout-workflows/": {
+  "title": "Where should your code live in a Docker Sandbox?",
+  "date": "2026-11-02T14:00:00+00:00",
+  "tags": [
+   "Docker"
+  ],
+  "cat": "tools"
+ },
+ "https://www.hashicorp.com/blog/terraform-introduces-tfpolicy-support-for-stacks-scim-support-and-more": {
+  "title": "Terraform introduces tfpolicy support for Stacks, SCIM support, and more",
+  "date": "2026-11-23T19:00:00+00:00",
+  "tags": [
+   "HashiCorp / Terraform"
+  ],
+  "cat": "tools"
+ },
+ "https://www.hashicorp.com/blog/nomad-in-2026-a-year-of-scale-security-and-ecosystem-velocity": {
+  "title": "Nomad in 2026: A Year of Scale, Security, and Ecosystem Velocity",
+  "date": "2026-11-20T17:00:00+00:00",
+  "tags": [
+   "HashiCorp / Terraform"
+  ],
+  "cat": "tools"
+ },
+ "https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault": {
+  "title": "Building a secure foundation for AI on Kubernetes with HashiCorp Vault",
+  "date": "2026-11-18T17:00:00+00:00",
+  "tags": [
+   "HashiCorp / Terraform"
+  ],
+  "cat": "tools"
+ },
+ "https://www.hashicorp.com/blog/from-exposed-secrets-to-managed-credentials": {
+  "title": "From exposed secrets to managed credentials: Reducing credential risk across the application lifecycle",
+  "date": "2026-11-17T08:00:00+00:00",
+  "tags": [
+   "HashiCorp / Terraform"
+  ],
+  "cat": "tools"
+ },
+ "https://www.hashicorp.com/blog/hcp-introduces-ibmid-support-and-new-enterprise-governance-capabilities": {
+  "title": "HCP introduces IBMid support and new enterprise governance capabilities",
+  "date": "2026-11-16T17:00:00+00:00",
+  "tags": [
+   "HashiCorp / Terraform"
+  ],
+  "cat": "tools"
+ },
+ "https://www.hashicorp.com/blog/from-insight-to-action-improving-infrastructure-risk-posture-with-terraform-and-c": {
+  "title": "From insight to action: improving infrastructure risk posture with Terraform and Concert",
+  "date": "2026-11-10T17:00:00+00:00",
+  "tags": [
+   "HashiCorp / Terraform"
+  ],
+  "cat": "tools"
+ },
+ "https://www.hashicorp.com/blog/consul-210-advancing-secure-resilient-connectivity-for-modern-and-agentic-applica": {
+  "title": "Consul 2.1.0: Advancing secure, resilient connectivity for modern and agentic applications",
+  "date": "2026-11-06T08:00:00+00:00",
+  "tags": [
+   "HashiCorp / Terraform"
+  ],
+  "cat": "tools"
+ },
+ "https://www.hashicorp.com/blog/migrate-sentinel-and-opa-policies-to-terraform-policy-faster": {
+  "title": "Migrate Sentinel and OPA policies to Terraform policy faster with the Terraform policy agent",
+  "date": "2026-11-05T17:00:00+00:00",
+  "tags": [
+   "HashiCorp / Terraform"
+  ],
+  "cat": "tools"
+ },
+ "https://www.hashicorp.com/blog/secure-ai-credentials-from-discovery-to-remediation-with-vault-radar-and-vault": {
+  "title": "Secure AI credentials from discovery to remediation with Vault Radar and Vault",
+  "date": "2026-11-05T17:00:00+00:00",
+  "tags": [
+   "HashiCorp / Terraform"
+  ],
+  "cat": "tools"
+ },
+ "https://www.hashicorp.com/blog/introducing-ibm-cloud-secrets-manager-vault-dedicated": {
+  "title": "Introducing IBM Cloud Secrets Manager Vault Dedicated: HashiCorp Vault Enterprise, managed by IBM",
+  "date": "2026-11-03T08:00:00+00:00",
+  "tags": [
+   "HashiCorp / Terraform"
+  ],
+  "cat": "tools"
+ },
+ "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps": {
+  "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+  "date": "2026-11-30T23:04:03+00:00",
+  "tags": [
+   "GitHub"
+  ],
+  "cat": "tools"
+ },
+ "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026": {
+  "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+  "date": "2026-11-30T21:12:27+00:00",
+  "tags": [
+   "GitHub"
+  ],
+  "cat": "tools"
+ },
+ "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains": {
+  "title": "Automation and more in GitHub Copilot for JetBrains",
+  "date": "2026-11-30T19:59:59+00:00",
+  "tags": [
+   "GitHub"
+  ],
+  "cat": "tools"
+ },
+ "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes": {
+  "title": "GitHub Code Quality enablement and disablement fixes",
+  "date": "2026-11-30T19:41:45+00:00",
+  "tags": [
+   "GitHub"
+  ],
+  "cat": "tools"
+ },
+ "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages": {
+  "title": "npm batch approval releases for staged packages",
+  "date": "2026-11-30T17:36:51+00:00",
+  "tags": [
+   "GitHub"
+  ],
+  "cat": "tools"
+ },
+ "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization": {
+  "title": "Copilot code review billing will default to the organization",
+  "date": "2026-11-25T22:18:03+00:00",
+  "tags": [
+   "GitHub"
+  ],
+  "cat": "tools"
+ },
+ "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com": {
+  "title": "More predictable notifications on GitHub.com",
+  "date": "2026-11-24T16:40:59+00:00",
+  "tags": [
+   "GitHub"
+  ],
+  "cat": "tools"
+ },
+ "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview": {
+  "title": "Issue statuses and repository boards are in public preview",
+  "date": "2026-11-23T20:37:11+00:00",
+  "tags": [
+   "GitHub"
+  ],
+  "cat": "tools"
+ },
+ "https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack": {
+  "title": "Secret scanning reduces false positives for Slack",
+  "date": "2026-11-23T18:32:59+00:00",
+  "tags": [
+   "GitHub"
+  ],
+  "cat": "tools"
+ },
+ "https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats": {
+  "title": "Code coverage uploads now flag invalid report formats",
+  "date": "2026-11-23T15:28:36+00:00",
+  "tags": [
+   "GitHub"
+  ],
+  "cat": "tools"
+ },
+ "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/": {
+  "title": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
+  "date": "2026-11-30T21:25:45+00:00",
+  "tags": [
+   "CNCF"
+  ],
+  "cat": "tools"
+ },
+ "https://www.cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc/": {
+  "title": "Leaving vSphere behind: Rebuilding a 2,500-VM test lab on KubeVirt with KubeVirtBMC",
+  "date": "2026-11-30T12:30:00+00:00",
+  "tags": [
+   "CNCF"
+  ],
+  "cat": "tools"
+ },
+ "https://www.cncf.io/blog/2026/11/27/control-the-harness-own-your-sovereignty/": {
+  "title": "Control the harness, own your sovereignty",
+  "date": "2026-11-27T09:44:00+00:00",
+  "tags": [
+   "CNCF"
+  ],
+  "cat": "tools"
+ },
+ "https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote/": {
+  "title": "🚀 The story behind “Drone 2”: My KubeCon + CloudNativeCon North America 2026 keynote",
+  "date": "2026-11-25T12:30:00+00:00",
+  "tags": [
+   "CNCF"
+  ],
+  "cat": "tools"
+ },
+ "https://www.cncf.io/blog/2026/11/20/when-a-sync-window-closes-how-argo-cd-self-heal-skipped-the-migration-hook/": {
+  "title": "When a sync window closes: How Argo CD self-heal skipped the migration hook",
+  "date": "2026-11-20T12:30:00+00:00",
+  "tags": [
+   "CNCF"
+  ],
+  "cat": "tools"
+ },
+ "https://www.cncf.io/blog/2026/11/19/how-to-support-your-app-on-kubernetes-environments-you-dont-control/": {
+  "title": "How to support your app on Kubernetes environments you don’t control",
+  "date": "2026-11-19T11:18:00+00:00",
+  "tags": [
+   "CNCF"
+  ],
+  "cat": "tools"
+ },
+ "https://www.cncf.io/blog/2026/11/18/optimizing-kubernetes-admission-control-where-kyvernos-cel-admission-cost-actually-goes/": {
+  "title": "Optimizing Kubernetes admission control: Where Kyverno’s CEL admission cost actually goes",
+  "date": "2026-11-18T12:30:00+00:00",
+  "tags": [
+   "CNCF"
+  ],
+  "cat": "tools"
+ },
+ "https://www.cncf.io/blog/2026/11/17/is-your-opentelemetry-pipeline-becoming-a-performance-bottleneck/": {
+  "title": "Is your OpenTelemetry pipeline becoming a performance bottleneck?",
+  "date": "2026-11-17T12:21:00+00:00",
+  "tags": [
+   "CNCF"
+  ],
+  "cat": "tools"
+ },
+ "https://www.cncf.io/blog/2026/11/16/your-runtime-security-tool-is-not-your-baseline-silos-dressed-as-autonomy-in-cloud-native-teams/": {
+  "title": "Your runtime security tool is not your baseline: Silos dressed as autonomy in cloud native teams",
+  "date": "2026-11-17T00:00:00+00:00",
+  "tags": [
+   "CNCF"
+  ],
+  "cat": "tools"
+ },
+ "https://www.cncf.io/announcements/2026/11/12/cncf-recognizes-cloud-native-champions-in-2026-community-awards/": {
+  "title": "CNCF Recognizes Cloud Native Champions in 2026 Community Awards",
+  "date": "2026-11-12T16:00:00+00:00",
+  "tags": [
+   "CNCF"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/pq-is-still-safe/": {
+  "title": "Post-quantum cryptography is still safe",
+  "date": "2026-12-01T01:04:14+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/search-for-agents/": {
+  "title": "Introducing Search for Agents",
+  "date": "2026-11-25T14:00:00+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/probing-dns-at-cloudflare/": {
+  "title": "Probing DNS at Cloudflare",
+  "date": "2026-11-23T14:00:00+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/ruby2shell-waf-protection/": {
+  "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
+  "date": "2026-11-20T20:24:38+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/phpaftershell-waf-protection/": {
+  "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
+  "date": "2026-11-20T20:00:45+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/nginx2root/": {
+  "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
+  "date": "2026-11-20T01:58:29+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/internet-traffic-2026-us-election/": {
+  "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
+  "date": "2026-11-19T14:00:00+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/open-clairic/": {
+  "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
+  "date": "2026-11-18T22:00:00+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/java4shell-waf-protection/": {
+  "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
+  "date": "2026-11-18T14:52:10+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/quad9-withdrawal-from-france/": {
+  "title": "Quad9’s withdrawal from France: A canary in the coal mine",
+  "date": "2026-11-17T20:24:27+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/kitesurf-open-source/": {
+  "title": "Kitesurf is now open source",
+  "date": "2026-11-13T20:20:21+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/": {
+  "title": "Adapting to AI penetration testing orchestrators: The Modern Security Model",
+  "date": "2026-11-13T19:26:07+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/spend-management/": {
+  "title": "Introducing Spend Management: Spending limits and alerts for Cloudflare",
+  "date": "2026-11-13T14:00:00+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/choosing-quepaxa/": {
+  "title": "Choosing QuePaxa, an unusual consensus algorithm",
+  "date": "2026-11-11T14:24:46+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/launching-vite-ecosystem-fund/": {
+  "title": "Launching the Vite Ecosystem Fund",
+  "date": "2026-11-09T13:00:00+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/vole-mole/": {
+  "title": "The post-quantum future of web privacy",
+  "date": "2026-11-06T14:00:00+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/trusted-agent-delegation/": {
+  "title": "Agents aren’t humans (but they kinda are)",
+  "date": "2026-11-05T17:03:04+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/personal-agents-visibility-control/": {
+  "title": "See the agents, set the terms: New visibility and control for personal agents",
+  "date": "2026-11-04T14:00:00+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/zero-wire/": {
+  "title": "Introducing Zero Wire, a hub for investigating critical Internet vulnerabilities",
+  "date": "2026-11-03T14:00:00+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://blog.cloudflare.com/dns-targeted-zone-builds/": {
+  "title": "How we halved DNS build delay and cut memory use by 85%",
+  "date": "2026-11-02T14:00:00+00:00",
+  "tags": [
+   "Cloudflare"
+  ],
+  "cat": "tools"
+ },
+ "https://dev.to/meghana_peddimshetti_5043/building-reliable-software-modern-testing-strategies-every-development-team-should-follow-1d63": {
+  "title": "Building Reliable Software: Modern Testing Strategies Every Development Team Should Follow",
+  "date": "2026-12-01T05:16:17+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/lyraalishaikh/your-logs-were-dropped-before-you-looked-practical-journald-on-linux-24l3": {
+  "title": "Your Logs Were Dropped Before You Looked: Practical journald on Linux",
+  "date": "2026-12-01T05:06:12+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/dragonhound/one-night-with-my-llm-code-auditor-27-findings-5-wrong-11-fixes-proven-by-a-failing-test-4chn": {
+  "title": "One night with my LLM code auditor: 27 findings, 5 wrong, 11 fixes proven by a failing test",
+  "date": "2026-12-01T05:03:28+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/baileyrobinson/choosing-a-jira-server-replacement-for-an-air-gapped-environment-2oi4": {
+  "title": "Choosing a Jira Server Replacement for an Air-Gapped Environment",
+  "date": "2026-12-01T05:01:06+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/gokul_krishna_5cb68b2138c/testing-ai-voice-agents-before-production-simulated-callers-regression-suites-and-the-metrics-2l8g": {
+  "title": "Testing AI Voice Agents Before Production: Simulated Callers, Regression Suites and the Metrics That Matter (With 7 Platforms)",
+  "date": "2026-12-01T04:40:57+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/ragleap/four-ragleap-releases-voice-activity-detection-llm-tool-schemas-observability-and-kubernetes-ops-4217": {
+  "title": "Four RagLeap Releases: Voice Activity Detection, LLM Tool Schemas, Observability and Kubernetes Ops",
+  "date": "2026-12-01T04:34:47+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/errorbudget/grafana-oncall-oss-after-the-archive-how-to-keep-phone-call-and-sms-alerts-working-2026-48bj": {
+  "title": "Grafana OnCall OSS after the archive: how to keep phone-call and SMS alerts working (2026)",
+  "date": "2026-12-01T04:34:39+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/honeykiran/the-shift-report-episode-1-the-calm-shift-2lpd": {
+  "title": "The Shift Report — Episode 1: The Calm Shift",
+  "date": "2026-12-01T04:33:48+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/emree_demir/die-besten-kostenlosen-trello-alternativen-im-vergleich-3e53": {
+  "title": "Die besten kostenlosen Trello-Alternativen im Vergleich",
+  "date": "2026-12-01T04:31:36+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/hoelee/one-hostname-for-a-public-tracker-and-an-sso-gated-dashboard-4hlk": {
+  "title": "One Hostname for a Public Tracker and an SSO-Gated Dashboard",
+  "date": "2026-12-01T04:25:50+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/__3381495fd2b/using-openssh-from-powershell-a-practical-ssh-workflow-3ldl": {
+  "title": "Using OpenSSH from PowerShell: A Practical SSH Workflow",
+  "date": "2026-12-01T04:24:19+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/__3381495fd2b/choosing-an-sftp-client-match-the-tool-to-the-transfer-ia7": {
+  "title": "Choosing an SFTP Client: Match the Tool to the Transfer",
+  "date": "2026-12-01T04:24:02+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/muhammad_zeeshan_c5b0bf5b/mastering-selinux-rhel-centos-policies-22j5": {
+  "title": "Mastering SELinux RHEL CentOS Policies",
+  "date": "2026-12-01T04:13:28+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/mhmodzori/cloud-storage-basics-sync-backup-and-how-to-keep-your-files-safe-204m": {
+  "title": "Cloud Storage Basics: Sync, Backup and How to Keep Your Files Safe",
+  "date": "2026-12-01T03:51:22+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/omayrashraf/building-a-finops-ai-agent-for-aws-predict-analyze-and-optimize-cloud-spending-1e4b": {
+  "title": "Building a FinOps AI Agent for AWS: Predict, Analyze, and Optimize Cloud Spending",
+  "date": "2026-12-01T03:33:19+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/noahcontrolplane/disaster-recovery-services-that-spread-resources-across-multiple-regions-2026-how-many-regions-5cpo": {
+  "title": "Disaster Recovery Services That Spread Resources Across Multiple Regions (2026): How Many Regions Each Reaches",
+  "date": "2026-12-01T03:22:30+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/noahcontrolplane/cross-cloud-data-transfer-costs-compared-2026-what-aws-azure-google-cloud-and-oracle-charge-1c6c": {
+  "title": "Cross-Cloud Data Transfer Costs Compared (2026): What AWS, Azure, Google Cloud and Oracle Charge Between Clouds",
+  "date": "2026-12-01T03:21:54+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/noahcontrolplane/cloud-disaster-recovery-for-legacy-system-migration-2026-which-tools-support-aix-ibm-i-and-1p4b": {
+  "title": "Cloud Disaster Recovery for Legacy System Migration (2026): Which Tools Support AIX, IBM i and Mainframe, and Which Fail Back",
+  "date": "2026-12-01T03:21:25+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/noahcontrolplane/multi-region-networking-limits-on-aws-azure-and-google-cloud-2026-peering-caps-transit-hub-3jlf": {
+  "title": "Multi-Region Networking Limits on AWS, Azure and Google Cloud (2026): Peering Caps, Transit Hub Quotas and Route Limits",
+  "date": "2026-12-01T03:20:58+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/noahcontrolplane/can-the-surviving-cloud-absorb-the-load-failover-capacity-for-active-active-on-aws-and-azure-2026-3kmb": {
+  "title": "Can the Surviving Cloud Absorb the Load? Failover Capacity for Active-Active on AWS and Azure (2026)",
+  "date": "2026-12-01T03:20:30+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/noahcontrolplane/what-platform-gives-a-small-devops-team-the-capabilities-of-a-platform-engineering-team-2026-cog": {
+  "title": "What Platform Gives a Small DevOps Team the Capabilities of a Platform Engineering Team? (2026)",
+  "date": "2026-12-01T03:19:48+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/aicheap/cloud-digest-2026-11-22-qwen4-max-launches-on-expanded-token-plans-tencent-debuts-hy4-flash-as-2171": {
+  "title": "Cloud Digest 2026-11-22: Qwen4-Max launches on expanded Token Plans, Tencent debuts Hy4 flash as 11.11 winds down",
+  "date": "2026-12-01T03:19:12+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/noahcontrolplane/the-best-alternatives-to-building-an-internal-developer-platform-on-kubernetes-2026-3g25": {
+  "title": "The Best Alternatives to Building an Internal Developer Platform on Kubernetes (2026)",
+  "date": "2026-12-01T03:19:03+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/koda2026/how-i-built-github-hot-reloading-for-hyna-stage-and-why-it-takes-3-5-seconds-not-instant-2061": {
+  "title": "How I Built GitHub Hot-Reloading for HYNA-Stage (And Why It Takes 3–5 Seconds, Not Instant)",
+  "date": "2026-12-01T03:00:18+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/aws-amplify-coding-agents/": {
+  "title": "AWS once again tries to make its Amplify app platform a thing",
+  "date": "2026-12-01T03:30:00+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/aws-c2-automated-reasoning/": {
+  "title": "AWS says its new tool finds the bugs the best AI models miss",
+  "date": "2026-12-01T03:30:00+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/aws-kiro-crew-shared-teams/": {
+  "title": "AWS’s Kiro Crew goes multiplayer with shared AI agent crews",
+  "date": "2026-12-01T03:30:00+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/google-overtakes-anthropic-openrouter/": {
+  "title": "Google overtook Anthropic in OpenRouter spend — for just one day",
+  "date": "2026-11-30T19:54:24+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/anthropic-claude-dependency-security/": {
+  "title": "Anthropic found 18,000 security holes in its own systems",
+  "date": "2026-11-30T18:14:45+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/jetbrains-ide-subscription-price-hikes/": {
+  "title": "“Our costs keep going up”: JetBrains hikes IDE prices again, by up to 38% in 16 months",
+  "date": "2026-11-30T18:11:43+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/agent-ready-schemas-cost-strategy/": {
+  "title": "The bill for agentic AI: Why agent-ready schemas are a cost strategy",
+  "date": "2026-11-30T18:00:00+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/five-ai-agent-memory-checks/": {
+  "title": "The five checks that show what your AI agent carries into its next session",
+  "date": "2026-11-30T17:00:00+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/cbom-post-quantum-cryptography/": {
+  "title": "Your SBOM lists the crypto library. Where does your app actually use RSA?",
+  "date": "2026-11-30T16:00:00+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/glm54-vs-sonnet55-coding/": {
+  "title": "GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens",
+  "date": "2026-11-30T14:00:00+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/attribute-aws-ai-spend/": {
+  "title": "Three AI agents share one IAM role. Which one ran up the bill?",
+  "date": "2026-11-29T16:00:00+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/ai-agent-data-reliability/": {
+  "title": "Why giving AI agents more data can actually make them less reliable",
+  "date": "2026-11-29T15:00:00+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/": {
+  "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
+  "date": "2026-11-28T20:51:19+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/cisa-kev-vulnerability-exposure/": {
+  "title": "CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?",
+  "date": "2026-11-28T17:00:00+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/shadow-ai-employee-retention/": {
+  "title": "Shadow AI is not just a tech problem; it’s a people problem, too",
+  "date": "2026-11-28T16:00:00+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/karpathy-claude-code-map/": {
+  "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+  "date": "2026-11-28T15:30:00+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/aws-nitro-sandboxes-agents/": {
+  "title": "AWS Nitro Sandboxes give AI agents a place to run",
+  "date": "2026-11-27T19:16:41+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/ntt-space-computing-networking/": {
+  "title": "Houston, we have a networking problem: Why NTT thinks space computing is the final frontier",
+  "date": "2026-11-27T17:00:00+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/vercel-workflow-sdk-harness/": {
+  "title": "Vercel’s CEO thinks the next big AI speedup won’t come from smarter models",
+  "date": "2026-11-27T16:50:06+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/vmware-private-cloud-kubernetes/": {
+  "title": "A year from now, VMware wants AI troubleshooting your private cloud",
+  "date": "2026-11-27T16:07:11+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/cognition-swe21-coding-model/": {
+  "title": "Same coding model, 10x the token speed. How did Cognition do it?",
+  "date": "2026-11-27T16:05:59+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/cloudflare-agent-search-endpoint/": {
+  "title": "Cloudflare now lets websites add search for AI agents with a single toggle. Site owners foot the query bill.",
+  "date": "2026-11-26T18:46:47+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/protecting-enterprise-ai-data/": {
+  "title": "AI wrote the code. Can your test data tell you if it works?",
+  "date": "2026-11-26T16:18:49+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/ai-agents-remote-sandboxes/": {
+  "title": "A developer ran 50 agents at once. Then his Mac became the bottleneck.",
+  "date": "2026-11-26T16:12:29+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/cognition-devin-automated-engineering/": {
+  "title": "Some software engineers aren’t even downloading code anymore — here’s how they work instead",
+  "date": "2026-11-26T12:53:43+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://thenewstack.io/anthropic-siren-sandbox-escape/": {
+  "title": "Anthropic set more than 1,700 traps for Claude — what it found is both reassuring and unsettling",
+  "date": "2026-11-25T19:45:18+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community"
+ },
+ "https://vinayakpandey-7997.medium.com/stop-shipping-vulnerable-amis-an-inspector-gated-ec2-image-builder-pipeline-b4dbc66543e0": {
+  "title": "Stop Shipping Vulnerable AMIs: An Inspector-Gated EC2 Image Builder Pipeline",
+  "date": "2026-12-01T05:08:14+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community"
+ },
+ "https://medium.com/@muthuselvi.antryk/deploy-a-hugging-face-model-to-a-live-api-in-10-minutes-with-git-push-0faf9baa2ad9": {
+  "title": "Deploy a Hugging Face Model to a Live API in 10 Minutes with Git Push",
+  "date": "2026-12-01T05:30:20+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community"
+ },
+ "https://medium.com/@rajputuma142/how-to-choose-the-right-it-career-path-a-practical-guide-to-in-demand-technology-skills-ce85988ee1af": {
+  "title": "How to Choose the Right IT Career Path: A Practical Guide to In-Demand Technology Skills",
+  "date": "2026-12-01T05:27:37+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community"
+ },
+ "https://medium.com/@royabhishek967/the-tunnels-were-up-the-app-was-still-down-2ee256254986": {
+  "title": "The Tunnels Were Up. The App Was Still Down",
+  "date": "2026-12-01T05:24:48+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community"
  }
 }
