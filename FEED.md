@@ -1,6 +1,6 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-01 10:55 UTC · 932 posts from the last 30 days_
+_Last updated: 2026-12-01 11:03 UTC · 945 posts from the last 30 days_
 
 
 ## 2026-12-15
@@ -51,7 +51,20 @@ _Last updated: 2026-12-01 10:55 UTC · 932 posts from the last 30 days_
 
 ## 2026-12-01
 
-- [Advanced and Gaming DDoS Add-Ons on ENTRONYX Dedicated Servers, Above the Included Basic Filter](https://dev.to/entronyx/advanced-and-gaming-ddos-add-ons-on-entronyx-dedicated-servers-above-the-included-basic-filter-3jhi) · `dev.to cloud`
+- [How fast do cloud Android phones and iOS simulators start for AI agents? Our benchmark data](https://dev.to/mobilebox/how-fast-do-cloud-android-phones-and-ios-simulators-start-for-ai-agents-our-benchmark-data-4d3k) · `dev.to cloud`
+- [How are teams aligning cloud & hybrid data center security with KSA compliance (NCA ECC / PDPL)?](https://dev.to/tek_afroz_74c31faadf46105/how-are-teams-aligning-cloud-hybrid-data-center-security-with-ksa-compliance-nca-ecc-pdpl-3en4) · `dev.to cloud`
+- [Advent of DevOps and Advent of Postgres 2026: One Small, Real Problem a Day This December](https://dev.to/devopsdaily/advent-of-devops-and-advent-of-postgres-2026-one-small-real-problem-a-day-this-december-5ce6) · `dev.to devops`
+- [How long Traefik keeps routing to a backend that's already gone](https://dev.to/alexgeorgiev17/how-long-traefik-keeps-routing-to-a-backend-thats-already-gone-24jp) · `dev.to devops`
+- [I bumped 36 dependencies and the lockfile got 77 entries smaller, and 59 of the ones that left were AWS](https://dev.to/daniel_pertu/i-bumped-36-dependencies-and-the-lockfile-got-77-entries-smaller-and-59-of-the-ones-that-left-were-49hn) · `dev.to devops`
+- [We pinned seven transitive dependencies in our desktop app, and not one of them can reach a user](https://dev.to/daniel_pertu/we-pinned-seven-transitive-dependencies-in-our-desktop-app-and-not-one-of-them-can-reach-a-user-2c14) · `dev.to devops`
+- [Our database has no managed backups, so one nightly workflow writes two archives, and its best check is a table of contents](https://dev.to/daniel_pertu/our-database-has-no-managed-backups-so-one-nightly-workflow-writes-two-archives-and-its-best-3a1d) · `dev.to devops`
+- [PyTorch Has No Authentication: How to Secure It](https://dev.to/securitystefan/pytorch-has-no-authentication-how-to-secure-it-i4g) · `dev.to devops`
+- [VPS vs. Bare-Metal Dedicated Servers (2026): Which One Should You Actually Buy?](https://medium.com/@guliamayank974/vps-vs-bare-metal-dedicated-servers-2026-which-one-should-you-actually-buy-efe7ac7a46b8) · `devops`
+- [Our lockfile resolves Prisma 5.22 and two native engines, and no line of our server has ever imported it](https://dev.to/daniel_pertu/our-lockfile-resolves-prisma-522-and-two-native-engines-and-no-line-of-our-server-has-ever-2ecj) · `dev.to devops`
+- [Idempotency for AI Agents: Safe Retries for Tool Calls](https://dev.to/kilowott_dx/idempotency-for-ai-agents-safe-retries-for-tool-calls-460) · `dev.to devops`
+- [What an MDR Analyst Checks in the First 5 Minutes After an Alert](https://dev.to/upriteservices/what-an-mdr-analyst-checks-in-the-first-5-minutes-after-an-alert-28hn) · `dev.to devops`
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@hadleylfsauerbhy277/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-ad19b09556e8) · `devops`
+- [Advanced and Gaming DDoS Add-Ons on ENTRONYX Dedicated Servers, Above the Included Basic Filter](https://dev.to/entronyx/advanced-and-gaming-ddos-add-ons-on-entronyx-dedicated-servers-above-the-included-basic-filter-3jhi) · `dev.to cloud` `dev.to devops`
 - [Why 3 Replicas Aren't Enough: 5 Counter-Intuitive Truths About Kubernetes Maintenance and PodDisruptionBudgets](https://dev.to/vectoralai/why-3-replicas-arent-enough-5-counter-intuitive-truths-about-kubernetes-maintenance-and-4833) · `dev.to devops`
 - [How to Scope and Execute a Monitoring Handoff When Your IT Team Can't Cover 24/7](https://dev.to/upriteservices/how-to-scope-and-execute-a-monitoring-handoff-when-your-it-team-cant-cover-247-3d95) · `dev.to devops`
 - [Managed Valkey on the ENTRONYX Price List: A Frankfurt Cache Line, Not a US Instance and Not a Self-Managed Redis Box](https://dev.to/entronyx/managed-valkey-on-the-entronyx-price-list-a-frankfurt-cache-line-not-a-us-instance-and-not-a-3he7) · `dev.to cloud` `dev.to devops`
