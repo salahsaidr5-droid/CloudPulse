@@ -1,6 +1,6 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-01 11:03 UTC · 945 posts from the last 30 days_
+_Last updated: 2026-12-01 11:19 UTC · 959 posts from the last 30 days_
 
 
 ## 2026-12-15
@@ -51,8 +51,21 @@ _Last updated: 2026-12-01 11:03 UTC · 945 posts from the last 30 days_
 
 ## 2026-12-01
 
+- [Do you build your Python SBOM from requirements.txt or from what is actually installed?](https://dev.to/alessio99xx/do-you-build-your-python-sbom-from-requirementstxt-or-from-what-is-actually-installed-5clc) · `dev.to devops`
+- [What was running on our cloud bill while nobody used it](https://dev.to/noahsalas/what-was-running-on-our-cloud-bill-while-nobody-used-it-4bdc) · `dev.to devops`
+- [PgBouncer Transaction Mode ERROR 42P05 & PostgreSQL FATAL 53300 Connection Exhaustion](https://dev.to/dev_in_the_fog/pgbouncer-transaction-mode-error-42p05-postgresql-fatal-53300-connection-exhaustion-1f15) · `dev.to devops`
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@austyngwdubuquesut474/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-560b2c157568) · `devops`
+- [AWS S3 403 AccessDenied: The 5-Layer Debugging Checklist When IAM Looks Right](https://dev.to/dev_in_the_fog/aws-s3-403-accessdenied-the-5-layer-debugging-checklist-when-iam-looks-right-176m) · `dev.to cloud` `dev.to devops`
+- [A failing disk alert sat unacknowledged for 10 days](https://dev.to/opservo/a-failing-disk-alert-sat-unacknowledged-for-10-days-4) · `dev.to devops`
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@velvazdparkerkaf330/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-a46cd653db54) · `devops`
+- [Four pnpm overrides, six scratch installs: on a fresh resolve they do nothing, on our old lockfile they closed 23 advisories](https://dev.to/daniel_pertu/four-pnpm-overrides-six-scratch-installs-on-a-fresh-resolve-they-do-nothing-on-our-old-lockfile-2a9e) · `dev.to devops`
+- [The OSI Model: How Your Message Travels Across the Internet](https://medium.com/@zod404/the-osi-model-how-your-message-travels-across-the-internet-bc64b6d10c75) · `devops`
+- [Our two packages share seven dependencies and agree on six, and 8 of the 16 we are behind on are whole major versions](https://dev.to/daniel_pertu/our-two-packages-share-seven-dependencies-and-agree-on-six-and-8-of-the-16-we-are-behind-on-are-1j63) · `dev.to devops`
+- [AI Writes Code Faster Now. So What Should Teams Actually Plan For?](https://medium.com/@zbytetech/ai-writes-code-faster-now-so-what-should-teams-actually-plan-for-c6a73f75f16c) · `devops`
 - [How fast do cloud Android phones and iOS simulators start for AI agents? Our benchmark data](https://dev.to/mobilebox/how-fast-do-cloud-android-phones-and-ios-simulators-start-for-ai-agents-our-benchmark-data-4d3k) · `dev.to cloud`
+- [I Studied the Most Notorious Linux Commands So You Don’t Have to Break Your Server](https://medium.com/@povbak7/i-studied-the-most-notorious-linux-commands-so-you-dont-have-to-break-your-server-baba7e6ed84d) · `devops`
 - [How are teams aligning cloud & hybrid data center security with KSA compliance (NCA ECC / PDPL)?](https://dev.to/tek_afroz_74c31faadf46105/how-are-teams-aligning-cloud-hybrid-data-center-security-with-ksa-compliance-nca-ecc-pdpl-3en4) · `dev.to cloud`
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@peggyajmilleryzw84/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-cb05f104700e) · `devops`
 - [Advent of DevOps and Advent of Postgres 2026: One Small, Real Problem a Day This December](https://dev.to/devopsdaily/advent-of-devops-and-advent-of-postgres-2026-one-small-real-problem-a-day-this-december-5ce6) · `dev.to devops`
 - [How long Traefik keeps routing to a backend that's already gone](https://dev.to/alexgeorgiev17/how-long-traefik-keeps-routing-to-a-backend-thats-already-gone-24jp) · `dev.to devops`
 - [I bumped 36 dependencies and the lockfile got 77 entries smaller, and 59 of the ones that left were AWS](https://dev.to/daniel_pertu/i-bumped-36-dependencies-and-the-lockfile-got-77-entries-smaller-and-59-of-the-ones-that-left-were-49hn) · `dev.to devops`
@@ -628,6 +641,7 @@ _Last updated: 2026-12-01 11:03 UTC · 945 posts from the last 30 days_
 - [Amazon SageMaker HyperPod now detects and recovers hung training jobs on Slurm clusters](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-slurm-hung-jobs/) · `AWS`
 - [Data + AI Anywhere: AlloyDB Omni integration with local models](https://cloud.google.com/blog/products/databases/alloydb-omni-integration-with-local-models/) · `Google Cloud`
 - [Google is named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM](https://cloud.google.com/blog/products/identity-security/google-is-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/) · `Google Cloud`
+- [Amazon SageMaker HyperPod extends AMI auto-patching to Slurm and inference on EKS](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-patching-slurm-eks-inference/) · `AWS`
 - [Protect identity data with point-in-time recovery in Amazon Cognito](https://aws.amazon.com/blogs/security/protect-identity-data-with-point-in-time-recovery-in-amazon-cognito/) · `AWS`
 - [Kubernetes v1.38 Sneak Peek](https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/) · `Kubernetes`
 - [Code coverage uploads now flag invalid report formats](https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats) · `GitHub`

@@ -7517,5 +7517,132 @@
   ],
   "cat": "community",
   "sent": true
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-patching-slurm-eks-inference/": {
+  "title": "Amazon SageMaker HyperPod extends AMI auto-patching to Slurm and inference on EKS",
+  "date": "2026-11-23T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": true
+ },
+ "https://dev.to/alessio99xx/do-you-build-your-python-sbom-from-requirementstxt-or-from-what-is-actually-installed-5clc": {
+  "title": "Do you build your Python SBOM from requirements.txt or from what is actually installed?",
+  "date": "2026-12-01T11:14:16+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true
+ },
+ "https://dev.to/noahsalas/what-was-running-on-our-cloud-bill-while-nobody-used-it-4bdc": {
+  "title": "What was running on our cloud bill while nobody used it",
+  "date": "2026-12-01T11:11:39+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true
+ },
+ "https://dev.to/dev_in_the_fog/pgbouncer-transaction-mode-error-42p05-postgresql-fatal-53300-connection-exhaustion-1f15": {
+  "title": "PgBouncer Transaction Mode ERROR 42P05 & PostgreSQL FATAL 53300 Connection Exhaustion",
+  "date": "2026-12-01T11:11:14+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true
+ },
+ "https://dev.to/dev_in_the_fog/aws-s3-403-accessdenied-the-5-layer-debugging-checklist-when-iam-looks-right-176m": {
+  "title": "AWS S3 403 AccessDenied: The 5-Layer Debugging Checklist When IAM Looks Right",
+  "date": "2026-12-01T11:10:10+00:00",
+  "tags": [
+   "dev.to devops",
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": true
+ },
+ "https://dev.to/opservo/a-failing-disk-alert-sat-unacknowledged-for-10-days-4": {
+  "title": "A failing disk alert sat unacknowledged for 10 days",
+  "date": "2026-12-01T11:07:50+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true
+ },
+ "https://dev.to/daniel_pertu/four-pnpm-overrides-six-scratch-installs-on-a-fresh-resolve-they-do-nothing-on-our-old-lockfile-2a9e": {
+  "title": "Four pnpm overrides, six scratch installs: on a fresh resolve they do nothing, on our old lockfile they closed 23 advisories",
+  "date": "2026-12-01T11:03:15+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true
+ },
+ "https://dev.to/daniel_pertu/our-two-packages-share-seven-dependencies-and-agree-on-six-and-8-of-the-16-we-are-behind-on-are-1j63": {
+  "title": "Our two packages share seven dependencies and agree on six, and 8 of the 16 we are behind on are whole major versions",
+  "date": "2026-12-01T11:01:27+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true
+ },
+ "https://medium.com/@austyngwdubuquesut474/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-560b2c157568": {
+  "title": "Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes",
+  "date": "2026-12-01T11:10:16+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true
+ },
+ "https://medium.com/@velvazdparkerkaf330/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-a46cd653db54": {
+  "title": "Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes",
+  "date": "2026-12-01T11:05:17+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true
+ },
+ "https://medium.com/@zod404/the-osi-model-how-your-message-travels-across-the-internet-bc64b6d10c75": {
+  "title": "The OSI Model: How Your Message Travels Across the Internet",
+  "date": "2026-12-01T11:02:56+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true
+ },
+ "https://medium.com/@zbytetech/ai-writes-code-faster-now-so-what-should-teams-actually-plan-for-c6a73f75f16c": {
+  "title": "AI Writes Code Faster Now. So What Should Teams Actually Plan For?",
+  "date": "2026-12-01T11:01:24+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true
+ },
+ "https://medium.com/@povbak7/i-studied-the-most-notorious-linux-commands-so-you-dont-have-to-break-your-server-baba7e6ed84d": {
+  "title": "I Studied the Most Notorious Linux Commands So You Don’t Have to Break Your Server",
+  "date": "2026-12-01T11:01:02+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true
+ },
+ "https://medium.com/@peggyajmilleryzw84/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-cb05f104700e": {
+  "title": "Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes",
+  "date": "2026-12-01T11:00:27+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true
  }
 }
