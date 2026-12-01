@@ -1,6 +1,6 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-01 09:56 UTC · 893 posts from the last 30 days_
+_Last updated: 2026-12-01 10:01 UTC · 898 posts from the last 30 days_
 
 
 ## 2026-12-15
@@ -51,9 +51,14 @@ _Last updated: 2026-12-01 09:56 UTC · 893 posts from the last 30 days_
 
 ## 2026-12-01
 
-- [Guaranteed Uplink Options on the ENTRONYX Frankfurt List, From 1 Gbit/s Included to 25 Gbit/s](https://dev.to/entronyx/guaranteed-uplink-options-on-the-entronyx-frankfurt-list-from-1-gbits-included-to-25-gbits-56eb) · `dev.to cloud`
+- [Building secure AI agent infrastructure with OpenShell](https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/) · `CNCF`
+- [WeasyPrint pages came out pixel-identical on Pillow 13.0.0](https://dev.to/robswierk/weasyprint-pages-came-out-pixel-identical-on-pillow-1300-623) · `dev.to devops`
+- [What I Learned Moving Scheduled Jobs from GitHub Actions to a Windows PC](https://dev.to/danielmason77/what-i-learned-moving-scheduled-jobs-from-github-actions-to-a-windows-pc-5g7k) · `dev.to devops`
+- [Moving from shared hosting to a VPS in India: limits, sizing and a zero-downtime checklist](https://dev.to/bigdomainhost/moving-from-shared-hosting-to-a-vps-in-india-limits-sizing-and-a-zero-downtime-checklist-p08) · `dev.to devops`
+- [AI Observability vs. LLM Monitoring: What an Enterprise Platform Needs to See in Production](https://dev.to/bonree-js/ai-observability-vs-llm-monitoring-what-an-enterprise-platform-needs-to-see-in-production-3n36) · `dev.to devops`
+- [Guaranteed Uplink Options on the ENTRONYX Frankfurt List, From 1 Gbit/s Included to 25 Gbit/s](https://dev.to/entronyx/guaranteed-uplink-options-on-the-entronyx-frankfurt-list-from-1-gbits-included-to-25-gbits-56eb) · `dev.to cloud` `dev.to devops`
 - [Building a Home Internet Filtering System with AdGuard Home, Docker, and Google Mesh Wi-Fi](https://medium.com/@md.hasan/building-a-home-internet-filtering-system-with-adguard-home-docker-and-google-mesh-wi-fi-613ec4d46598) · `docker`
-- [The VPS checklist I use before paying for a server (2026)](https://dev.to/khanhvo_perk/the-vps-checklist-i-use-before-paying-for-a-server-2026-1haj) · `dev.to cloud`
+- [The VPS checklist I use before paying for a server (2026)](https://dev.to/khanhvo_perk/the-vps-checklist-i-use-before-paying-for-a-server-2026-1haj) · `dev.to cloud` `dev.to devops`
 - [I healed a broken Ubuntu box and gave it an MCP tool: the transcript](https://dev.to/laura_builds/i-healed-a-broken-ubuntu-box-and-gave-it-an-mcp-tool-the-transcript-1iog) · `dev.to devops`
 - [Why GBase 8a Services Show CLOSE: A Field Checklist](https://dev.to/michaelfv/why-gbase-8a-services-show-close-a-field-checklist-56h6) · `dev.to devops`
 - [Testing Route53 AZ Affinity Routing](https://vinayakpandey-7997.medium.com/testing-route53-az-affinity-routing-ec41d9008eea) · `aws`
