@@ -7734,8 +7734,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/veilvm/gate-meowshield-high-or-vm-options-behind-an-explicit-allow-list-in-ci-1g62": {
   "title": "Gate MeowShield High or VM options behind an explicit allow-list in CI",
@@ -7744,8 +7743,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/veilvm/version-the-meowshield-protected-artifact-with-its-options-file-not-as-a-silently-overwritten-1j9f": {
   "title": "Version the MeowShield-protected artifact with its options file, not as a silently overwritten bundle",
@@ -7754,8 +7752,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/tovahub/buying-your-first-vps-with-usdc-or-usdt-what-to-verify-before-you-pay-4f2e": {
   "title": "Buying Your First VPS with USDC or USDT: What to Verify Before You Pay",
@@ -7764,14 +7761,14 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/entronyx/dedicated-entry-metal-hetzner-ax42-at-eu99-a-month-entronyx-core-r7-at-eu6554-and-the-setup-line-4cpd": {
   "title": "Dedicated Entry Metal: Hetzner AX42 at €99 a Month, ENTRONYX CORE-R7 at €65.54, and the Setup Line",
   "date": "2026-12-01T11:49:50+00:00",
   "tags": [
-   "dev.to devops"
+   "dev.to devops",
+   "dev.to cloud"
   ],
   "cat": "community",
   "sent": true
@@ -7783,7 +7780,35 @@
    "cloud-security"
   ],
   "cat": "community",
+  "sent": true
+ },
+ "https://dev.to/entronyx/object-storage-at-a-monthly-base-and-by-the-gigabyte-hetzners-eu649-include-against-entronyx-1edi": {
+  "title": "Object Storage at a Monthly Base and by the Gigabyte: Hetzner’s €6.49 Include Against ENTRONYX Standard in Frankfurt",
+  "date": "2026-12-01T11:58:51+00:00",
+  "tags": [
+   "dev.to devops",
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": true
+ },
+ "https://dev.to/bala_paranj_059d338e44e7e/5-to-79-accuracy-in-four-passes-matching-source-columns-to-schema-paths-5hc8": {
+  "title": "5% to 79% accuracy in four passes: matching source columns to schema paths",
+  "date": "2026-12-01T11:54:48+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
   "sent": true,
   "sent_to": []
+ },
+ "https://medium.com/@matteosabaudo/what-discords-trillion-message-move-teaches-a-data-engineer-on-aws-4673a96e895d": {
+  "title": "What Discord’s trillion-message move teaches a data engineer on AWS",
+  "date": "2026-12-01T11:56:40+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community",
+  "sent": true
  }
 }
