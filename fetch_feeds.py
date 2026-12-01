@@ -36,7 +36,7 @@ HEALTH_RUNS = 4                          # alert the admin after this many bad r
 
 CAT_LABELS = {
     "status": "<b>\U0001F6A8 OUTAGES &amp; STATUS</b>",
-    "official": "<b>\U0001F3E2 OFFICIAL UPDATES</b>",
+    "official": "<b>\u2601\uFE0F CLOUD PROVIDERS</b>",
     "tools": "<b>\U0001F6E0 TOOLS</b>",
     "community": "<b>\u270D\uFE0F COMMUNITY</b>",
 }
@@ -46,6 +46,9 @@ DATE_TITLE = re.compile(
     r"\s+\d{1,2},\s+\d{4}$"
 )
 DROP_PARAMS = {"source", "ref", "gi", "fbclid", "gclid"}
+# Cloudflare names its data-center maintenance posts "IAD (Ashburn) on 2026-12-14"
+DC_MAINT = re.compile(r"^[A-Z]{3,4} \([^)]+\) on \d{4}-\d{2}-\d{2}$")
+CAT_ICON = {"status": "\U0001F6A8", "official": "\u2601\uFE0F", "tools": "\U0001F6E0", "community": "\u270D\uFE0F"}
 
 
 def log(msg):
@@ -114,6 +117,13 @@ def parse(xml_bytes: bytes, name: str = ""):
         if title and link:
             date = entry.findtext(ATOM + "published") or entry.findtext(ATOM + "updated")
             yield title, clean_link(link), parse_date(date)
+
+
+def label_title(title: str, cat: str) -> str:
+    """Make cryptic status titles self-explanatory."""
+    if cat == "status" and DC_MAINT.match(title):
+        return "Maintenance: " + title
+    return title
 
 
 def is_english(title: str) -> bool:
@@ -301,13 +311,17 @@ def esc(s: str) -> str:
     return s.replace("[", "(").replace("]", ")").replace("|", "/")
 
 
-def render(db: dict) -> str:
+def render(db: dict, cat_by_name=None) -> str:
+    cat_by_name = cat_by_name or {}
     posts = sorted(db.items(), key=lambda kv: kv[1]["date"], reverse=True)
     lines = [
         "# Cloud / DevOps / Cloud Security Updates",
         "",
         f"_Last updated: {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC \u00b7 "
         f"{len(posts)} posts from the last {KEEP_DAYS} days_",
+        "",
+        "\U0001F6A8 status \u00b7 \u2601\uFE0F cloud providers (AWS, Google Cloud, Azure) "
+        "\u00b7 \U0001F6E0 tools \u00b7 \u270D\uFE0F community",
         "",
     ]
     current_day = None
@@ -317,7 +331,8 @@ def render(db: dict) -> str:
             current_day = day
             lines += ["", f"## {day}", ""]
         tags = " ".join(f"`{t}`" for t in sorted(p["tags"]))
-        lines.append(f"- [{esc(p['title'])}]({link}) \u00b7 {tags}")
+        cat = p.get("cat") or cat_by_name.get(p["tags"][0] if p["tags"] else "", "community")
+        lines.append(f"- {CAT_ICON.get(cat, '')} [{esc(p['title'])}]({link}) \u00b7 {tags}")
     return "\n".join(lines) + "\n"
 
 
@@ -364,6 +379,7 @@ def main():
             p.pop("sent_to", None)
         if p["date"] > now_iso:              # old entries stored with a future date
             p["date"] = now_iso
+        p["title"] = label_title(p["title"], p.get("cat", ""))
     first_run = not db
     fresh_after = datetime.now(timezone.utc) - timedelta(hours=FRESH_HOURS)
     new_items = {}          # link -> title
@@ -378,6 +394,7 @@ def main():
             for title, link, dt in parse(fetch(src["url"]), src["name"]):
                 if not is_english(title):
                     continue
+                title = label_title(title, src["cat"])
                 count += 1
                 if link not in db and dt >= fresh_after:
                     new_items[link] = title
@@ -400,7 +417,7 @@ def main():
 
     DB.parent.mkdir(exist_ok=True)
     DB.write_text(json.dumps(db, indent=1, ensure_ascii=False))
-    OUT.write_text(render(db))
+    OUT.write_text(render(db, {s['name']: s['cat'] for s in sources}))
     log(f"{len(db)} posts written to {OUT.name}")
     update_health(results, os.environ.get("TG_BOT_TOKEN"))
 
