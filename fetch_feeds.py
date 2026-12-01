@@ -2,6 +2,8 @@
 """CloudPulse: pull RSS/Atom feeds (official cloud blogs, tool blogs, Medium/dev.to),
 render FEED.md, and send a Telegram digest organised by category and topic.
 Runs every 12 hours from GitHub Actions; subscribers live in a Cloudflare Worker."""
+import hashlib
+import hmac
 import html
 import json
 import os
@@ -29,6 +31,8 @@ FRESH_HOURS = 48         # a post is "new" if published within this window when 
 RETRY_HOURS = 96         # unsent posts are retried until they are this old
 TG_LIMIT = 3800          # Telegram max is 4096, keep a safety margin
 UA = "Mozilla/5.0 (compatible; cloud-writeups-feed/1.0)"
+HEALTH = ROOT / "data" / "health.json"   # consecutive bad runs per source (public repo: no personal data)
+HEALTH_RUNS = 4                          # alert the admin after this many bad runs in a row (4 x 12h = 2 days)
 
 CAT_LABELS = {
     "status": "<b>\U0001F6A8 OUTAGES &amp; STATUS</b>",
@@ -234,6 +238,13 @@ def build_messages(items, name_order, label="new"):
     return messages
 
 
+def sub_key(chat_id) -> str:
+    """Keyed hash of a chat id. posts.json lives in a PUBLIC repo, so raw Telegram ids
+    must never be written there; without API_KEY the hash cannot be reversed."""
+    return hmac.new(os.environ["API_KEY"].encode(), str(chat_id).encode(),
+                    hashlib.sha256).hexdigest()[:16]
+
+
 def deliver(token, chats, db, candidates, name_order):
     """Send each subscriber ONLY the posts they have not received yet.
     Delivery is tracked per subscriber in db[link]["sent_to"], so one failing
@@ -243,7 +254,7 @@ def deliver(token, chats, db, candidates, name_order):
     sent = failed = 0
     cache = {}      # same pending set -> same messages, build once
     for cid in chats:
-        key = str(cid)
+        key = sub_key(cid)
         pending = [c for c in candidates if key not in db[c[1]].setdefault("sent_to", [])]
         if not pending:
             continue
@@ -306,15 +317,53 @@ def render(db: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+# --------------------------------------------------------------- health
+def update_health(results, token):
+    """results: [(source, count)] where count is None when the fetch raised an error.
+    A run is 'bad' if the fetch failed, or returned 0 posts for a non-status source
+    (status feeds are legitimately empty when there are no incidents).
+    Sends ONE Telegram alert to ADMIN_CHAT_ID when a source reaches HEALTH_RUNS bad runs
+    in a row, and one message when it recovers. Does nothing without ADMIN_CHAT_ID."""
+    state = json.loads(HEALTH.read_text()) if HEALTH.exists() else {}
+    admin = os.environ.get("ADMIN_CHAT_ID")
+    alerts = []
+    for src, count in results:
+        st = state.setdefault(src["url"], {"name": src["name"], "bad": 0})
+        bad = count is None or (count == 0 and src["cat"] != "status")
+        if bad:
+            st["bad"] += 1
+            if st["bad"] == HEALTH_RUNS:
+                why = "keeps failing" if count is None else "keeps returning 0 posts"
+                alerts.append(f"\u26A0\uFE0F <b>{html.escape(src['name'])}</b> {why} "
+                              f"({HEALTH_RUNS} runs in a row)\n{html.escape(src['url'])}")
+        else:
+            if st["bad"] >= HEALTH_RUNS:
+                alerts.append(f"\u2705 <b>{html.escape(src['name'])}</b> is working again")
+            st["bad"] = 0
+    live = {src["url"] for src, _ in results}
+    state = {u: v for u, v in state.items() if u in live}     # forget removed sources
+    HEALTH.parent.mkdir(exist_ok=True)
+    HEALTH.write_text(json.dumps(state, indent=1, ensure_ascii=False))
+    if admin and token:
+        for text in alerts:
+            tg_send(token, admin, text)
+    for text in alerts:
+        log("health: " + re.sub(r"<[^>]+>", "", text).replace("\n", " | "))
+
+
 # ---------------------------------------------------------------- main
 def main():
     db = json.loads(DB.read_text()) if DB.exists() else {}
+    for p in db.values():                    # finished posts keep no per-subscriber data
+        if p.get("sent", True):
+            p.pop("sent_to", None)
     first_run = not db
     fresh_after = datetime.now(timezone.utc) - timedelta(hours=FRESH_HOURS)
     new_items = {}          # link -> title
     sources = load_sources()
     name_order = list(dict.fromkeys(s["name"] for s in sources))
     log(f"start: db={len(db)} sources={len(sources)} first_run={first_run}")
+    results = []            # (source, post count or None on error) for the health check
 
     for src in sources:
         try:
@@ -332,8 +381,10 @@ def main():
                 )
                 if src["name"] not in entry["tags"]:
                     entry["tags"].append(src["name"])
+            results.append((src, count))
             log(f"ok   {src['cat']:9} {src['name']} ({count})")
         except Exception as e:
+            results.append((src, None))
             log(f"FAIL {src['cat']:9} {src['name']}: {e}")
         time.sleep(1)
 
@@ -344,6 +395,7 @@ def main():
     DB.write_text(json.dumps(db, indent=1, ensure_ascii=False))
     OUT.write_text(render(db))
     log(f"{len(db)} posts written to {OUT.name}")
+    update_health(results, os.environ.get("TG_BOT_TOKEN"))
 
     kws = load_keywords()
     log(f"keywords loaded: {len(kws)}")
@@ -397,10 +449,11 @@ def main():
 
     blocked, sent = deliver(token, chats, db, to_send, name_order)
     # A post is finished once every subscriber that is still active has it.
-    active = {str(c) for c in chats} - {str(b) for b in blocked}
+    active = {sub_key(c) for c in chats} - {sub_key(b) for b in blocked}
     for _, l, _, _ in to_send:
         if active <= set(db[l].get("sent_to", [])):
             db[l]["sent"] = True
+            db[l].pop("sent_to", None)      # finished: nothing left to track
     if not sent:
         log("nothing delivered: posts stay pending and will be retried next run")
     DB.write_text(json.dumps(db, indent=1, ensure_ascii=False))
