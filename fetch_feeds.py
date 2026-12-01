@@ -29,6 +29,7 @@ TG_LIMIT = 3800          # Telegram max is 4096, keep a safety margin
 UA = "Mozilla/5.0 (compatible; cloud-writeups-feed/1.0)"
 
 CAT_LABELS = {
+    "status": "<b>\U0001F6A8 OUTAGES &amp; STATUS</b>",
     "official": "<b>\U0001F3E2 OFFICIAL UPDATES</b>",
     "tools": "<b>\U0001F6E0 TOOLS</b>",
     "community": "<b>\u270D\uFE0F COMMUNITY</b>",
