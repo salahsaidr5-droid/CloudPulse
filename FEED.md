@@ -1,6 +1,6 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-01 05:48 UTC · 810 posts from the last 30 days_
+_Last updated: 2026-12-01 09:10 UTC · 865 posts from the last 30 days_
 
 
 ## 2026-12-15
@@ -51,8 +51,64 @@ _Last updated: 2026-12-01 05:48 UTC · 810 posts from the last 30 days_
 
 ## 2026-12-01
 
+- [Storage-Optimised Cloud Servers: ENTRONYX NS3 in Frankfurt and Helsinki, Not in the United States](https://dev.to/entronyx/storage-optimised-cloud-servers-entronyx-ns3-in-frankfurt-and-helsinki-not-in-the-united-states-1e01) · `dev.to devops`
+- [Automate Your Development Workflow with GitHub Actions](https://medium.com/@thisarajayasooriya/automate-your-development-workflow-with-github-actions-838c62d5b4e7) · `devops`
+- [After the eMudhra CA compromise: audit your own TLS stack in 30 minutes](https://medium.com/@rozoomnews/after-the-emudhra-ca-compromise-audit-your-own-tls-stack-in-30-minutes-3dba9023c899) · `devops`
+- [Soul in Motion — 2:16 PM / 2026-12-01](https://dev.to/dev_rajput_2d46f92f8a3418/soul-in-motion-216-pm-2026-12-01-5cb) · `dev.to devops`
+- [Load Balancer, Ingress or Gateway API? How Kubernetes Traffic Really Works, and Which One to Choose](https://medium.com/@ahmedatya1288/load-balancer-ingress-or-gateway-api-how-kubernetes-traffic-really-works-and-which-one-to-choose-13f966aaf9a1) · `devops` `kubernetes`
+- [Security Automation That Developers Don’t Hate](https://gartdevops.medium.com/security-automation-that-developers-dont-hate-362a245f10b6) · `devops` `devsecops`
+- [Onshore, Nearshore or Offshore: How US Teams Should Choose a DevOps Partner](https://gartdevops.medium.com/onshore-nearshore-or-offshore-how-us-teams-should-choose-a-devops-partner-f4f8edb50168) · `devops`
+- [Choosing a Self-Hosted Jira Alternative: Reliability, Migration, and Operations](https://dev.to/benjamingrimes/choosing-a-self-hosted-jira-alternative-reliability-migration-and-operations-3ef) · `dev.to devops`
+- [Kustomize Without Pain: Overlays, Strategic Patches and Reusable Components per Environment](https://dev.to/florient_4262fab5463a691/kustomize-without-pain-overlays-strategic-patches-and-reusable-components-per-environment-511) · `dev.to devops`
+- [My Password Manager Got Hacked. Can They See My Passwords?](https://dev.to/untrace/my-password-manager-got-hacked-can-they-see-my-passwords-4jf8) · `dev.to cloud`
+- [Google ADK for Kotlin 1.0 Makes Agents Portable — Not Operationally Identical](https://dev.to/neticslabs/google-adk-for-kotlin-10-makes-agents-portable-not-operationally-identical-e41) · `dev.to devops`
+- [GitHub CLI Now Offers Expiring Tokens. Enable Them Carefully, Some Scripts Will Break](https://dev.to/mango7777/github-cli-now-offers-expiring-tokens-enable-them-carefully-some-scripts-will-break-28i8) · `dev.to devops`
+- [GitHub Actions pricing in 2026: what changed and how to pay less](https://dev.to/devopswithumar/github-actions-pricing-in-2026-what-changed-and-how-to-pay-less-25i3) · `dev.to devops`
+- [Memory-Optimised Cloud Servers: ENTRONYX NM2 in Frankfurt and Helsinki, Not in the United States](https://dev.to/entronyx/memory-optimised-cloud-servers-entronyx-nm2-in-frankfurt-and-helsinki-not-in-the-united-states-5gop) · `dev.to cloud` `dev.to devops`
+- [From Prototype to Production: Hardening an MCP, A2A & ADK Multi-Agent System on Google Cloud](https://medium.com/google-cloud/from-prototype-to-production-hardening-an-mcp-a2a-adk-multi-agent-system-on-google-cloud-489b47adecd5) · `google-cloud-platform`
+- [Automated B2B Lead Enrichment Pipelines: Cost per 10,000 Leads Across Make, Zapier, and Self-Hosted…](https://medium.com/@quickstackmedia/automated-b2b-lead-enrichment-pipelines-cost-per-10-000-leads-across-make-zapier-and-self-hosted-62a0a0685b12) · `devops`
+- [Incident review: a power failure takes a cloud zone offline (Google Cloud, Oct 2026)](https://dev.to/errorbudget/incident-review-a-power-failure-takes-a-cloud-zone-offline-google-cloud-oct-2026-2mgl) · `dev.to devops`
+- [Hypothetical: A Self-Managed Internal Documentation Wiki on DigitalOcean and on ENTRONYX](https://dev.to/entronyx/hypothetical-a-self-managed-internal-documentation-wiki-on-digitalocean-and-on-entronyx-3g61) · `dev.to cloud` `dev.to devops`
+- [Designing a Weekend Study Architecture for Full-Time DevOps & Cloud Engineers](https://dev.to/oliver9870/designing-a-weekend-study-architecture-for-full-time-devops-cloud-engineers-4mka) · `dev.to cloud` `dev.to devops`
+- [Kubernetes Performance Tuning: 6 Changes That Reduced Our Infrastructure Costs](https://medium.com/@kelom.x/kubernetes-performance-tuning-6-changes-that-reduced-our-infrastructure-costs-03b1702d8533) · `kubernetes`
+- [How do you plan API capacity for high-volume workloads?](https://dev.to/_9cd19c7ae6128a7e1a263/how-do-you-plan-api-capacity-for-high-volume-workloads-5gol) · `dev.to cloud`
+- [Cloud Instance or VPS Term: When a 12-Month Discount Applies on ENTRONYX, and When It Does Not](https://dev.to/entronyx/cloud-instance-or-vps-term-when-a-12-month-discount-applies-on-entronyx-and-when-it-does-not-cjc) · `dev.to cloud`
+- [IPv6-First Cloud Servers: What DigitalOcean and ENTRONYX List in Their Catalogs](https://dev.to/entronyx/ipv6-first-cloud-servers-what-digitalocean-and-entronyx-list-in-their-catalogs-1jec) · `dev.to cloud`
+- [My first QLoRA fine-tune on a rented RTX 4090 was supposed to cost about nineteen cents. The invoice said $0.81.](https://dev.to/andy_white_e5f5d48052c6ab/my-first-qlora-fine-tune-on-a-rented-rtx-4090-was-supposed-to-cost-about-nineteen-cents-the-32jo) · `dev.to cloud`
+- [Thirty Minutes on Lambda: Running Long AI Agent Tasks Without Re-architecting](https://prabhakaranjm.medium.com/thirty-minutes-on-lambda-running-long-ai-agent-tasks-without-re-architecting-9dbf9545c82f) · `aws`
+- [Is Codex Free? What OpenAI’s Coding Agent Really Costs on Each ChatGPT Plan](https://medium.com/@g3ekspark/is-codex-free-what-openais-coding-agent-really-costs-on-each-chatgpt-plan-5145125d150e) · `devops`
+- [ENTRONYX CLOUD in the United States, By the Numbers: A Fact Sheet for Buyers](https://dev.to/entronyx/entronyx-cloud-in-the-united-states-by-the-numbers-a-fact-sheet-for-buyers-4fak) · `dev.to cloud`
+- [Nobody Is Watching Production. I Told My AI Agents What to Expect.](https://itnext.io/nobody-is-watching-production-i-told-my-ai-agents-what-to-expect-69ea2e7c2d0d) · `devops`
+- [S3-Storage-OpenCloud](https://dev.to/zerox80/s3-storage-opencloud-3fn) · `dev.to cloud`
+- [Hypothetical: A Low-Traffic API Backend for a Mobile App, at Published List Prices](https://dev.to/entronyx/hypothetical-a-low-traffic-api-backend-for-a-mobile-app-at-published-list-prices-486i) · `dev.to cloud`
+- [DigitalOcean Cloud Hosting and Migration Services in India: A Smarter Approach to Business Infrastructure](https://dev.to/jatinpathakdatanet01/digitalocean-cloud-hosting-and-migration-services-in-india-a-smarter-approach-to-business-5g7l) · `dev.to cloud`
+- [Google Cloud Platform Technology Nuggets — November 16–30, 2026](https://medium.com/google-cloud/google-cloud-platform-technology-nuggets-november-16-30-2026-e6bf049fffb2) · `google-cloud-platform`
+- [Benchmarking AlloyDB ScaNN Against HNSW: A Practical Guide to Production Vector Search](https://medium.com/@roushanakrahmat/benchmarking-alloydb-scann-against-hnsw-a-practical-guide-to-production-vector-search-bc51eb372761) · `google-cloud-platform`
+- [Kubernetes Cost Optimization for FinOps Teams: A Guide](https://medium.com/@Relevancelab/kubernetes-cost-optimization-for-finops-teams-a-guide-12cf63900c6c) · `kubernetes`
+- [Our Java Container Died 400 Times a Day With Exit Code 137. The Heap Was Never Full](https://medium.com/engineering-playbook/our-java-container-died-400-times-a-day-with-exit-code-137-the-heap-was-never-full-2729e7f79f17) · `devops` `docker`
+- [Kubernetes Restarted Every Healthy Pod We Had. Our Liveness Probe Told It To](https://medium.com/engineering-playbook/kubernetes-restarted-every-healthy-pod-we-had-our-liveness-probe-told-it-to-9b924cb13a6b) · `devops` `kubernetes`
+- [How We Protect Our APIs: Rate Limiting, Capacity Planning, and Security](https://medium.com/@hassanzadeh.sd/how-we-protect-our-apis-rate-limiting-capacity-planning-and-security-51fc4c6760fe) · `sre`
+- [Benchmarking DAX and ElastiCache Valkey for DynamoDB Caching](https://vinayakpandey-7997.medium.com/benchmarking-dax-and-elasticache-valkey-for-dynamodb-caching-bb47031682f1) · `aws`
+- [Microsoft 365 alternative for small business: AWS Quick apps](https://medium.com/@anuradhabachu1973/microsoft-365-alternative-for-small-business-aws-quick-apps-04ebf7d101df) · `aws`
+- [How to Use MCP Servers in Google ADK 2.0 with MCPServer](https://medium.com/@ailluzdatascience/how-to-use-mcp-servers-in-google-adk-2-0-with-mcpserver-c22fa001bedd) · `google-cloud-platform`
+- [I Left a Hole in My Code Sandbox on Purpose](https://medium.com/@dineshojha1013/i-left-a-hole-in-my-code-sandbox-on-purpose-ef5458781309) · `docker`
+- [Kubernetes Policy as Code (PaC)— Kyverno or OPA Gatekeeper or Azure Policy -which one to Choose.](https://medium.com/@sharmas.sharru/kubernetes-policy-as-code-pac-kyverno-or-opa-gatekeeper-or-azure-policy-which-one-to-choose-47df09946658) · `kubernetes`
+- [#8: Using Amazon ECR as the Container Registry for a Node.js SaaS](https://sivakumar-prasanth.medium.com/8-using-amazon-ecr-as-the-container-registry-for-a-node-js-saas-4aa993e49029) · `aws` `docker`
+- [Dev containers for Claude Code, step by step](https://medium.com/@babaian2001dan/dev-containers-for-claude-code-step-by-step-4e93ffcce74c) · `docker`
+- [Generative AI on AWS, Explained: What It Is and Which Services to Use (2026 Edition)](https://medium.com/@sakemadhav97/generative-ai-on-aws-explained-what-it-is-and-which-services-to-use-2026-edition-ffe35831be7f) · `aws`
+- [Introducing node-oracledb 26.1.0:](https://medium.com/@sharad-chandran/introducing-node-oracledb-26-1-0-2b74c7347527) · `cloud-security`
+- [What Is Brownfield Infrastructure? A Codification Guide / Blog / StackGuardian](https://medium.com/@StackGuardian/what-is-brownfield-infrastructure-a-codification-guide-blog-stackguardian-1412c96885a6) · `terraform`
+- [Creating a 3-tier architecture High Available, Fault Tolerant and Secure AWS Web Architecture](https://aws.plainenglish.io/creating-a-3-tier-architecture-high-available-fault-tolerant-and-secure-aws-web-architecture-3957f9d53aca) · `aws`
+- [Getting Hands-On with Docker: From “Hello World” to Environment Cleanup](https://medium.com/@bakhuyamilka/getting-hands-on-with-docker-from-hello-world-to-environment-cleanup-b9a53f9c73a5) · `docker`
+- [HackSmarter: GitOops — From a Public Terraform Repo to Root via Atlantis](https://medium.com/@antisocialstare/hacksmarter-gitoops-from-a-public-terraform-repo-to-root-via-atlantis-000070a6bc7d) · `terraform`
+- [ECS on EC2 with Capacity Providers](https://medium.com/@vaikuntaraojagalingi/ecs-on-ec2-with-capacity-providers-37ca108080d2) · `aws`
+- [1Password and Todoist Were Breached the Same Week. The Front Door Was the Same.](https://medium.com/@viehgroup/1password-and-todoist-were-breached-the-same-week-the-front-door-was-the-same-a171f2bd1162) · `devsecops`
+- [#7: Deploying a Dockerized Node.js Application to EC2 Manually](https://sivakumar-prasanth.medium.com/7-deploying-a-dockerized-node-js-application-to-ec2-manually-f05070885743) · `aws` `docker`
+- [DevSecOps pipeline for complete beginners — a basic, foundation setup](https://medium.com/@shans6558/devsecops-pipeline-for-complete-beginners-a-basic-foundation-setup-3364f01db480) · `aws` `devsecops`
+- [Azure Security Assessment Australia / Cloud Downunder](https://medium.com/@andersonjjimy/azure-security-assessment-australia-cloud-downunder-fd965a2b23cc) · `azure`
 - [Autovacuum ran 443,863 times and cleaned nothing: orphan queries on a read replica](https://dev.to/stebas/autovacuum-ran-443863-times-and-cleaned-nothing-orphan-queries-on-a-read-replica-5af6) · `dev.to devops`
-- [Security Is Everyone’s Job: An Introduction to DevSecOps](https://medium.com/@vpkhandare2000/security-is-everyones-job-an-introduction-to-devsecops-07612c21802e) · `devops`
+- [Security Is Everyone’s Job: An Introduction to DevSecOps](https://medium.com/@vpkhandare2000/security-is-everyones-job-an-introduction-to-devsecops-07612c21802e) · `devops` `devsecops`
+- [KNOWLEDGE ARTICLE / DEVSECOPS / AI IN SDLC](https://medium.com/@vinieg/knowledge-article-devsecops-ai-in-sdlc-2d795bf60337) · `devsecops`
 - [ALB vs NLB: the layer decides](https://dev.to/adityagupta26/alb-vs-nlb-the-layer-decides-2377) · `dev.to devops`
 - [Static PSIRT Security Hubs: Publishing Verifiable CVE Ledgers and RFC 9116 Without Trust SaaS Bloat](https://dev.to/karanyadav97/static-psirt-security-hubs-publishing-verifiable-cve-ledgers-and-rfc-9116-without-trust-saas-bloat-306m) · `dev.to devops`
 - [Publish Your Self-Hosted Apps Without Opening Any Ports (Cloudflare Tunnel Guide)/Pratik Mule](https://dev.to/pratik_mule_91ef01569d12f/publish-your-self-hosted-apps-without-opening-any-ports-cloudflare-tunnel-guidepratik-mule-4dec) · `dev.to devops`
@@ -922,7 +978,3 @@ _Last updated: 2026-12-01 05:48 UTC · 810 posts from the last 30 days_
 - [Google Cloud: Agent Platform Workbench Change 20261101.00_p0 Release Change Installed latest packages from upstream dependen](https://docs.cloud.google.com/release-notes#November_02_2026) · `Google Cloud`
 - [New Migrate Classic clusters to VPC by using the migration wizard](https://cloud.ibm.com/status?query=New+Migrate+Classic+clusters+to+VPC+by+using+the+migration+wizard&selected=release-notes) · `IBM Cloud Status`
 - [Expansion of Flex profiles select availability](https://cloud.ibm.com/status?query=Expansion+of+Flex+profiles+select+availability&selected=release-notes) · `IBM Cloud Status`
-
-## 2026-11-01
-
-- [Google Cloud: Agent Platform Workbench Change 20261101-2230-rc0 Release Change 20261101-2230-rc0 Release Change Installed la](https://docs.cloud.google.com/release-notes#November_01_2026) · `Google Cloud`
