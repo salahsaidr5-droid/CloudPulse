@@ -1,48 +1,42 @@
-# One source per line.
-#   category | name | feed-url      -> any RSS/Atom feed
-#   tag                              -> Medium tag (community)
-# Categories: official, tools, community
-# Keywords (keywords.txt) only filter community sources. The name is the heading in Telegram.
 
-# ---------- OFFICIAL: cloud providers ----------
-official | AWS | https://aws.amazon.com/about-aws/whats-new/recent/feed/
-official | AWS | https://aws.amazon.com/blogs/aws/feed/
-official | AWS | https://aws.amazon.com/blogs/security/feed/
-official | AWS | https://aws.amazon.com/blogs/devops/feed/
-official | AWS | https://aws.amazon.com/security/security-bulletins/rss/feed/
-official | Google Cloud | https://docs.cloud.google.com/feeds/gcp-release-notes.xml
-official | Google Cloud | https://cloudblog.withgoogle.com/rss/
-official | Azure | https://www.microsoft.com/releasecommunications/api/v2/azure/rss
-official | Azure | https://azure.microsoft.com/en-us/blog/feed/
-official | Oracle Cloud (OCI) | https://blogs.oracle.com/cloud-infrastructure/rss
-official | DigitalOcean | https://www.digitalocean.com/blog/rss
-official | IBM Cloud Status | https://cloud.ibm.com/status/api/notifications/feed.rss
-official | Huawei News | https://www.huawei.com/en/rss-feeds/huawei-updates/rss
-
-# ---------- TOOLS ----------
-tools | Kubernetes | https://kubernetes.io/feed.xml
-tools | Docker | https://www.docker.com/blog/feed/
-tools | HashiCorp / Terraform | https://www.hashicorp.com/blog/feed.xml
-tools | GitHub | https://github.blog/changelog/feed/
-tools | CNCF | https://www.cncf.io/feed/
-tools | Cloudflare | https://blog.cloudflare.com/rss/
-
-# ---------- COMMUNITY ----------
-community | dev.to devops | https://dev.to/feed/tag/devops
-community | dev.to cloud | https://dev.to/feed/tag/cloud
-community | The New Stack | https://thenewstack.io/feed/
 aws
+amazon-web-services
 gcp
 google-cloud-platform
+google-cloud
 azure
+microsoft-azure
+oracle-cloud
+oci
+ibm-cloud
+alibaba-cloud
+aliyun
+tencent-cloud
+huawei-cloud
+digitalocean
+ovhcloud
+vultr
+akamai-cloud
+linode
+hetzner
+scaleway
+civo
+cloud-computing
+multi-cloud
+hybrid-cloud
+cloud-native
 cloud-security
-aws-security
+cloud-infrastructure
+cloud-architecture
+cloud-networking
+cloud-storage
+serverless
+iam
 devsecops
 cloud-pentesting
-iam
-devops
 kubernetes
-terraform
 docker
-ci-cd
+terraform
 sre
+devops
+ci-cd
