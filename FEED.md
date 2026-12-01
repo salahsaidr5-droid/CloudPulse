@@ -1,6 +1,6 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-01 11:35 UTC · 965 posts from the last 30 days_
+_Last updated: 2026-12-01 11:48 UTC · 968 posts from the last 30 days_
 
 
 ## 2026-12-15
@@ -51,9 +51,12 @@ _Last updated: 2026-12-01 11:35 UTC · 965 posts from the last 30 days_
 
 ## 2026-12-01
 
+- [I Built a Private ChatGPT with LibreChat, LiteLLM and Bedrock. Here Are the Bugs That Bit Me](https://dev.to/abhaygawade/i-built-a-private-chatgpt-with-librechat-litellm-and-bedrock-here-are-the-bugs-that-bit-me-apa) · `dev.to devops`
+- [Microsoft Azure AI Training / Microsoft Azure AI Course](https://medium.com/@naveenkvisualpath/microsoft-azure-ai-training-microsoft-azure-ai-course-85644be54697) · `azure`
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@herminiqcbreitenunq32/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-37b94a6e047b) · `devops`
 - [Managing Systems and Applications with Reemote](https://dev.to/kimbofab/managing-systems-and-applications-with-reemote-31a4) · `dev.to devops`
 - [Can CNAPP Really Replace My Existing Security Tools?](https://dev.to/offload-security/can-cnapp-really-replace-my-existing-security-tools-127m) · `dev.to cloud`
-- [88 Checks for Kubernetes Operators: Auditing for What Breaks, Not What Exists](https://medium.com/@azalio_16174/88-checks-for-kubernetes-operators-auditing-for-what-breaks-not-what-exists-c6f45070aeb3) · `devops`
+- [88 Checks for Kubernetes Operators: Auditing for What Breaks, Not What Exists](https://medium.com/@azalio_16174/88-checks-for-kubernetes-operators-auditing-for-what-breaks-not-what-exists-c6f45070aeb3) · `devops` `kubernetes`
 - [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@robyndxswaniawldh685/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-3eb9ebf2d3cf) · `devops`
 - [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@bartholxcryanxmh30/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-3e12bf082f12) · `devops`
 - [Do you build your Python SBOM from requirements.txt or from what is actually installed?](https://dev.to/alessio99xx/do-you-build-your-python-sbom-from-requirementstxt-or-from-what-is-actually-installed-5clc) · `dev.to devops`

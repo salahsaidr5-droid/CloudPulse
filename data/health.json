@@ -1,0 +1,166 @@
+{
+ "https://status.aws.amazon.com/rss/all.rss": {
+  "name": "AWS Status",
+  "bad": 0
+ },
+ "https://status.cloud.google.com/en/feed.atom": {
+  "name": "Google Cloud Status",
+  "bad": 0
+ },
+ "https://azure.status.microsoft/en-us/status/feed/": {
+  "name": "Azure Status",
+  "bad": 0
+ },
+ "https://cloud.ibm.com/status/api/notifications/feed.rss": {
+  "name": "IBM Cloud Status",
+  "bad": 0
+ },
+ "https://www.cloudflarestatus.com/history.rss": {
+  "name": "Cloudflare Status",
+  "bad": 0
+ },
+ "https://www.githubstatus.com/history.rss": {
+  "name": "GitHub Status",
+  "bad": 0
+ },
+ "https://status.digitalocean.com/history.rss": {
+  "name": "DigitalOcean Status",
+  "bad": 0
+ },
+ "https://aws.amazon.com/about-aws/whats-new/recent/feed/": {
+  "name": "AWS",
+  "bad": 0
+ },
+ "https://aws.amazon.com/blogs/aws/feed/": {
+  "name": "AWS",
+  "bad": 0
+ },
+ "https://aws.amazon.com/blogs/security/feed/": {
+  "name": "AWS",
+  "bad": 0
+ },
+ "https://aws.amazon.com/blogs/devops/feed/": {
+  "name": "AWS",
+  "bad": 0
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/feed/": {
+  "name": "AWS",
+  "bad": 0
+ },
+ "https://docs.cloud.google.com/feeds/gcp-release-notes.xml": {
+  "name": "Google Cloud",
+  "bad": 0
+ },
+ "https://cloudblog.withgoogle.com/rss/": {
+  "name": "Google Cloud",
+  "bad": 0
+ },
+ "https://www.microsoft.com/releasecommunications/api/v2/azure/rss": {
+  "name": "Azure",
+  "bad": 0
+ },
+ "https://azure.microsoft.com/en-us/blog/feed/": {
+  "name": "Azure",
+  "bad": 0
+ },
+ "https://kubernetes.io/feed.xml": {
+  "name": "Kubernetes",
+  "bad": 0
+ },
+ "https://www.docker.com/blog/feed/": {
+  "name": "Docker",
+  "bad": 0
+ },
+ "https://www.hashicorp.com/blog/feed.xml": {
+  "name": "HashiCorp / Terraform",
+  "bad": 0
+ },
+ "https://github.blog/changelog/feed/": {
+  "name": "GitHub",
+  "bad": 0
+ },
+ "https://www.cncf.io/feed/": {
+  "name": "CNCF",
+  "bad": 0
+ },
+ "https://blog.cloudflare.com/rss/": {
+  "name": "Cloudflare",
+  "bad": 0
+ },
+ "https://dev.to/feed/tag/devops": {
+  "name": "dev.to devops",
+  "bad": 0
+ },
+ "https://dev.to/feed/tag/cloud": {
+  "name": "dev.to cloud",
+  "bad": 0
+ },
+ "https://thenewstack.io/feed/": {
+  "name": "The New Stack",
+  "bad": 0
+ },
+ "https://www.huawei.com/en/rss-feeds/huawei-updates/rss": {
+  "name": "Huawei",
+  "bad": 0
+ },
+ "https://medium.com/feed/tag/aws": {
+  "name": "aws",
+  "bad": 0
+ },
+ "https://medium.com/feed/tag/gcp": {
+  "name": "gcp",
+  "bad": 0
+ },
+ "https://medium.com/feed/tag/google-cloud-platform": {
+  "name": "google-cloud-platform",
+  "bad": 0
+ },
+ "https://medium.com/feed/tag/azure": {
+  "name": "azure",
+  "bad": 0
+ },
+ "https://medium.com/feed/tag/cloud-security": {
+  "name": "cloud-security",
+  "bad": 0
+ },
+ "https://medium.com/feed/tag/aws-security": {
+  "name": "aws-security",
+  "bad": 0
+ },
+ "https://medium.com/feed/tag/devsecops": {
+  "name": "devsecops",
+  "bad": 0
+ },
+ "https://medium.com/feed/tag/cloud-pentesting": {
+  "name": "cloud-pentesting",
+  "bad": 0
+ },
+ "https://medium.com/feed/tag/iam": {
+  "name": "iam",
+  "bad": 0
+ },
+ "https://medium.com/feed/tag/devops": {
+  "name": "devops",
+  "bad": 0
+ },
+ "https://medium.com/feed/tag/kubernetes": {
+  "name": "kubernetes",
+  "bad": 0
+ },
+ "https://medium.com/feed/tag/terraform": {
+  "name": "terraform",
+  "bad": 0
+ },
+ "https://medium.com/feed/tag/docker": {
+  "name": "docker",
+  "bad": 0
+ },
+ "https://medium.com/feed/tag/ci-cd": {
+  "name": "ci-cd",
+  "bad": 0
+ },
+ "https://medium.com/feed/tag/sre": {
+  "name": "sre",
+  "bad": 0
+ }
+}

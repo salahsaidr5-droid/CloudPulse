@@ -7652,8 +7652,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/offload-security/can-cnapp-really-replace-my-existing-security-tools-127m": {
   "title": "Can CNAPP Really Replace My Existing Security Tools?",
@@ -7662,22 +7661,17 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@azalio_16174/88-checks-for-kubernetes-operators-auditing-for-what-breaks-not-what-exists-c6f45070aeb3": {
   "title": "88 Checks for Kubernetes Operators: Auditing for What Breaks, Not What Exists",
   "date": "2026-12-01T11:23:04+00:00",
   "tags": [
-   "devops"
+   "devops",
+   "kubernetes"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": [
-   "REMOVED",
-   "REMOVED",
-   "REMOVED"
-  ]
+  "sent": true
  },
  "https://medium.com/@robyndxswaniawldh685/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-3eb9ebf2d3cf": {
   "title": "Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes",
@@ -7686,8 +7680,7 @@
    "devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@bartholxcryanxmh30/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-3e12bf082f12": {
   "title": "Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes",
@@ -7696,12 +7689,39 @@
    "devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@thenoahsalas/what-was-running-on-our-cloud-bill-while-nobody-used-it-4336a67ff971": {
   "title": "What was running on our cloud bill while nobody used it",
   "date": "2026-12-01T11:13:58+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true
+ },
+ "https://dev.to/abhaygawade/i-built-a-private-chatgpt-with-librechat-litellm-and-bedrock-here-are-the-bugs-that-bit-me-apa": {
+  "title": "I Built a Private ChatGPT with LibreChat, LiteLLM and Bedrock. Here Are the Bugs That Bit Me",
+  "date": "2026-12-01T11:39:30+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@naveenkvisualpath/microsoft-azure-ai-training-microsoft-azure-ai-course-85644be54697": {
+  "title": "Microsoft Azure AI Training | Microsoft Azure AI Course",
+  "date": "2026-12-01T11:37:47+00:00",
+  "tags": [
+   "azure"
+  ],
+  "cat": "community",
+  "sent": true
+ },
+ "https://medium.com/@herminiqcbreitenunq32/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-37b94a6e047b": {
+  "title": "Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes",
+  "date": "2026-12-01T11:31:58+00:00",
   "tags": [
    "devops"
   ],
