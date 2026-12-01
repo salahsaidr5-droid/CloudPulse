@@ -1,10 +1,45 @@
 # Cloud / DevOps / Cloud Security Writeups
 
-_Last updated: 2026-11-30 22:31 UTC · 123 posts from the last 30 days_
+_Last updated: 2026-12-01 05:20 UTC · 156 posts from the last 30 days_
 
+
+## 2026-12-01
+
+- [The 5 AWS & AI Agent Traps That Pass Every Test — Then Fail Silently in Production](https://medium.com/@zubairmd1112/most-aws-and-ai-agent-failures-dont-trigger-a-dramatic-crash-in-staging-626475c6aa77) · `devops`
+- [The Power of Laughter](https://arkaleadership.medium.com/the-power-of-laughter-33ad05bb9bbe) · `iam`
+- [Practical Load Balancing with Nginx: A Lab You Can Watch Work](https://javascript.plainenglish.io/practical-load-balancing-with-nginx-a-lab-you-can-watch-work-07aad228c520) · `devops`
+- [Multi-Cloud Can Create a New Kind of Lock-In](https://cloudwithazeem.medium.com/multi-cloud-can-create-a-new-kind-of-lock-in-eba7ddbdca96) · `aws` `devops` `kubernetes`
+- [The Death of the YAML Pipeline: Agentic AI and the Future of CI/CD in 2027](https://shiv-jani.medium.com/the-death-of-the-yaml-pipeline-agentic-ai-and-the-future-of-ci-cd-in-2027-c223fb94e051) · `devops`
+- [Make Your Terraform Code Clean and Reusable: Variables, Outputs, and State (Part 3/3)](https://medium.com/@florishdevbkk/make-your-terraform-code-clean-and-reusable-variables-outputs-and-state-part-3-3-41225ea27dd6) · `aws` `terraform`
+- [Why Your AWS Lambda Functions Keep Timing Out Inside a VPC](https://medium.com/kotaicode/why-your-aws-lambda-functions-keep-timing-out-inside-a-vpc-34add2834e91) · `aws` `devops`
+- [Building More Reliable AI Infrastructure: Four New RagLeap Library Releases](https://medium.com/@ragleap/building-more-reliable-ai-infrastructure-four-new-ragleap-library-releases-381dc8d6caf5) · `kubernetes`
+- [What to Do When an AWS Access Key Leaks: A Step-by-Step Response Plan](https://medium.com/devops-ai-decoded/what-to-do-when-an-aws-access-key-leaks-a-step-by-step-response-plan-f2fcea537dfb) · `aws` `devops`
+- [Pokemon Go perfectly use — case of DevOps principles](https://medium.com/@emulation_india/pokemon-go-perfectly-use-case-of-devops-principles-0d14ab8bc119) · `devops`
+- [The Toughest DevOps Interview Scenario: Would You Stop a Production Release Under Business Pressure?](https://medium.com/@arvindverma021/the-toughest-devops-interview-scenario-would-you-stop-a-production-release-under-business-pressure-2d0e790b88de) · `aws` `devops` `docker` `kubernetes`
+- [Cloud Fundamentals: High Availability, Scalability & Elasticity (A Visual Guide)](https://medium.com/@virus3931/cloud-fundamentals-high-availability-scalability-elasticity-a-visual-guide-22fab47229e3) · `azure`
+- [My dependency scanner said “clean.” It was checking the wrong versions.](https://jampanikomal.medium.com/my-dependency-scanner-said-clean-it-was-checking-the-wrong-versions-9e02e67ff738) · `devsecops`
+- [Idempotency Keys, Rate Limiting, and Graceful Degradation: Three Layers of Backend Defense](https://javascript.plainenglish.io/idempotency-keys-rate-limiting-and-graceful-degradation-three-layers-of-backend-defense-8bd4c147a4e1) · `devops`
+- [AWS Now Lets aws login Last 90 Days. Look at What Sits in ~/.aws First.](https://towardsaws.com/aws-now-lets-aws-login-last-90-days-look-at-what-sits-in-aws-first-fb89bc3604b2) · `aws` `devops` `iam`
+- [I Get Paid to Read “Kindly Please Check” in Three Paragraphs](https://medium.com/@a24805395/i-get-paid-to-read-kindly-please-check-in-three-paragraphs-9457087981bb) · `aws`
+- [What Happens When a Private File Download Link Gets Shared with Someone Else?](https://towardsaws.com/what-happens-when-a-private-file-download-link-gets-shared-with-someone-else-b8ee13269a66) · `aws` `cloud-security`
+- [Dari Virtual Machine ke Container: Instalasi Debian 13 dan Implementasi PaaS dengan Docker](https://medium.com/@sabastianrafariza/dari-virtual-machine-ke-container-instalasi-debian-13-dan-implementasi-paas-dengan-docker-6267a5c2d9b3) · `docker`
+- [Catatan Belajar AWS CLF-C02: Kenapa Hafal EC2 & S3 Aja Masih Sering Kepleset di Soal](https://medium.com/@galangmaruff1/catatan-belajar-aws-clf-c02-kenapa-hafal-ec2-s3-aja-masih-sering-kepleset-di-soal-ab47072dd41e) · `aws`
+- [Terraform vs Pulumi: Honest IaC Comparison, Pricing & Examples](https://medium.com/code-your-own-path/terraform-vs-pulumi-honest-iac-comparison-pricing-examples-ef13364fdef8) · `terraform`
+- [AWS SAA-C03: How Would You Design for a Flash Sale?](https://medium.com/@passcert2025/aws-saa-c03-how-would-you-design-for-a-flash-sale-a541b2f03e80) · `aws`
+- [Building a flight recorder for Kubernetes incidents](https://medium.com/@yohansenadheera/building-a-flight-recorder-for-kubernetes-incidents-e1f3e40c0cc4) · `sre`
+- [GKE Workload Identity 403: which link broke, and how long the fix takes](https://medium.com/google-cloud/gke-workload-identity-403-f51fa2783882) · `google-cloud-platform` `kubernetes`
+- [Getting Started with Agent Substrate and Agent Executor (AX) on GKE](https://medium.com/google-cloud/getting-started-with-agent-substrate-and-agent-executor-ax-on-gke-9eafd784ea84) · `google-cloud-platform` `kubernetes`
+- [I Took Google’s Generative AI Leader Exam (So You Don’t Have to Guess What’s on It)](https://medium.com/@vanshsoni16/i-took-googles-generative-ai-leader-exam-so-you-don-t-have-to-guess-what-s-on-it-d79bef31cfdb) · `google-cloud-platform`
+- [SadServers Walkthrough: “Saint John” — What is Writing to This Log File?](https://medium.com/@alvanoshjojo9/sadservers-walkthrough-saint-john-what-is-writing-to-this-log-file-436213bb8893) · `devsecops`
+- [Mastering Snowflake Data Security: Row-Level Security and Dynamic Data Masking with Game of Thrones](https://mayursurani.medium.com/mastering-snowflake-data-security-row-level-security-and-dynamic-data-masking-with-game-of-thrones-7e00082be3d6) · `cloud-security`
+- [When a Senior Executive Breaks the Security Rules First, What Do You Do](https://medium.com/@md8265829/when-a-senior-executive-breaks-the-security-rules-first-what-do-you-do-b51465c8fbd6) · `cloud-security`
+- [How SecureTask Runs a DevSecOps Pipeline on AWS](https://medium.com/@akupheaws/how-securetask-runs-a-devsecops-pipeline-on-aws-81a112c6668b) · `devsecops` `terraform`
 
 ## 2026-11-30
 
+- [Frame Before You Solve](https://dantorbz.medium.com/frame-before-you-solve-bf0a0baca367) · `sre`
+- [Multi-Region Disaster Recovery, High Availability & Business Continuity on Azure](https://medium.com/@akupheaws/multi-region-disaster-recovery-high-availability-business-continuity-on-azure-8c77b99a006c) · `azure` `terraform`
+- [The day a ConfigMap took down our Kubernetes control plane](https://medium.com/@dyasny/the-day-a-configmap-took-down-our-kubernetes-control-plane-0d26bc614959) · `kubernetes`
 - [Your Company Promised Zero Data Loss. Your Disaster Recovery Architecture Cannot Deliver It](https://medium.com/prodrescue-business/your-company-promised-zero-data-loss-your-disaster-recovery-architecture-cannot-deliver-it-f9b6977712ad) · `devops`
 - [Carry CapRover in Your Pocket](https://lazherrera.medium.com/carry-caprover-in-your-pocket-88a87dc32a30) · `docker`
 - [Your Biggest Customer Is Slowly Destroying Your SaaS Infrastructure](https://medium.com/prodrescue-business/your-biggest-customer-is-slowly-destroying-your-saas-infrastructure-0bcdd4e792ca) · `aws` `devops`
@@ -38,6 +73,7 @@ _Last updated: 2026-11-30 22:31 UTC · 123 posts from the last 30 days_
 - [How I Use AI to Investigate Incidents and Draft](https://cristianguillen.medium.com/how-i-use-ai-to-investigate-incidents-and-draft-37aec4c81816) · `sre`
 - [The Harness Is the Architecture: AI-Powered Performance Engineering](https://medium.com/@guocat/the-harness-is-the-architecture-ai-powered-performance-engineering-4171198dbb27) · `kubernetes`
 - [Kubernetes Service Types](https://blog.stackademic.com/kubernetes-service-types-11582be61ea3) · `devsecops` `kubernetes`
+- [Governing Autonomous AI Agents on GKE: Agent Gateway for GKE](https://medium.com/google-cloud/governing-autonomous-ai-agents-on-gke-agent-gateway-for-gke-cafbd81f3512) · `google-cloud-platform`
 - [AWS Supply-Chain Attack — How Trusted Integrations Become a Security Risk](https://medium.com/@reblinecybersec/aws-supply-chain-attack-how-trusted-integrations-become-a-security-risk-9312ae3957ab) · `aws-security` `cloud-security` `iam`
 - [HARNESS ENGINEERING FOR GEMINI AGENTS · PART 4 OF 4](https://medium.com/@ernesto.urquijo/harness-engineering-for-gemini-agents-part-4-of-4-1757a5a28b6b) · `google-cloud-platform`
 - [SSMS 22 or VS Code? Picking Your SQL Server Tool After Azure Data Studio (2026)](https://medium.com/@suyambulingam2025/ssms-22-or-vs-code-picking-your-sql-server-tool-after-azure-data-studio-2026-508293151c04) · `azure`
