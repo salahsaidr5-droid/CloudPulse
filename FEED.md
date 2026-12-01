@@ -1,6 +1,6 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-01 10:31 UTC · 913 posts from the last 30 days_
+_Last updated: 2026-12-01 10:36 UTC · 917 posts from the last 30 days_
 
 
 ## 2026-12-15
@@ -51,8 +51,12 @@ _Last updated: 2026-12-01 10:31 UTC · 913 posts from the last 30 days_
 
 ## 2026-12-01
 
+- [Drive Configurations on ENTRONYX Dedicated Servers: A Frankfurt Add-On List, and the Models That Cannot Change Drives](https://dev.to/entronyx/drive-configurations-on-entronyx-dedicated-servers-a-frankfurt-add-on-list-and-the-models-that-3kbi) · `dev.to devops`
+- [The ENTRONYX Model API: Six Open-Weight Models Billed per Million Tokens, in Germany and Finland Only](https://dev.to/entronyx/the-entronyx-model-api-six-open-weight-models-billed-per-million-tokens-in-germany-and-finland-2172) · `dev.to devops`
+- [I Only Wanted to Cancel iCloud: How One Simple Goal Turned Into a Zero-Trust Home Server](https://dev.to/farhan_hl/i-only-wanted-to-cancel-icloud-how-one-simple-goal-turned-into-a-zero-trust-home-server-1lbg) · `dev.to devops`
 - [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@williewhfeilusn977/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-7617bf544b44) · `devops`
 - [The 2-Minute Evening Reset That Makes Tomorrow Easy](https://medium.com/@walidchaddad0651/the-2-minute-evening-reset-that-makes-tomorrow-easy-b30cbde98014) · `kubernetes`
+- [# Building Self-Healing APIs: How to Make Software Recover Before Users Notice](https://dev.to/zamzamsatellite/-building-self-healing-apis-how-to-make-software-recover-before-users-notice-ikn) · `dev.to devops`
 - [Your AI Roadmap Isn’t Slow Because of the Models. It is Slow Because of…](https://medium.com/@niti99320/your-ai-roadmap-isnt-slow-because-of-the-models-it-is-slow-because-of-02be4a43fd30) · `azure`
 - [Everyone knows ,Gemini, Claude ,ChatGPT..](https://medium.com/@pandyashashank7/everyone-knows-gemini-claude-chatgpt-9ade005eee18) · `devops`
 - [Three Calculated Traffic Examples on the ENTRONYX Price List, Next to a US Reading of the Same Rules](https://dev.to/entronyx/three-calculated-traffic-examples-on-the-entronyx-price-list-next-to-a-us-reading-of-the-same-rules-4db) · `dev.to cloud` `dev.to devops`
