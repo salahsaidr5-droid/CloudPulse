@@ -1,6 +1,6 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-01 10:12 UTC · 904 posts from the last 30 days_
+_Last updated: 2026-12-01 10:16 UTC · 905 posts from the last 30 days_
 
 
 ## 2026-12-15
@@ -51,10 +51,11 @@ _Last updated: 2026-12-01 10:12 UTC · 904 posts from the last 30 days_
 
 ## 2026-12-01
 
-- [What the ENTRONYX S3 API Supports, and What It Does Not, on the Frankfurt Object-Storage List](https://dev.to/entronyx/what-the-entronyx-s3-api-supports-and-what-it-does-not-on-the-frankfurt-object-storage-list-477i) · `dev.to devops`
-- [Hypothetical: A Self-Managed VPN Endpoint on DigitalOcean and on ENTRONYX](https://dev.to/entronyx/hypothetical-a-self-managed-vpn-endpoint-on-digitalocean-and-on-entronyx-8bl) · `dev.to devops`
+- [What the ENTRONYX S3 API Supports, and What It Does Not, on the Frankfurt Object-Storage List](https://dev.to/entronyx/what-the-entronyx-s3-api-supports-and-what-it-does-not-on-the-frankfurt-object-storage-list-477i) · `dev.to cloud` `dev.to devops`
+- [Hypothetical: A Self-Managed VPN Endpoint on DigitalOcean and on ENTRONYX](https://dev.to/entronyx/hypothetical-a-self-managed-vpn-endpoint-on-digitalocean-and-on-entronyx-8bl) · `dev.to cloud` `dev.to devops`
 - [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@natashajesipesxrv68/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-f9fca4d9b39a) · `devops`
-- [easyDNS Data Breach Exposes AWS Keys and Passwords](https://medium.com/@swatidg18/easydns-data-breach-exposes-aws-keys-and-passwords-31d3eec6e3f1) · `cloud-security`
+- [easyDNS Data Breach Exposes AWS Keys and Passwords](https://medium.com/@swatidg18/easydns-data-breach-exposes-aws-keys-and-passwords-31d3eec6e3f1) · `aws-security` `cloud-security`
+- [AI Agents in Production: 51 Technical Deep Dives, November 2026](https://medium.com/@daverendon/ai-agents-production-51-technical-deep-dives-november-2026-6318ac1e4186) · `azure`
 - [Building secure AI agent infrastructure with OpenShell](https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/) · `CNCF`
 - [WeasyPrint pages came out pixel-identical on Pillow 13.0.0](https://dev.to/robswierk/weasyprint-pages-came-out-pixel-identical-on-pillow-1300-623) · `dev.to devops`
 - [What I Learned Moving Scheduled Jobs from GitHub Actions to a Windows PC](https://dev.to/danielmason77/what-i-learned-moving-scheduled-jobs-from-github-actions-to-a-windows-pc-5g7k) · `dev.to devops`
