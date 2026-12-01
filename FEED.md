@@ -1,36 +1,22 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-01 12:01 UTC · 977 posts from the last 30 days_
+_Last updated: 2026-12-01 12:33 UTC · 1008 posts from the last 30 days_
 
 
-## 2026-12-15
+## 2026-12-01
 
+- [Memory-Optimised Cloud Instances: ENTRONYX NM2 at €48.40 With 16 GB, Beside Hetzner’s CCX13 With 8 GB](https://dev.to/entronyx/memory-optimised-cloud-instances-entronyx-nm2-at-eu4840-with-16-gb-beside-hetzners-ccx13-with-8-1o00) · `dev.to devops`
 - [DFW (Dallas) on 2026-12-15](https://www.cloudflarestatus.com/incidents/y3tv5mbvky9q) · `Cloudflare Status`
 - [EWR (Newark) on 2026-12-15](https://www.cloudflarestatus.com/incidents/s3id1yck0kps) · `Cloudflare Status`
-
-## 2026-12-14
-
 - [SEA (Seattle) on 2026-12-14](https://www.cloudflarestatus.com/incidents/pnflvdnobpkm) · `Cloudflare Status`
 - [IAD (Ashburn) on 2026-12-14](https://www.cloudflarestatus.com/incidents/9i6peutn3pgh) · `Cloudflare Status`
-
-## 2026-12-11
-
 - [IAD (Ashburn) on 2026-12-11](https://www.cloudflarestatus.com/incidents/sbh91nsf3jdz) · `Cloudflare Status`
-
-## 2026-12-10
-
 - [EWR (Newark) on 2026-12-10](https://www.cloudflarestatus.com/incidents/mtfy8lt28ep5) · `Cloudflare Status`
-
-## 2026-12-09
-
 - [CMB (Colombo) on 2026-12-09](https://www.cloudflarestatus.com/incidents/7alxzcbalw3s) · `Cloudflare Status`
 - [BKK (Bangkok) on 2026-12-09](https://www.cloudflarestatus.com/incidents/lx53q2alptf9) · `Cloudflare Status`
 - [PDX (Portland) on 2026-12-09](https://www.cloudflarestatus.com/incidents/jt0fefjiq23a) · `Cloudflare Status`
 - [PDX (Portland) on 2026-12-09](https://www.cloudflarestatus.com/incidents/xu5657wleor7) · `Cloudflare Status`
 - [EWR (Newark) on 2026-12-09](https://www.cloudflarestatus.com/incidents/hot0raq2i9mh) · `Cloudflare Status`
-
-## 2026-12-08
-
 - [ISB (Islamabad) on 2026-12-08](https://www.cloudflarestatus.com/incidents/9kg3bhmw3e8m) · `Cloudflare Status`
 - [KTM (Kathmandu) on 2026-12-08](https://www.cloudflarestatus.com/incidents/hrssufmasujc) · `Cloudflare Status`
 - [KHI (Karachi) on 2026-12-08](https://www.cloudflarestatus.com/incidents/3k7ijg4z6ty5) · `Cloudflare Status`
@@ -41,16 +27,39 @@ _Last updated: 2026-12-01 12:01 UTC · 977 posts from the last 30 days_
 - [MNL (Manila) on 2026-12-08](https://www.cloudflarestatus.com/incidents/wmfxxz6mqos9) · `Cloudflare Status`
 - [KIX (Osaka) on 2026-12-08](https://www.cloudflarestatus.com/incidents/4zr79018lfur) · `Cloudflare Status`
 - [EWR (Newark) on 2026-12-08](https://www.cloudflarestatus.com/incidents/s12ecsoi8b8j) · `Cloudflare Status`
-
-## 2026-12-07
-
 - [MAA (Chennai) on 2026-12-07](https://www.cloudflarestatus.com/incidents/qm7udc5c046x) · `Cloudflare Status`
 - [CCU (Kolkata) on 2026-12-07](https://www.cloudflarestatus.com/incidents/45j8v8why537) · `Cloudflare Status`
 - [BOM (Mumbai) on 2026-12-07](https://www.cloudflarestatus.com/incidents/v5n5pu52dqw0) · `Cloudflare Status`
 - [JHB (Johor Bahru) on 2026-12-07](https://www.cloudflarestatus.com/incidents/fvqkyb8gco7o) · `Cloudflare Status`
-
-## 2026-12-01
-
+- [Kafka vs SQS: What Happens When You Need Last Tuesday Back?](https://medium.com/@developeryusuf/kafka-vs-sqs-what-happens-when-you-need-last-tuesday-back-943327553cd3) · `devops`
+- [The database was fine. One session_start() call made every page uncacheable](https://dev.to/muazzami/the-database-was-fine-one-sessionstart-call-made-every-page-uncacheable-572j) · `dev.to devops`
+- [Top 10 Real-World Scenario Questions](https://medium.com/@devopsdiariesinfo/top-10-real-world-scenario-questions-81a2cc303b5a) · `devops` `kubernetes`
+- [Can Anyone Open the Runbook Without Signing In?](https://medium.com/@developeryusuf/can-anyone-open-the-runbook-without-signing-in-9bed7a785868) · `devops`
+- [Payment Workflow Abuse: What CERT-In's Advisory Means for Teams Building ERP and Payout Integrations](https://dev.to/affix_centersoftechserv/payment-workflow-abuse-what-cert-ins-advisory-means-for-teams-building-erp-and-payout-integrations-173b) · `dev.to devops`
+- [Contracts, Not Prompts](https://medium.com/@ke_foster/contracts-not-prompts-11c23bd02eff) · `devsecops`
+- [Our Deploys Ran on One Engineer’s Token. Revoke Him and 30 of 33 Pipelines Stop.](https://medium.com/@June-Gu/our-deploys-ran-on-one-engineers-token-revoke-him-and-30-of-33-pipelines-stop-50ccfc486a4f) · `ci-cd` `devsecops` `sre`
+- [Ship the app, not the runtime: Running Brewlet on GKE](https://boredabdel.medium.com/ship-the-app-not-the-runtime-running-brewlet-on-gke-7f0438adf17d) · `kubernetes`
+- [DDoS Protection on the Invoice: Included Filtering at Both Catalogs, and ENTRONYX’s Advanced and Gaming Add-Ons](https://dev.to/entronyx/ddos-protection-on-the-invoice-included-filtering-at-both-catalogs-and-entronyxs-advanced-and-2c9f) · `dev.to devops`
+- [Kubernetes Interview Prep: You Deployed 3 Pods, Only 1 Is Running. What Now?](https://dev.to/naveens16/kubernetes-interview-prep-you-deployed-3-pods-only-1-is-running-what-now-2o1d) · `dev.to devops`
+- [Digital Transformation for Australian Businesses: Where to Start](https://dev.to/spark_business_technology/digital-transformation-for-australian-businesses-where-to-start-20e9) · `dev.to cloud`
+- [Agentic workflows for your team: Linear, GitHub issues, CI and code review, step by step](https://medium.com/@emokhles/agentic-workflows-for-your-team-linear-github-issues-ci-and-code-review-step-by-step-e5d9bb63ccd1) · `devops`
+- [How to install Docker and Docker Compose on Ubuntu 24.04](https://dev.to/nuvits/how-to-install-docker-and-docker-compose-on-ubuntu-2404-1c8c) · `dev.to devops`
+- [Agentic workflows for your team: Linear, GitHub issues, CI and code review, step by step](https://dev.to/insatmc/agentic-workflows-for-your-team-linear-github-issues-ci-and-code-review-step-by-step-393b) · `dev.to devops`
+- [My Docker Learning Journey: Understanding Docker and Running My First Container](https://dev.to/syliviah_nyagwansa_1fc4fd/my-docker-learning-journey-understanding-docker-and-running-my-first-container-1bnf) · `dev.to devops`
+- [ARM on the Price List but Not to Order: Hetzner’s CAX Ampere Cards, and No ARM Instance Line at ENTRONYX](https://dev.to/entronyx/arm-on-the-price-list-but-not-to-order-hetzners-cax-ampere-cards-and-no-arm-instance-line-at-ofk) · `dev.to cloud` `dev.to devops`
+- [The headline said lattice is broken. I checked whether it reaches my parameters.](https://dev.to/techdevfun/the-headline-said-lattice-is-broken-i-checked-whether-it-reaches-my-parameters-1c18) · `dev.to devops`
+- ["pg_restore exited 0" is not a backup test](https://dev.to/lazypanic999/pgrestore-exited-0-is-not-a-backup-test-40b) · `dev.to devops`
+- [Playwright flaky tests in CI: stop "passed on retry" going green (fails only in CI, part 3)](https://dev.to/2unde/playwright-flaky-tests-in-ci-stop-passed-on-retry-going-green-fails-only-in-ci-part-3-3o4a) · `dev.to devops`
+- [Why I Built GuardNous — An Open-Source Security Platform for the Age of AI Agents](https://medium.com/@hkhajgiwale/why-i-built-guardnous-an-open-source-security-platform-for-the-age-of-ai-agents-72d64c9ee650) · `cloud-security` `devsecops`
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@emersoncibreitengga576/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-9003e171e6f6) · `devops`
+- [Snapshots and Daily Backups: Hetzner’s €0.0143 Per Gigabyte and 20 Percent Backup, Next to ENTRONYX’s Seven-Day Line](https://dev.to/entronyx/snapshots-and-daily-backups-hetzners-eu00143-per-gigabyte-and-20-percent-backup-next-to-2op9) · `dev.to cloud`
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@reesezrkerlukemsk674/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-50f4d593f991) · `devops`
+- [How Can Businesses Maintain Reliable Cloud Hosting During Application Updates?](https://medium.com/@workspaceseo11/how-can-businesses-maintain-reliable-cloud-hosting-during-application-updates-d5aa8615b667) · `cloud-security`
+- [About SJAIN Tech: enterprise AI, automation and custom software from Raipur](https://dev.to/sjaintech/about-sjain-tech-enterprise-ai-automation-and-custom-software-from-raipur-3886) · `dev.to cloud`
+- [5 Mistakes Indian Businesses Make When Choosing DigitalOcean Cloud Services (And How to Avoid Them)…](https://medium.com/@vikas-datanethosting74/5-mistakes-indian-businesses-make-when-choosing-digitalocean-cloud-services-and-how-to-avoid-them-761d5aec72d5) · `devops`
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@bennettcoandersozqi73/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-0d4d656d75a6) · `devops`
+- [How to Secure Virtual Machines in Azure](https://sdtslmn.medium.com/how-to-secure-virtual-machines-in-azure-99939075bff6) · `azure` `cloud-security`
+- [Infrastructure as Code Services: Terraform Before Kubernetes](https://medium.com/@ideaGCS/infrastructure-as-code-services-terraform-before-kubernetes-3d7b245b6929) · `devops` `kubernetes` `terraform`
 - [Object Storage at a Monthly Base and by the Gigabyte: Hetzner’s €6.49 Include Against ENTRONYX Standard in Frankfurt](https://dev.to/entronyx/object-storage-at-a-monthly-base-and-by-the-gigabyte-hetzners-eu649-include-against-entronyx-1edi) · `dev.to cloud` `dev.to devops`
 - [What Discord’s trillion-message move teaches a data engineer on AWS](https://medium.com/@matteosabaudo/what-discords-trillion-message-move-teaches-a-data-engineer-on-aws-4673a96e895d) · `aws`
 - [5% to 79% accuracy in four passes: matching source columns to schema paths](https://dev.to/bala_paranj_059d338e44e7e/5-to-79-accuracy-in-four-passes-matching-source-columns-to-schema-paths-5hc8) · `dev.to devops`
@@ -58,6 +67,7 @@ _Last updated: 2026-12-01 12:01 UTC · 977 posts from the last 30 days_
 - [Gate MeowShield High or VM options behind an explicit allow-list in CI](https://dev.to/veilvm/gate-meowshield-high-or-vm-options-behind-an-explicit-allow-list-in-ci-1g62) · `dev.to devops`
 - [Version the MeowShield-protected artifact with its options file, not as a silently overwritten bundle](https://dev.to/veilvm/version-the-meowshield-protected-artifact-with-its-options-file-not-as-a-silently-overwritten-1j9f) · `dev.to devops`
 - [Buying Your First VPS with USDC or USDT: What to Verify Before You Pay](https://dev.to/tovahub/buying-your-first-vps-with-usdc-or-usdt-what-to-verify-before-you-pay-4f2e) · `dev.to devops`
+- [Your AI Agent Misses Its Target. A Bigger Model Usually Won’t Fix It.](https://medium.com/@daverendon/fix-ai-agents-microsoft-foundry-agent-optimizer-model-router-41cd803d838b) · `azure`
 - [Google Cloud Security Audit Checklist 2026](https://medium.com/@amishasinghania57/google-cloud-security-audit-checklist-2026-92b136b950b3) · `cloud-security`
 - [Dedicated Entry Metal: Hetzner AX42 at €99 a Month, ENTRONYX CORE-R7 at €65.54, and the Setup Line](https://dev.to/entronyx/dedicated-entry-metal-hetzner-ax42-at-eu99-a-month-entronyx-core-r7-at-eu6554-and-the-setup-line-4cpd) · `dev.to cloud` `dev.to devops`
 - [I Built a Private ChatGPT with LibreChat, LiteLLM and Bedrock. Here Are the Bugs That Bit Me](https://dev.to/abhaygawade/i-built-a-private-chatgpt-with-librechat-litellm-and-bedrock-here-are-the-bugs-that-bit-me-apa) · `dev.to devops`
