@@ -1,6 +1,6 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-01 10:49 UTC · 932 posts from the last 30 days_
+_Last updated: 2026-12-01 10:55 UTC · 932 posts from the last 30 days_
 
 
 ## 2026-12-15
