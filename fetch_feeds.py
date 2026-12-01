@@ -6,6 +6,7 @@ import html
 import json
 import os
 import re
+import sys
 import time
 import urllib.error
 import urllib.parse
@@ -40,6 +41,11 @@ DATE_TITLE = re.compile(
     r"\s+\d{1,2},\s+\d{4}$"
 )
 DROP_PARAMS = {"source", "ref", "gi", "fbclid", "gclid"}
+
+
+def log(msg):
+    """print + flush so GitHub Actions shows it immediately."""
+    print(msg, flush=True)
 
 
 # ---------------------------------------------------------------- feeds
@@ -156,10 +162,14 @@ def tg_send(token, chat_id, text):
         )
         return "ok"
     except urllib.error.HTTPError as e:
-        print(f"telegram FAIL {chat_id}: HTTP {e.code}")
-        return "blocked" if e.code in (400, 403) else "fail"
+        body = e.read().decode(errors="replace")
+        log(f"telegram FAIL {chat_id}: HTTP {e.code} {body}")
+        # Only a real block/deleted chat should remove the subscriber.
+        # A plain 400 (bad HTML, message too long...) must NOT unsubscribe anyone.
+        blocked = e.code == 403 or (e.code == 400 and "chat not found" in body.lower())
+        return "blocked" if blocked else "fail"
     except Exception as e:
-        print(f"telegram FAIL {chat_id}: {e}")
+        log(f"telegram FAIL {chat_id}: {e}")
         return "fail"
 
 
@@ -226,12 +236,19 @@ def build_messages(items, name_order, label="new"):
 def deliver(token, chats, messages):
     """Send messages to every chat. Returns chats that blocked the bot."""
     blocked = []
+    sent = failed = 0
     for cid in chats:
         for text in messages:
-            if tg_send(token, cid, text) == "blocked":
+            res = tg_send(token, cid, text)
+            if res == "ok":
+                sent += 1
+            else:
+                failed += 1
+            if res == "blocked":
                 blocked.append(cid)
                 break
             time.sleep(0.5)
+    log(f"telegram: sent={sent} failed={failed} blocked={len(blocked)}")
     return blocked
 
 
@@ -277,6 +294,7 @@ def main():
     new_items = {}          # link -> title
     sources = load_sources()
     name_order = list(dict.fromkeys(s["name"] for s in sources))
+    log(f"start: db={len(db)} sources={len(sources)} first_run={first_run}")
 
     for src in sources:
         try:
@@ -292,9 +310,9 @@ def main():
                 )
                 if src["name"] not in entry["tags"]:
                     entry["tags"].append(src["name"])
-            print(f"ok   {src['cat']:9} {src['name']} ({count})")
+            log(f"ok   {src['cat']:9} {src['name']} ({count})")
         except Exception as e:
-            print(f"FAIL {src['cat']:9} {src['name']}: {e}")
+            log(f"FAIL {src['cat']:9} {src['name']}: {e}")
         time.sleep(1)
 
     cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).isoformat()
@@ -303,19 +321,21 @@ def main():
     DB.parent.mkdir(exist_ok=True)
     DB.write_text(json.dumps(db, indent=1, ensure_ascii=False))
     OUT.write_text(render(db))
-    print(f"{len(db)} posts written to {OUT.name}")
+    log(f"{len(db)} posts written to {OUT.name}")
 
     kws = load_keywords()
+    log(f"keywords loaded: {len(kws)}")
 
     # What the Worker sends instantly to anyone who just subscribed (last 48h)
     backlog = recent_items(db, kws)
     RECENT.write_text(json.dumps(
         build_messages(backlog, name_order, "recent") if backlog else []
     ))
+    log(f"recent backlog (last {FRESH_HOURS}h): {len(backlog)} posts")
 
     token = os.environ.get("TG_BOT_TOKEN")
     if not (token and os.environ.get("WORKER_URL") and os.environ.get("API_KEY")):
-        print("TG_BOT_TOKEN / WORKER_URL / API_KEY missing: skipping Telegram")
+        log("TG_BOT_TOKEN / WORKER_URL / API_KEY missing: skipping Telegram")
         return
 
     to_send = []
@@ -324,20 +344,32 @@ def main():
             cat = db[l].get("cat", "community")
             if passes_keywords(t, cat, kws):
                 to_send.append((t, l, db[l]["tags"], cat))
-    if not to_send or first_run:
+
+    log(f"new_items={len(new_items)} to_send={len(to_send)} first_run={first_run}")
+    if first_run:
+        log("first run: skipping send")
         return
+    if not to_send:
+        log("nothing new to send")
+        return
+
     try:
         chats = worker_call("/subscribers")
     except Exception as e:
-        print(f"worker FAIL: {e}")
+        log(f"worker FAIL: {e}")
         return
-    print(f"subscribers: {len(chats)}")
+    log(f"subscribers: {len(chats)}")
+    if not chats:
+        log("no subscribers: nothing sent")
+        return
+
     blocked = deliver(token, chats, build_messages(to_send, name_order))
     if blocked:
+        log(f"removing blocked chats: {blocked}")
         try:
             worker_call("/remove", {"ids": blocked})
         except Exception as e:
-            print(f"worker remove FAIL: {e}")
+            log(f"worker remove FAIL: {e}")
 
 
 if __name__ == "__main__":
