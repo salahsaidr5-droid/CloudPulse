@@ -2,7 +2,7 @@
 
 A Telegram bot and a public feed that collect new **cloud, DevOps and cloud security** content from official provider blogs, tool blogs and the community, and deliver it every 6 hours, organised by category and topic.
 
-**Bot:** CloudPulse on Telegram: [@YOUR_BOT_USERNAME](https://t.me/YOUR_BOT_USERNAME). Send it any message to subscribe, `/stop` to unsubscribe.
+**Bot:** CloudPulse on Telegram: CloudPulse (https://t.me/CloudPulse). Send it any message to subscribe, `/stop` to unsubscribe.
 **Feed:** [FEED.md](FEED.md) (everything collected in the last 30 days)
 
 ## What you get
