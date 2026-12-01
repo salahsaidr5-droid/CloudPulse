@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""CloudPulse: pull Medium tag RSS feeds, render FEED.md, and send a Telegram digest
-(grouped by tag) to everyone who subscribed to the bot. Runs every 6 hours."""
+"""CloudPulse: pull RSS/Atom feeds (official cloud blogs, tool blogs, Medium/dev.to),
+render FEED.md, and send a Telegram digest organised by category and topic.
+Runs every 6 hours from GitHub Actions; subscribers live in a Cloudflare Worker."""
 import html
 import json
 import os
+import re
 import time
 import urllib.error
 import urllib.parse
@@ -18,12 +20,26 @@ FEEDS = ROOT / "feeds.txt"
 DB = ROOT / "data" / "posts.json"
 OUT = ROOT / "FEED.md"
 RECENT = ROOT / "data" / "recent.json"   # ready-made messages the Worker sends to new subscribers
-KEYWORDS = ROOT / "keywords.txt"   # one keyword per line, empty = send everything
+KEYWORDS = ROOT / "keywords.txt"          # applied to COMMUNITY sources only; empty = send everything
 KEEP_DAYS = 30
-MAX_NOTIFY = 30
+MAX_NOTIFY = 80          # max posts per digest
+MAX_PER_GROUP = 8        # max posts shown under one heading (rest: "+N more")
 FRESH_HOURS = 48
-TG_LIMIT = 3800                    # Telegram max is 4096, keep a safety margin
+TG_LIMIT = 3800          # Telegram max is 4096, keep a safety margin
 UA = "Mozilla/5.0 (compatible; cloud-writeups-feed/1.0)"
+
+CAT_LABELS = {
+    "official": "<b>\U0001F3E2 OFFICIAL UPDATES</b>",
+    "tools": "<b>\U0001F6E0 TOOLS</b>",
+    "community": "<b>\u270D\uFE0F COMMUNITY</b>",
+}
+ATOM = "{http://www.w3.org/2005/Atom}"
+DATE_TITLE = re.compile(
+    r"^(January|February|March|April|May|June|July|August|September|October|November|December)"
+    r"\s+\d{1,2},\s+\d{4}$"
+)
+DROP_PARAMS = {"source", "ref", "gi", "fbclid", "gclid"}
+
 
 # ---------------------------------------------------------------- feeds
 def fetch(url: str) -> bytes:
@@ -32,23 +48,60 @@ def fetch(url: str) -> bytes:
         return r.read()
 
 
-def parse(xml_bytes: bytes):
+def clean_link(url: str) -> str:
+    """Drop tracking params but keep real ones (Azure uses ?id=...) and #fragments."""
+    p = urllib.parse.urlsplit(url.strip())
+    q = [
+        (k, v) for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=True)
+        if not (k.lower().startswith("utm_") or k.lower() in DROP_PARAMS)
+    ]
+    return urllib.parse.urlunsplit((p.scheme, p.netloc, p.path, urllib.parse.urlencode(q), p.fragment))
+
+
+def parse_date(text):
+    if text:
+        try:
+            return parsedate_to_datetime(text).astimezone(timezone.utc)
+        except Exception:
+            pass
+        try:
+            dt = datetime.fromisoformat(text.strip().replace("Z", "+00:00"))
+            return (dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)).astimezone(timezone.utc)
+        except Exception:
+            pass
+    return datetime.now(timezone.utc)
+
+
+def title_from_html(raw: str, limit=110) -> str:
+    text = html.unescape(re.sub(r"<[^>]+>", " ", raw))
+    return re.sub(r"\s+", " ", text).strip()[:limit]
+
+
+def parse(xml_bytes: bytes, name: str = ""):
+    """Yield (title, link, datetime) from an RSS 2.0 or Atom feed."""
     root = ET.fromstring(xml_bytes)
     for item in root.iter("item"):
         title = (item.findtext("title") or "").strip()
-        link = (item.findtext("link") or "").split("?")[0].strip()
-        if not title or not link:
-            continue
-        try:
-            dt = parsedate_to_datetime(item.findtext("pubDate")).astimezone(timezone.utc)
-        except Exception:
-            dt = datetime.now(timezone.utc)
-        yield title, link, dt
+        link = (item.findtext("link") or item.findtext("guid") or "").strip()
+        if title and link:
+            yield title, clean_link(link), parse_date(item.findtext("pubDate"))
+    for entry in root.iter(ATOM + "entry"):
+        title = (entry.findtext(ATOM + "title") or "").strip()
+        link = ""
+        for l in entry.findall(ATOM + "link"):
+            if l.get("rel") in (None, "alternate"):
+                link = l.get("href", "")
+                break
+        content = entry.findtext(ATOM + "content") or entry.findtext(ATOM + "summary") or ""
+        if DATE_TITLE.match(title) and content:      # e.g. GCP release notes are titled by date
+            title = f"{name}: {title_from_html(content)}" if name else title_from_html(content)
+        if title and link:
+            date = entry.findtext(ATOM + "published") or entry.findtext(ATOM + "updated")
+            yield title, clean_link(link), parse_date(date)
 
 
 def is_english(title: str) -> bool:
-    """Reject titles containing non-ASCII letters (Turkish, Arabic, Cyrillic, accents...).
-    Typographic punctuation and emoji are allowed."""
+    """Reject titles containing non-ASCII letters (Turkish, Arabic, Cyrillic, accents...)."""
     return not any(c.isalpha() and ord(c) > 127 for c in title)
 
 
@@ -63,35 +116,43 @@ def _read_list(path: Path, lower=False):
     return out
 
 
-def load_tags():
-    return _read_list(FEEDS)
+def load_sources():
+    """feeds.txt lines:  `tag` (Medium tag)   or   `category | name | url`."""
+    sources = []
+    for l in _read_list(FEEDS):
+        if "|" in l:
+            cat, name, url = [x.strip() for x in l.split("|", 2)]
+            cat = cat.lower() if cat.lower() in CAT_LABELS else "community"
+            sources.append({"cat": cat, "name": name, "url": url})
+        else:
+            sources.append({"cat": "community", "name": l,
+                            "url": f"https://medium.com/feed/tag/{l}"})
+    return sources
 
 
 def load_keywords():
     return _read_list(KEYWORDS, lower=True)
 
 
-def matches(title: str, kws) -> bool:
-    return not kws or any(k in title.lower() for k in kws)
+def passes_keywords(title: str, cat: str, kws) -> bool:
+    """Keywords only filter community sources; official/tools posts always pass."""
+    return cat != "community" or not kws or any(k in title.lower() for k in kws)
 
 
 # ------------------------------------------------------------- telegram
-def tg_api(token, method, params=None):
-    data = urllib.parse.urlencode(params or {}).encode()
-    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/{method}", data=data)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read())
-
-
 def tg_send(token, chat_id, text):
     """Returns 'ok', 'blocked' (user blocked/deleted the bot) or 'fail'."""
+    data = urllib.parse.urlencode({
+        "chat_id": chat_id,
+        "text": text,
+        "parse_mode": "HTML",
+        "disable_web_page_preview": "true",
+    }).encode()
     try:
-        tg_api(token, "sendMessage", {
-            "chat_id": chat_id,
-            "text": text,
-            "parse_mode": "HTML",
-            "disable_web_page_preview": "true",
-        })
+        urllib.request.urlopen(
+            urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=data),
+            timeout=30,
+        )
         return "ok"
     except urllib.error.HTTPError as e:
         print(f"telegram FAIL {chat_id}: HTTP {e.code}")
@@ -115,36 +176,48 @@ def worker_call(path, payload=None):
         return json.loads(r.read())
 
 
-def group_by_tag(items, tag_order):
-    """items: (title, link, tags). Each post appears ONCE, under its first tag
-    (feeds.txt order); the other tags are shown next to the title."""
-    rank = {t: i for i, t in enumerate(tag_order)}
-    groups = {}
-    for title, link, tags in items:
-        tags = sorted(tags, key=lambda t: rank.get(t, 999))
-        groups.setdefault(tags[0], []).append((title, link, tags[1:]))
-    return sorted(groups.items(), key=lambda kv: rank.get(kv[0], 999))
+def group_items(items, name_order):
+    """items: (title, link, names, cat). -> [(cat, [(name, [(title, link, other_names)])])]
+    Each post appears ONCE (under its first source by feeds.txt order)."""
+    rank = {n: i for i, n in enumerate(name_order)}
+    cats = {}
+    for title, link, names, cat in items:
+        names = sorted(names, key=lambda n: rank.get(n, 999))
+        cat = cat if cat in CAT_LABELS else "community"
+        cats.setdefault(cat, {}).setdefault(names[0], []).append((title, link, names[1:]))
+    return [
+        (cat, sorted(cats[cat].items(), key=lambda kv: rank.get(kv[0], 999)))
+        for cat in CAT_LABELS if cat in cats
+    ]
 
 
-def build_messages(items, tag_order, label="new"):
-    """List of Telegram HTML messages, split if too long."""
+def build_messages(items, name_order, label="new"):
+    """Telegram HTML messages: category -> topic -> posts, split if too long."""
     items = items[:MAX_NOTIFY]
     header = f"<b>CloudPulse: {len(items)} {label}</b>"
     blocks = []
-    for tag, posts in group_by_tag(items, tag_order):
-        lines = [f"\U0001F4C2 <b>{html.escape(tag.upper())}</b> ({len(posts)})"]
-        for title, link, others in posts:
-            extra = f" <i>\u00b7 {html.escape(', '.join(others))}</i>" if others else ""
-            lines.append(f'\u2022 <a href="{html.escape(link)}">{html.escape(title[:110])}</a>{extra}')
-        blocks.append("\n".join(lines))
+    for cat, groups in group_items(items, name_order):
+        for name, posts in groups:
+            shown = posts[:MAX_PER_GROUP]
+            shown_name = name.upper() if cat == "community" else name
+            lines = [f"\U0001F4C2 <b>{html.escape(shown_name)}</b> ({len(posts)})"]
+            for title, link, others in shown:
+                extra = f" <i>\u00b7 {html.escape(', '.join(others))}</i>" if others else ""
+                lines.append(f'\u2022 <a href="{html.escape(link)}">{html.escape(title[:110])}</a>{extra}')
+            if len(posts) > len(shown):
+                lines.append(f"<i>+{len(posts) - len(shown)} more in FEED.md</i>")
+            blocks.append((cat, "\n".join(lines)))
 
-    messages, current = [], header
-    for block in blocks:
-        if len(current) + len(block) + 2 > TG_LIMIT:
+    messages, current, cur_cat = [], header, None
+    for cat, block in blocks:
+        with_label = f"{CAT_LABELS[cat]}\n\n{block}"
+        piece = block if cat == cur_cat else with_label
+        if len(current) + len(piece) + 2 > TG_LIMIT:
             messages.append(current)
-            current = block
+            current = with_label
         else:
-            current += "\n\n" + block
+            current += "\n\n" + piece
+        cur_cat = cat
     messages.append(current)
     return messages
 
@@ -154,8 +227,7 @@ def deliver(token, chats, messages):
     blocked = []
     for cid in chats:
         for text in messages:
-            status = tg_send(token, cid, text)
-            if status == "blocked":
+            if tg_send(token, cid, text) == "blocked":
                 blocked.append(cid)
                 break
             time.sleep(0.5)
@@ -166,8 +238,8 @@ def recent_items(db, kws, hours=FRESH_HOURS):
     after = (datetime.now(timezone.utc) - timedelta(hours=hours)).isoformat()
     rows = sorted(db.items(), key=lambda kv: kv[1]["date"], reverse=True)
     return [
-        (p["title"], l, p["tags"]) for l, p in rows
-        if p["date"] >= after and matches(p["title"], kws)
+        (p["title"], l, p["tags"], p.get("cat", "community")) for l, p in rows
+        if p["date"] >= after and passes_keywords(p["title"], p.get("cat", "community"), kws)
     ]
 
 
@@ -179,7 +251,7 @@ def esc(s: str) -> str:
 def render(db: dict) -> str:
     posts = sorted(db.items(), key=lambda kv: kv[1]["date"], reverse=True)
     lines = [
-        "# Cloud / DevOps / Cloud Security Writeups",
+        "# Cloud / DevOps / Cloud Security Updates",
         "",
         f"_Last updated: {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC \u00b7 "
         f"{len(posts)} posts from the last {KEEP_DAYS} days_",
@@ -202,24 +274,26 @@ def main():
     first_run = not db
     fresh_after = datetime.now(timezone.utc) - timedelta(hours=FRESH_HOURS)
     new_items = {}          # link -> title
-    tag_order = load_tags()
+    sources = load_sources()
+    name_order = list(dict.fromkeys(s["name"] for s in sources))
 
-    for tag in tag_order:
-        url = f"https://medium.com/feed/tag/{tag}"
+    for src in sources:
         try:
-            for title, link, dt in parse(fetch(url)):
+            count = 0
+            for title, link, dt in parse(fetch(src["url"]), src["name"]):
                 if not is_english(title):
                     continue
+                count += 1
                 if link not in db and dt >= fresh_after:
                     new_items[link] = title
                 entry = db.setdefault(
-                    link, {"title": title, "date": dt.isoformat(), "tags": []}
+                    link, {"title": title, "date": dt.isoformat(), "tags": [], "cat": src["cat"]}
                 )
-                if tag not in entry["tags"]:
-                    entry["tags"].append(tag)
-            print(f"ok   {tag}")
+                if src["name"] not in entry["tags"]:
+                    entry["tags"].append(src["name"])
+            print(f"ok   {src['cat']:9} {src['name']} ({count})")
         except Exception as e:
-            print(f"FAIL {tag}: {e}")
+            print(f"FAIL {src['cat']:9} {src['name']}: {e}")
         time.sleep(1)
 
     cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).isoformat()
@@ -232,10 +306,10 @@ def main():
 
     kws = load_keywords()
 
-    # What the Worker sends instantly to anyone who just subscribed (last 48h, filtered)
+    # What the Worker sends instantly to anyone who just subscribed (last 48h)
     backlog = recent_items(db, kws)
     RECENT.write_text(json.dumps(
-        build_messages(backlog, tag_order, "recent") if backlog else []
+        build_messages(backlog, name_order, "recent") if backlog else []
     ))
 
     token = os.environ.get("TG_BOT_TOKEN")
@@ -243,10 +317,12 @@ def main():
         print("TG_BOT_TOKEN / WORKER_URL / API_KEY missing: skipping Telegram")
         return
 
-    to_send = [
-        (t, l, db[l]["tags"]) for l, t in new_items.items()
-        if l in db and matches(t, kws)
-    ]
+    to_send = []
+    for l, t in new_items.items():
+        if l in db:
+            cat = db[l].get("cat", "community")
+            if passes_keywords(t, cat, kws):
+                to_send.append((t, l, db[l]["tags"], cat))
     if not to_send or first_run:
         return
     try:
@@ -255,7 +331,7 @@ def main():
         print(f"worker FAIL: {e}")
         return
     print(f"subscribers: {len(chats)}")
-    blocked = deliver(token, chats, build_messages(to_send, tag_order))
+    blocked = deliver(token, chats, build_messages(to_send, name_order))
     if blocked:
         try:
             worker_call("/remove", {"ids": blocked})
