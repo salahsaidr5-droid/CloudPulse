@@ -1,13 +1,13 @@
 # CloudPulse
 
-A Telegram bot and a public feed that collect new **cloud, DevOps and cloud security** content from official provider blogs, tool blogs and the community, and deliver it every 6 hours, organised by category and topic.
+A Telegram bot and a public feed that collect new **cloud, DevOps and cloud security** content from official provider blogs, tool blogs and the community, and deliver it every 12 hours, organised by category and topic.
 
 **Bot:** CloudPulse on Telegram: [@CloudPulseAlertBot](https://t.me/CloudPulseAlertBot). Send it any message to subscribe, `/stop` to unsubscribe.
 **Feed:** [FEED.md](FEED.md) (everything collected in the last 30 days)
 
 ## What you get
 
-Every 6 hours, only what is new, English only, grouped like this:
+Every 12 hours, only what is new, English only, grouped like this:
 
 ```
 CloudPulse: 12 new
@@ -40,7 +40,7 @@ A post that appears in several sources is sent once, under its first source, wit
 ## How it works
 
 ```
-GitHub Actions (every 6 hours)
+GitHub Actions (every 12 hours)
   └─ fetch_feeds.py
        ├─ reads feeds.txt (RSS / Atom feeds and Medium tags)
        ├─ keeps English posts, de-duplicates by link, keeps the last 30 days
