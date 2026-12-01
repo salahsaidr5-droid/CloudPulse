@@ -1,6 +1,6 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-01 10:36 UTC · 917 posts from the last 30 days_
+_Last updated: 2026-12-01 10:49 UTC · 932 posts from the last 30 days_
 
 
 ## 2026-12-15
@@ -51,8 +51,23 @@ _Last updated: 2026-12-01 10:36 UTC · 917 posts from the last 30 days_
 
 ## 2026-12-01
 
-- [Drive Configurations on ENTRONYX Dedicated Servers: A Frankfurt Add-On List, and the Models That Cannot Change Drives](https://dev.to/entronyx/drive-configurations-on-entronyx-dedicated-servers-a-frankfurt-add-on-list-and-the-models-that-3kbi) · `dev.to devops`
-- [The ENTRONYX Model API: Six Open-Weight Models Billed per Million Tokens, in Germany and Finland Only](https://dev.to/entronyx/the-entronyx-model-api-six-open-weight-models-billed-per-million-tokens-in-germany-and-finland-2172) · `dev.to devops`
+- [Advanced and Gaming DDoS Add-Ons on ENTRONYX Dedicated Servers, Above the Included Basic Filter](https://dev.to/entronyx/advanced-and-gaming-ddos-add-ons-on-entronyx-dedicated-servers-above-the-included-basic-filter-3jhi) · `dev.to cloud`
+- [Why 3 Replicas Aren't Enough: 5 Counter-Intuitive Truths About Kubernetes Maintenance and PodDisruptionBudgets](https://dev.to/vectoralai/why-3-replicas-arent-enough-5-counter-intuitive-truths-about-kubernetes-maintenance-and-4833) · `dev.to devops`
+- [How to Scope and Execute a Monitoring Handoff When Your IT Team Can't Cover 24/7](https://dev.to/upriteservices/how-to-scope-and-execute-a-monitoring-handoff-when-your-it-team-cant-cover-247-3d95) · `dev.to devops`
+- [Managed Valkey on the ENTRONYX Price List: A Frankfurt Cache Line, Not a US Instance and Not a Self-Managed Redis Box](https://dev.to/entronyx/managed-valkey-on-the-entronyx-price-list-a-frankfurt-cache-line-not-a-us-instance-and-not-a-3he7) · `dev.to cloud` `dev.to devops`
+- [Zero Data Retention Isn’t a Force Field: What Dragos’s Two Million Canary Prompts Exposed](https://atomicflee.medium.com/zero-data-retention-isnt-a-force-field-what-dragos-s-two-million-canary-prompts-exposed-3f037492842c) · `devops`
+- [A Memorable First Step: Our First AWS SBG AT TU -BMC Event Was a Success!](https://dev.to/shiva_matangulu/a-memorable-first-step-our-first-aws-sbg-at-tu-bmc-event-was-a-success-25md) · `dev.to cloud`
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@caterinmzchristizve784/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-5d30bd19d8ab) · `devops`
+- [Retrofitting Deny-by-Default Networking into an Existing Kubernetes Platform](https://dev.to/n0npax/retrofitting-deny-by-default-networking-into-an-existing-kubernetes-platform-2d9j) · `dev.to cloud`
+- [AWS Project C2: Bug Detection Finds the Rare Bugs Even Advanced AI Models Miss](https://medium.com/@servifyspheresolutions/aws-project-c2-bug-detection-finds-the-rare-bugs-even-advanced-ai-models-miss-ce9defcbbdf2) · `aws`
+- [How to Become a DevOps Engineer in India? A Practical Career Roadmap](https://medium.com/@techshiftto/how-to-become-a-devops-engineer-in-india-a-practical-career-roadmap-42ca2fb30d8f) · `devops`
+- [Drive Configurations on ENTRONYX Dedicated Servers: A Frankfurt Add-On List, and the Models That Cannot Change Drives](https://dev.to/entronyx/drive-configurations-on-entronyx-dedicated-servers-a-frankfurt-add-on-list-and-the-models-that-3kbi) · `dev.to cloud` `dev.to devops`
+- [Running Redis Natively on Windows: Memurai Finally Completed My Local Dev Stack on Windows](https://medium.com/@deepakddm1/running-redis-natively-on-windows-memurai-finally-completed-my-local-dev-stack-on-windows-e26f31609055) · `devops`
+- [Cutting an AWS bill by 31% in a month: right-size first, then commit](https://fenaravindhan.medium.com/cutting-an-aws-bill-by-31-in-a-month-right-size-first-then-commit-3bd3805037b2) · `aws`
+- [Digital Marketing Strategies to Generate More Leads and Grow Your Business](https://medium.com/@ankurporwal1112/digital-marketing-strategies-to-generate-more-leads-and-grow-your-business-a2cf64cf8ce0) · `google-cloud-platform`
+- [The ENTRONYX Model API: Six Open-Weight Models Billed per Million Tokens, in Germany and Finland Only](https://dev.to/entronyx/the-entronyx-model-api-six-open-weight-models-billed-per-million-tokens-in-germany-and-finland-2172) · `dev.to cloud` `dev.to devops`
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@domenicnqhanekia58/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-e71b2b8dfd1a) · `devops`
+- [AWS EBS gp3a can lower storage costs by up to 50%](https://agrawalparth.medium.com/aws-ebs-gp3a-can-lower-storage-costs-by-up-to-50-1a389d2d4347) · `aws`
 - [I Only Wanted to Cancel iCloud: How One Simple Goal Turned Into a Zero-Trust Home Server](https://dev.to/farhan_hl/i-only-wanted-to-cancel-icloud-how-one-simple-goal-turned-into-a-zero-trust-home-server-1lbg) · `dev.to devops`
 - [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@williewhfeilusn977/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-7617bf544b44) · `devops`
 - [The 2-Minute Evening Reset That Makes Tomorrow Easy](https://medium.com/@walidchaddad0651/the-2-minute-evening-reset-that-makes-tomorrow-easy-b30cbde98014) · `kubernetes`
