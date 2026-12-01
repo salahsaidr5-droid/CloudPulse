@@ -1,13 +1,66 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
+_Last updated: 2026-12-01 05:48 UTC · 810 posts from the last 30 days_
 
+
+## 2026-12-15
+
+- [DFW (Dallas) on 2026-12-15](https://www.cloudflarestatus.com/incidents/y3tv5mbvky9q) · `Cloudflare Status`
+- [EWR (Newark) on 2026-12-15](https://www.cloudflarestatus.com/incidents/s3id1yck0kps) · `Cloudflare Status`
+
+## 2026-12-14
+
+- [SEA (Seattle) on 2026-12-14](https://www.cloudflarestatus.com/incidents/pnflvdnobpkm) · `Cloudflare Status`
+- [IAD (Ashburn) on 2026-12-14](https://www.cloudflarestatus.com/incidents/9i6peutn3pgh) · `Cloudflare Status`
+
+## 2026-12-11
+
+- [IAD (Ashburn) on 2026-12-11](https://www.cloudflarestatus.com/incidents/sbh91nsf3jdz) · `Cloudflare Status`
+
+## 2026-12-10
+
+- [EWR (Newark) on 2026-12-10](https://www.cloudflarestatus.com/incidents/mtfy8lt28ep5) · `Cloudflare Status`
+
+## 2026-12-09
+
+- [CMB (Colombo) on 2026-12-09](https://www.cloudflarestatus.com/incidents/7alxzcbalw3s) · `Cloudflare Status`
+- [BKK (Bangkok) on 2026-12-09](https://www.cloudflarestatus.com/incidents/lx53q2alptf9) · `Cloudflare Status`
+- [PDX (Portland) on 2026-12-09](https://www.cloudflarestatus.com/incidents/jt0fefjiq23a) · `Cloudflare Status`
+- [PDX (Portland) on 2026-12-09](https://www.cloudflarestatus.com/incidents/xu5657wleor7) · `Cloudflare Status`
+- [EWR (Newark) on 2026-12-09](https://www.cloudflarestatus.com/incidents/hot0raq2i9mh) · `Cloudflare Status`
+
+## 2026-12-08
+
+- [ISB (Islamabad) on 2026-12-08](https://www.cloudflarestatus.com/incidents/9kg3bhmw3e8m) · `Cloudflare Status`
+- [KTM (Kathmandu) on 2026-12-08](https://www.cloudflarestatus.com/incidents/hrssufmasujc) · `Cloudflare Status`
+- [KHI (Karachi) on 2026-12-08](https://www.cloudflarestatus.com/incidents/3k7ijg4z6ty5) · `Cloudflare Status`
+- [HYD (Hyderabad) on 2026-12-08](https://www.cloudflarestatus.com/incidents/jldqxfeztqes) · `Cloudflare Status`
+- [DAC (Dhaka) on 2026-12-08](https://www.cloudflarestatus.com/incidents/0ebibargzkh0) · `Cloudflare Status`
+- [DAC (Dhaka) on 2026-12-08](https://www.cloudflarestatus.com/incidents/p6o7f1aan8uk) · `Cloudflare Status`
+- [DAC (Dhaka) on 2026-12-08](https://www.cloudflarestatus.com/incidents/avuq1792tp5i) · `Cloudflare Status`
+- [MNL (Manila) on 2026-12-08](https://www.cloudflarestatus.com/incidents/wmfxxz6mqos9) · `Cloudflare Status`
+- [KIX (Osaka) on 2026-12-08](https://www.cloudflarestatus.com/incidents/4zr79018lfur) · `Cloudflare Status`
+- [EWR (Newark) on 2026-12-08](https://www.cloudflarestatus.com/incidents/s12ecsoi8b8j) · `Cloudflare Status`
+
+## 2026-12-07
+
+- [MAA (Chennai) on 2026-12-07](https://www.cloudflarestatus.com/incidents/qm7udc5c046x) · `Cloudflare Status`
+- [CCU (Kolkata) on 2026-12-07](https://www.cloudflarestatus.com/incidents/45j8v8why537) · `Cloudflare Status`
+- [BOM (Mumbai) on 2026-12-07](https://www.cloudflarestatus.com/incidents/v5n5pu52dqw0) · `Cloudflare Status`
+- [JHB (Johor Bahru) on 2026-12-07](https://www.cloudflarestatus.com/incidents/fvqkyb8gco7o) · `Cloudflare Status`
 
 ## 2026-12-01
 
+- [Autovacuum ran 443,863 times and cleaned nothing: orphan queries on a read replica](https://dev.to/stebas/autovacuum-ran-443863-times-and-cleaned-nothing-orphan-queries-on-a-read-replica-5af6) · `dev.to devops`
+- [Security Is Everyone’s Job: An Introduction to DevSecOps](https://medium.com/@vpkhandare2000/security-is-everyones-job-an-introduction-to-devsecops-07612c21802e) · `devops`
+- [ALB vs NLB: the layer decides](https://dev.to/adityagupta26/alb-vs-nlb-the-layer-decides-2377) · `dev.to devops`
+- [Static PSIRT Security Hubs: Publishing Verifiable CVE Ledgers and RFC 9116 Without Trust SaaS Bloat](https://dev.to/karanyadav97/static-psirt-security-hubs-publishing-verifiable-cve-ledgers-and-rfc-9116-without-trust-saas-bloat-306m) · `dev.to devops`
+- [Publish Your Self-Hosted Apps Without Opening Any Ports (Cloudflare Tunnel Guide)/Pratik Mule](https://dev.to/pratik_mule_91ef01569d12f/publish-your-self-hosted-apps-without-opening-any-ports-cloudflare-tunnel-guidepratik-mule-4dec) · `dev.to devops`
+- [Account pools for multi-platform posting #9jgjv](https://dev.to/devnote2319/account-pools-for-multi-platform-posting-9jgjv-1k0a) · `dev.to devops`
+- [AWS Disaster Recovery: Multi-Region Enterprise Strategy](https://dev.to/maximyz-cloud/aws-disaster-recovery-multi-region-enterprise-strategy-oka) · `dev.to cloud`
 - [Deploy a Hugging Face Model to a Live API in 10 Minutes with Git Push](https://medium.com/@muthuselvi.antryk/deploy-a-hugging-face-model-to-a-live-api-in-10-minutes-with-git-push-0faf9baa2ad9) · `devops`
 - [How to Choose the Right IT Career Path: A Practical Guide to In-Demand Technology Skills](https://medium.com/@rajputuma142/how-to-choose-the-right-it-career-path-a-practical-guide-to-in-demand-technology-skills-ce85988ee1af) · `devops`
-- [The Tunnels Were Up. The App Was Still Down](https://medium.com/@royabhishek967/the-tunnels-were-up-the-app-was-still-down-2ee256254986) · `devops`
+- [The Tunnels Were Up. The App Was Still Down](https://medium.com/@royabhishek967/the-tunnels-were-up-the-app-was-still-down-2ee256254986) · `azure` `devops` `google-cloud-platform`
 - [Building Reliable Software: Modern Testing Strategies Every Development Team Should Follow](https://dev.to/meghana_peddimshetti_5043/building-reliable-software-modern-testing-strategies-every-development-team-should-follow-1d63) · `dev.to devops`
 - [The 5 AWS & AI Agent Traps That Pass Every Test — Then Fail Silently in Production](https://medium.com/@zubairmd1112/most-aws-and-ai-agent-failures-dont-trigger-a-dramatic-crash-in-staging-626475c6aa77) · `devops`
 - [Stop Shipping Vulnerable AMIs: An Inspector-Gated EC2 Image Builder Pipeline](https://vinayakpandey-7997.medium.com/stop-shipping-vulnerable-amis-an-inspector-gated-ec2-image-builder-pipeline-b4dbc66543e0) · `aws`
@@ -147,7 +200,7 @@ _Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
 - [Your First Cloud Resource with Terraform: S3 & EC2 Hands-on (Part 2/3)](https://medium.com/@florishdevbkk/your-first-cloud-resource-with-terraform-s3-ec2-hands-on-part-2-83c884e8166e) · `terraform`
 - [Cloud CISO Perspectives: Security Summit 2026: A CISO's guide to machine-speed defense](https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/) · `Google Cloud`
 - [Your SBOM lists the crypto library. Where does your app actually use RSA?](https://thenewstack.io/cbom-post-quantum-cryptography/) · `The New Stack`
-- [Huawei's Real 5G Microwave Backhaul Solution Wins "Connectivity Solution of the Year" at Africa Tech Festival 2026](https://www.huawei.com/en/news/2026/11/atf-connectivity-solution-award) · `Huawei News`
+- [Huawei's Real 5G Microwave Backhaul Solution Wins "Connectivity Solution of the Year" at Africa Tech Festival 2026](https://www.huawei.com/en/news/2026/11/atf-connectivity-solution-award) · `Huawei` `Huawei News`
 - [When Paris Goes Dark: A Controlled Cross-Region DR Workflow for Amazon EFS, Driven by One Terraform…](https://medium.com/@dskcloudsolutions/when-paris-goes-dark-a-controlled-cross-region-dr-workflow-for-amazon-efs-driven-by-one-terraform-be762967e003) · `terraform`
 - [sandboxing your ai agent — from first principles / Part 3](https://medium.com/@SinghDevHub/sandboxing-your-ai-agent-from-first-principles-part-3-a4ae625dd793) · `docker`
 - [Docker Compose 5.6: Up Doesn’t Mean the Job Ran](https://ntrongtin11702.medium.com/docker-compose-5-6-up-doesnt-mean-the-job-ran-c234063a32e1) · `docker`
@@ -261,6 +314,7 @@ _Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
 - [AWS Quick now includes specialized plugins, agents, skills, and connectors for industry verticals (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview/) · `AWS`
 - [Google Cloud: Cortex Framework Deprecated Version 7.1 deprecates the following command and legacy configuration options: Ren](https://docs.cloud.google.com/release-notes#November_29_2026) · `Google Cloud`
 - [AWS introduces Forward Deployed Engineering Competency for Services Partners](https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners/) · `AWS`
+- [Incident with Actions](https://www.githubstatus.com/incidents/0fj57jwq889s) · `GitHub Status`
 
 ## 2026-11-28
 
@@ -307,11 +361,12 @@ _Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
 - [Some software engineers aren’t even downloading code anymore — here’s how they work instead](https://thenewstack.io/cognition-devin-automated-engineering/) · `The New Stack`
 - [Avoiding goose migration version collisions across parallel branches](https://fenaravindhan.medium.com/avoiding-goose-migration-version-collisions-across-parallel-branches-eff625ce9294) · `ci-cd`
 - [Rolling out gitleaks in GitHub Actions without blocking every pull request](https://fenaravindhan.medium.com/rolling-out-gitleaks-in-github-actions-without-blocking-every-pull-request-acd616873b30) · `ci-cd`
-- [Huawei Chronicles 30 Years of Wireless Innovation in a Documentary for the First Time](https://www.huawei.com/en/news/2026/11/wireless-documentary) · `Huawei News`
+- [Huawei Chronicles 30 Years of Wireless Innovation in a Documentary for the First Time](https://www.huawei.com/en/news/2026/11/wireless-documentary) · `Huawei` `Huawei News`
 - [AWS Security Audits: What They Cover and Why Surrey and Vancouver Businesses Need One](https://medium.com/@supercloudseo/aws-security-audits-what-they-cover-and-why-surrey-and-vancouver-businesses-need-one-8f7796183d07) · `aws-security`
-- [Huawei Recognized as a Market Shaper in the November 2026 Gartner® Emerging Market Quadrant™ for AI Data Storage — Established Vendors](https://www.huawei.com/en/news/2026/11/datastorage-gartner) · `Huawei News`
+- [Huawei Recognized as a Market Shaper in the November 2026 Gartner® Emerging Market Quadrant™ for AI Data Storage — Established Vendors](https://www.huawei.com/en/news/2026/11/datastorage-gartner) · `Huawei` `Huawei News`
 - [Google Cloud: Managed Service for Apache Airflow Feature Agentic upgrade check is available in Managed Airflow. Before upgra](https://docs.cloud.google.com/release-notes#November_26_2026) · `Google Cloud`
 - [Your Azure Data Factory Pipeline Works. Now How Does It Reach Production?](https://medium.com/simform-engineering/your-azure-data-factory-pipeline-works-now-how-does-it-reach-production-b5699cb6ace5) · `ci-cd`
+- [LFS degradation for some customers](https://www.githubstatus.com/incidents/m0wvf9pt3l0l) · `GitHub Status`
 - [Make post-quantum cryptography updates routine with AWS-LC](https://aws.amazon.com/blogs/security/make-post-quantum-cryptography-updates-routine-with-aws-lc/) · `AWS`
 
 ## 2026-11-25
@@ -333,23 +388,26 @@ _Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
 - [CVE-2026-136267 - Improper neutralization of special elements used in an OS command in Kiro Web](https://aws.amazon.com/security/security-bulletins/rss/2026-202-aws/) · `AWS`
 - [Amazon OpenSearch Service optimised engine now publishes data to Amazon S3 Tables](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-service-publish-s3-tables) · `AWS`
 - [Prove your AI agent guardrails work](https://www.docker.com/blog/prove-your-ai-agent-guardrails-work/) · `Docker`
+- [Investigating degraded experiences across GitHub products](https://www.githubstatus.com/incidents/qn8mfv6q5hlx) · `GitHub Status`
 - [Amazon EC2 C9gd instances now available in additional regions](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-c9gd-instances-additional-regions/) · `AWS`
 - [Amazon EC2 C9g instances are now available in additional regions](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-c9g-instances-additional-regions/) · `AWS`
 - [Amazon EC2 M9g instances now available in additional regions](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-m9g-instances-additional-regions/) · `AWS`
 - [Elastic Load Balancing for Envoy is now generally available](https://aws.amazon.com/about-aws/whats-new/2026/11/elastic-load-balancing-for-envoy-generally-available) · `AWS`
-- [Turkcell and Huawei Deploy World First 5G-A Low-Altitude Commercial Network for Skyline Tourism in Cappadocia](https://www.huawei.com/en/news/2026/11/5ga-skyline-tourism) · `Huawei News`
+- [Turkcell and Huawei Deploy World First 5G-A Low-Altitude Commercial Network for Skyline Tourism in Cappadocia](https://www.huawei.com/en/news/2026/11/5ga-skyline-tourism) · `Huawei` `Huawei News`
 - [Security groups don’t attach to services. They attach to ENIs](https://shahanmirza.medium.com/security-groups-dont-attach-to-services-they-attach-to-enis-dd0a3e7a08a4) · `aws-security`
 - [Introducing Search for Agents](https://blog.cloudflare.com/search-for-agents/) · `Cloudflare`
 - [🚀 The story behind “Drone 2”: My KubeCon + CloudNativeCon North America 2026 keynote](https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote/) · `CNCF`
-- [Invent to Excel, Open to Empower](https://www.huawei.com/en/news/2026/11/innovation-ip-forum) · `Huawei News`
+- [MAI Code 2 Degredation](https://www.githubstatus.com/incidents/189rrqcfhc75) · `GitHub Status`
+- [Invent to Excel, Open to Empower](https://www.huawei.com/en/news/2026/11/innovation-ip-forum) · `Huawei` `Huawei News`
 - [Amazon Transcribe Turbo: more accurate transcripts and natural turn-taking for voice agents, now in public preview](https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/) · `AWS`
 - [AWS IoT Core now uses dedicated IPv6 address ranges for the HTTP rule action](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iot-core-dedicated-ipv6-ranges/) · `AWS`
 - [AWS IoT Core quotas and usage are now visible in AWS Service Quotas console](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iot-core-quota-usage-monitoring/) · `AWS`
 - [AWS Device Farm now supports Android emulators and iOS simulators](https://aws.amazon.com/about-aws/whats-new/2026/11/device-farm-virtual-devices/) · `AWS`
 - [Google Cloud: BigQuery Feature You can use cross-cloud connections to query data in AWS, Azure, and Salesforce Data 360 from](https://docs.cloud.google.com/release-notes#November_25_2026) · `Google Cloud`
 - [AWS IAM extends trusted identity propagation to IAM federation and IAM Roles Anywhere, and simplifies it in IAM Identity Center](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/) · `AWS`
-- [Statement on the Jury Verdict in the U.S. District Court for the Eastern District of New York](https://www.huawei.com/en/news/2026/11/statement-on-jury-verdict) · `Huawei News`
+- [Statement on the Jury Verdict in the U.S. District Court for the Eastern District of New York](https://www.huawei.com/en/news/2026/11/statement-on-jury-verdict) · `Huawei` `Huawei News`
 - [Introducing context-aware rules for AWS Network Firewall](https://aws.amazon.com/blogs/security/introducing-context-aware-rules-for-aws-network-firewall/) · `AWS`
+- [Disruption with Code Completions and Next Edit Suggestions](https://www.githubstatus.com/incidents/m0wx9qml7yjh) · `GitHub Status`
 - [Introducing AWS Network Firewall Next Generation policy](https://aws.amazon.com/blogs/security/introducing-aws-network-firewall-next-generation-policy/) · `AWS`
 - [Building CI/CD Pipelines for Machine Learning on AWS](https://medium.com/@kiritkumar809/building-ci-cd-pipelines-for-machine-learning-on-aws-142c87e9040c) · `ci-cd`
 - [Operator management capabilities in the IBM Cloud catalog are being deprecated](https://cloud.ibm.com/status?query=Operator+management+capabilities+in+the+IBM+Cloud+catalog+are+being+deprecated&selected=release-notes) · `IBM Cloud Status`
@@ -382,7 +440,8 @@ _Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
 - [More predictable notifications on GitHub.com](https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com) · `GitHub`
 - [Enabling zero trust: ALLEN’s move to Chrome Enterprise Premium](https://cloud.google.com/blog/products/chrome-enterprise/enabling-zero-trust-allens-move-to-chrome-enterprise-premium/) · `Google Cloud`
 - [DigitalOcean Insights is now generally available: Unified observability across every layer of your stack](https://www.digitalocean.com/blog/now-generally-available-insights) · `DigitalOcean`
-- [Strengthening Africa's Network Security and Resilience Foundation for Digital Growth in the AI Era](https://www.huawei.com/en/news/2026/11/ipnetwork-africa-forum) · `Huawei News`
+- [Strengthening Africa's Network Security and Resilience Foundation for Digital Growth in the AI Era](https://www.huawei.com/en/news/2026/11/ipnetwork-africa-forum) · `Huawei` `Huawei News`
+- [Degraded Availability for MAI Code 2 in Copilot](https://www.githubstatus.com/incidents/d56dzxzzlw0b) · `GitHub Status`
 - [Amazon RDS for SQL Server now supports up to 500 databases per instance](https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sqlserver-supports-500-databases-per-instance) · `AWS`
 - [Google Cloud: Apigee hybrid Announcement v1.15.11 On November 24, 2026, we released an updated version of the Apigee hybrid ](https://docs.cloud.google.com/release-notes#November_24_2026) · `Google Cloud`
 - [Know the identity behind the role: Authorize and audit with trusted identity propagation](https://aws.amazon.com/blogs/security/know-the-identity-behind-the-role-authorize-and-audit-with-trusted-identity-propagation/) · `AWS`
@@ -436,8 +495,8 @@ _Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
 - [Protect identity data with point-in-time recovery in Amazon Cognito](https://aws.amazon.com/blogs/security/protect-identity-data-with-point-in-time-recovery-in-amazon-cognito/) · `AWS`
 - [Kubernetes v1.38 Sneak Peek](https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/) · `Kubernetes`
 - [Code coverage uploads now flag invalid report formats](https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats) · `GitHub`
-- [Huawei Explores AI and Data Protection Challenges and Responses with Data Regulators](https://www.huawei.com/en/news/2019/10/huawei-ai-data-protection-challenges-responses-data-regulators) · `Huawei News`
-- [London and Bristol crowned UK’s leading smart cities](https://www.huawei.com/en/news/2016/5/uks-leading-smart-cities) · `Huawei News`
+- [Huawei Explores AI and Data Protection Challenges and Responses with Data Regulators](https://www.huawei.com/en/news/2019/10/huawei-ai-data-protection-challenges-responses-data-regulators) · `Huawei` `Huawei News`
+- [London and Bristol crowned UK’s leading smart cities](https://www.huawei.com/en/news/2016/5/uks-leading-smart-cities) · `Huawei` `Huawei News`
 - [Probing DNS at Cloudflare](https://blog.cloudflare.com/probing-dns-at-cloudflare/) · `Cloudflare`
 - [Google Cloud: Apigee Edge for Public Cloud Announcement Released Edge Microgateway 3.3.13. Component Version microgateway 3.](https://docs.cloud.google.com/release-notes#November_23_2026) · `Google Cloud`
 
@@ -473,8 +532,8 @@ _Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
 - [How to simplify cloud access with Unified Access Policies, now in preview](https://cloud.google.com/blog/products/identity-security/how-to-simplify-cloud-access-with-unified-access-policies/) · `Google Cloud`
 - [Nomad in 2026: A Year of Scale, Security, and Ecosystem Velocity](https://www.hashicorp.com/blog/nomad-in-2026-a-year-of-scale-security-and-ecosystem-velocity) · `HashiCorp / Terraform`
 - [CVE-2026-133199 - Incorrect privilege assignment on reused e-mail addresses or group names in AWS ssosync](https://aws.amazon.com/security/security-bulletins/rss/2026-194-aws/) · `AWS`
-- [AIS and Huawei Jointly Launch the First AN Innovation Center Outside China, Opening a New Chapter in L4 Commercial Deployment](https://www.huawei.com/en/news/2026/11/adn-ais-innovation-center) · `Huawei News`
-- [Establishing Telecom-Grade Secure and Reliable Network Operations in AI Era to Steadily Advance Agentic Operations](https://www.huawei.com/en/news/2026/11/otf-agentic-operations) · `Huawei News`
+- [AIS and Huawei Jointly Launch the First AN Innovation Center Outside China, Opening a New Chapter in L4 Commercial Deployment](https://www.huawei.com/en/news/2026/11/adn-ais-innovation-center) · `Huawei` `Huawei News`
+- [Establishing Telecom-Grade Secure and Reliable Network Operations in AI Era to Steadily Advance Agentic Operations](https://www.huawei.com/en/news/2026/11/otf-agentic-operations) · `Huawei` `Huawei News`
 - [When a sync window closes: How Argo CD self-heal skipped the migration hook](https://www.cncf.io/blog/2026/11/20/when-a-sync-window-closes-how-argo-cd-self-heal-skipped-the-migration-hook/) · `CNCF`
 - [Google Cloud: Apigee hybrid Announcement v1.17.5 On November 20, 2026 we released an updated version of the Apigee hybrid so](https://docs.cloud.google.com/release-notes#November_20_2026) · `Google Cloud`
 - [nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them](https://blog.cloudflare.com/nginx2root/) · `Cloudflare`
@@ -497,15 +556,18 @@ _Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
 - [Benchmarking v5 Droplets: what the numbers say across real workloads](https://www.digitalocean.com/blog/v5-droplets-vs-dedicated-premium-benchmark) · `DigitalOcean`
 - [How AWS Security Incident Response triages your security findings](https://aws.amazon.com/blogs/security/how-aws-security-incident-response-triages-your-security-findings/) · `AWS`
 - [PHP Foundation Security Releases – November 19, 2026](https://aws.amazon.com/security/security-bulletins/rss/2026-190-aws/) · `AWS`
+- [Disruption with some GitHub services](https://www.githubstatus.com/incidents/m310qbkfm3ww) · `GitHub Status`
+- [Increased Error Rates in SFO3](https://status.digitalocean.com/incidents/bdr1xgf08wsr) · `DigitalOcean Status`
 - [Docker patches Java4Shell and the NGINX HTTP/2 with Docker Hardened Images](https://www.docker.com/blog/docker-patches-java4shell-and-the-nginx-http-2-with-docker-hardened-images/) · `Docker`
 - [(In preview) Public Preview: Database Agent for Azure Database for PostgreSQL](https://azure.microsoft.com/updates?id=579579) · `Azure`
-- [Huawei Launches Next-Gen Core Evolution White Paper and AgenticCore Solution](https://www.huawei.com/en/news/2026/11/agenticcore-whitepaper) · `Huawei News`
+- [Huawei Launches Next-Gen Core Evolution White Paper and AgenticCore Solution](https://www.huawei.com/en/news/2026/11/agenticcore-whitepaper) · `Huawei` `Huawei News`
 - [Virtualization, Responsible Disclosure, and CVE-2026-99312](https://www.digitalocean.com/blog/cve-2026-99312-kvm-patch) · `DigitalOcean`
 - [Meet the New Docker: Built to Run on Trust](https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/) · `Docker`
-- [Vodacom and Huawei Unveil U6GHz Innovations, Building a Solid Wireless Connectivity Foundation for Africa's Digital Economy](https://www.huawei.com/en/news/2026/11/u6ghz-vitaaau-retinamimo) · `Huawei News`
+- [Degraded availability for GPT-6 Luna in Copilot](https://www.githubstatus.com/incidents/gp7nhc88bwv9) · `GitHub Status`
+- [Vodacom and Huawei Unveil U6GHz Innovations, Building a Solid Wireless Connectivity Foundation for Africa's Digital Economy](https://www.huawei.com/en/news/2026/11/u6ghz-vitaaau-retinamimo) · `Huawei` `Huawei News`
 - [Internet traffic and attacks during the 2026 U.S. midterm elections](https://blog.cloudflare.com/internet-traffic-2026-us-election/) · `Cloudflare`
 - [Planned Maintenance – Security Credential Updates for OpenPages](https://cloud.ibm.com/status?query=Planned+Maintenance+%E2%80%93+Security+Credential+Updates+for+OpenPages&selected=announcement) · `IBM Cloud Status`
-- [Real 5G Cross-Gen Experience Lights Up Africa's Digital Economy](https://www.huawei.com/en/news/2026/11/real5g-elaa-easyseries) · `Huawei News`
+- [Real 5G Cross-Gen Experience Lights Up Africa's Digital Economy](https://www.huawei.com/en/news/2026/11/real5g-elaa-easyseries) · `Huawei` `Huawei News`
 - [How to support your app on Kubernetes environments you don’t control](https://www.cncf.io/blog/2026/11/19/how-to-support-your-app-on-kubernetes-environments-you-dont-control/) · `CNCF`
 - [Google Cloud: Agent Registry Feature Agent Registry supports Model Context Protocol (MCP) tool protocol-level metadata, incl](https://docs.cloud.google.com/release-notes#November_19_2026) · `Google Cloud`
 - [CVE-2026-114938 - OpenJDK Base64 Decoder Intrinsic Out-of-Bounds Write Issue](https://aws.amazon.com/security/security-bulletins/rss/2026-189-aws/) · `AWS`
@@ -528,6 +590,7 @@ _Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
 - [How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)](https://blog.cloudflare.com/java4shell-waf-protection/) · `Cloudflare`
 - [The Trust Layer: Securing Agentic AI with Docker AI Governance](https://www.docker.com/blog/agentic-ai-security-docker-governance/) · `Docker`
 - [Optimizing Kubernetes admission control: Where Kyverno’s CEL admission cost actually goes](https://www.cncf.io/blog/2026/11/18/optimizing-kubernetes-admission-control-where-kyvernos-cel-admission-cost-actually-goes/) · `CNCF`
+- [Degraded Availability for MAI Code 2 Flash in Copilot](https://www.githubstatus.com/incidents/891rm8181xdf) · `GitHub Status`
 - [Google Cloud: API Gateway Feature Model routers can route to Google API endpoints on different hosts A model router can now ](https://docs.cloud.google.com/release-notes#November_18_2026) · `Google Cloud`
 - [(In preview) Public Preview: Immutable snapshots for Azure Disk Storage](https://azure.microsoft.com/updates?id=581503) · `Azure`
 - [Announcing: Azure Boost observability for NVMe disks](https://azure.microsoft.com/updates?id=581227) · `Azure`
@@ -694,7 +757,7 @@ _Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
 - [Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent](https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/) · `Azure`
 - [Building a gated review pipeline for AI coding agents on AWS](https://aws.amazon.com/blogs/devops/building-a-gated-review-pipeline-for-ai-coding-agents-on-aws/) · `AWS`
 - [Four Continents, Four New AWS Heroes: Closing Out 2026](https://aws.amazon.com/blogs/aws/four-continents-four-new-aws-heroes-closing-out-2026/) · `AWS`
-- [China Unicom and Huawei Build a "5G-AxAI" Smart Wind Farm Cluster Benchmark for Inner Mongolia Energy Group](https://www.huawei.com/en/news/2026/11/5ga-wind-farm) · `Huawei News`
+- [China Unicom and Huawei Build a "5G-AxAI" Smart Wind Farm Cluster Benchmark for Inner Mongolia Energy Group](https://www.huawei.com/en/news/2026/11/5ga-wind-farm) · `Huawei` `Huawei News`
 - [Is your OpenTelemetry pipeline becoming a performance bottleneck?](https://www.cncf.io/blog/2026/11/17/is-your-opentelemetry-pipeline-becoming-a-performance-bottleneck/) · `CNCF`
 - [Google Cloud: Access Context Manager Feature Extended session length for Workforce Identity Federation is generally availabl](https://docs.cloud.google.com/release-notes#November_17_2026) · `Google Cloud`
 - [From exposed secrets to managed credentials: Reducing credential risk across the application lifecycle](https://www.hashicorp.com/blog/from-exposed-secrets-to-managed-credentials) · `HashiCorp / Terraform`
@@ -703,6 +766,7 @@ _Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
 
 ## 2026-11-16
 
+- [App Platform Accessibility in Cloud Panel](https://status.digitalocean.com/incidents/fdvp47jv22nl) · `DigitalOcean Status`
 - [CVE-2026-126681 - Improper restriction of intended endpoints in AWS Labs Timestream for InfluxDB MCP Server](https://aws.amazon.com/security/security-bulletins/rss/2026-185-aws/) · `AWS`
 - [How British Airways is accelerating the modernization of its Java services](https://aws.amazon.com/blogs/devops/how-british-airways-is-accelerating-the-modernization-of-its-java-services/) · `AWS`
 - [CVE-2026-126816 - Path traversal and arbitrary file write in the cost report generator of aws-pricing-mcp-server](https://aws.amazon.com/security/security-bulletins/rss/2026-184-aws/) · `AWS`
@@ -711,9 +775,10 @@ _Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
 - [AWS Weekly Roundup: AWS Nitro Sandboxes, AWS Emulator, and more (November 16, 2026)](https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-nitro-sandboxes-aws-emulator-and-more-november-16-2026/) · `AWS`
 - [A governed AI-driven development lifecycle for financial services with Kiro and AWS Frontier Agents](https://aws.amazon.com/blogs/devops/a-governed-ai-driven-development-lifecycle-for-financial-services-with-kiro-and-aws-frontier-agents/) · `AWS`
 - [HCP introduces IBMid support and new enterprise governance capabilities](https://www.hashicorp.com/blog/hcp-introduces-ibmid-support-and-new-enterprise-governance-capabilities) · `HashiCorp / Terraform`
+- [Incident with Pull Requests](https://www.githubstatus.com/incidents/2zfqmghmg3s3) · `GitHub Status`
 - [PHP2Shell: Using AWS Transform to move legacy PHP onto a patched runtime](https://aws.amazon.com/blogs/devops/php2shell-using-aws-transform-to-move-legacy-php-onto-a-patched-runtime/) · `AWS`
 - [Give sandboxed agents live web access with the Firecrawl kit for Docker Sandboxes](https://www.docker.com/blog/docker-sandboxes-firecrawl-web-access/) · `Docker`
-- [Huawei Retains Top Spot as Sole Leader in GlobalData's 2026 Small Cells Competitiveness Landscape Assessment](https://www.huawei.com/en/news/2026/11/globaldata-small-cell-soleleader) · `Huawei News`
+- [Huawei Retains Top Spot as Sole Leader in GlobalData's 2026 Small Cells Competitiveness Landscape Assessment](https://www.huawei.com/en/news/2026/11/globaldata-small-cell-soleleader) · `Huawei` `Huawei News`
 - [Google Cloud: Agent Platform Workbench Change 20261115.00_p0 Release Change Installed latest packages from upstream dependen](https://docs.cloud.google.com/release-notes#November_16_2026) · `Google Cloud`
 
 ## 2026-11-15
@@ -723,22 +788,28 @@ _Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
 ## 2026-11-14
 
 - [Google Cloud: Access Approval Feature Service Usage is generally available ( GA ). Access Transparency Feature Service Usage](https://docs.cloud.google.com/release-notes#November_14_2026) · `Google Cloud`
+- [Storage Network Maintenance Ongoing in TOR1](https://status.digitalocean.com/incidents/rc8fz6zchslb) · `DigitalOcean Status`
 
 ## 2026-11-13
 
+- [Copilot experiencing degraded model availability for some GPT models](https://www.githubstatus.com/incidents/51drrqvsv66g) · `GitHub Status`
 - [Kitesurf is now open source](https://blog.cloudflare.com/kitesurf-open-source/) · `Cloudflare`
 - [Adapting to AI penetration testing orchestrators: The Modern Security Model](https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/) · `Cloudflare`
-- [China Unicom and Huawei Build the Industry's First Dual Ten-Gigabit Smart Thermal Power Private Network](https://www.huawei.com/en/news/2026/11/5ga-10gigabit-thermal) · `Huawei News`
+- [Storage Network Maintenance in TOR1](https://status.digitalocean.com/incidents/xbc94j0kdrng) · `DigitalOcean Status`
+- [Incident with Pull Requests](https://www.githubstatus.com/incidents/1xzmt89vv61l) · `GitHub Status`
+- [China Unicom and Huawei Build the Industry's First Dual Ten-Gigabit Smart Thermal Power Private Network](https://www.huawei.com/en/news/2026/11/5ga-10gigabit-thermal) · `Huawei` `Huawei News`
 - [Introducing Spend Management: Spending limits and alerts for Cloudflare](https://blog.cloudflare.com/spend-management/) · `Cloudflare`
 - [Google Cloud: Access Approval Feature Cloud Quotas is generally available ( GA ). Access Transparency Feature Cloud Quotas i](https://docs.cloud.google.com/release-notes#November_13_2026) · `Google Cloud`
 - [AWS Graviton support for Java in AWS Transform continuous modernization](https://aws.amazon.com/blogs/devops/aws-graviton-support-for-java-in-aws-transform-continuous-modernization/) · `AWS`
 
 ## 2026-11-12
 
+- [Disruption with Email Delivery](https://www.githubstatus.com/incidents/nwbjzl7nfrc2) · `GitHub Status`
 - [CVE-2026-126793 - Privilege escalation in Aurora PostgreSQL dialect detection in AWS Advanced Go Wrapper](https://aws.amazon.com/security/security-bulletins/rss/2026-182-aws/) · `AWS`
-- [Huawei Hosted Green &amp; Resilience Elite Club: Accelerating Green &amp; Resilient Networks to Enable CHB Collaborative Development](https://www.huawei.com/en/news/2026/3/mwc-green-resilience) · `Huawei News`
-- [Huawei Launches Spark Ignite 2022 for Thai Start-ups](https://www.huawei.com/en/news/2022/7/spark-thailand-startup-competition) · `Huawei News`
-- [Huawei Releases “Design Guide for Campus Wi-Fi Networks in the Wi-Fi 6 Era v1.0” White Paper](https://www.huawei.com/en/news/2019/4/huawei-design-guide-campus-wi-fi-networks) · `Huawei News`
+- [Huawei Hosted Green &amp; Resilience Elite Club: Accelerating Green &amp; Resilient Networks to Enable CHB Collaborative Development](https://www.huawei.com/en/news/2026/3/mwc-green-resilience) · `Huawei` `Huawei News`
+- [Huawei Launches Spark Ignite 2022 for Thai Start-ups](https://www.huawei.com/en/news/2022/7/spark-thailand-startup-competition) · `Huawei` `Huawei News`
+- [Huawei Releases “Design Guide for Campus Wi-Fi Networks in the Wi-Fi 6 Era v1.0” White Paper](https://www.huawei.com/en/news/2019/4/huawei-design-guide-campus-wi-fi-networks) · `Huawei` `Huawei News`
+- [Incident with Webhooks API](https://www.githubstatus.com/incidents/gl7yhd7jx00v) · `GitHub Status`
 - [CVE-2026-127119 - Unverified ownership of the default EMR cluster log location in AWS SDK for pandas](https://aws.amazon.com/security/security-bulletins/rss/2026-181-aws/) · `AWS`
 - [A coordination framework for formal proof development with Kiro](https://aws.amazon.com/blogs/devops/a-coordination-framework-for-formal-proof-development-with-kiro/) · `AWS`
 - [CNCF Recognizes Cloud Native Champions in 2026 Community Awards](https://www.cncf.io/announcements/2026/11/12/cncf-recognizes-cloud-native-champions-in-2026-community-awards/) · `CNCF`
@@ -746,8 +817,10 @@ _Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
 
 ## 2026-11-11
 
+- [Impact across multiple GitHub products including Actions, Pages, and Copilot products.](https://www.githubstatus.com/incidents/dvy0t3mvh1lg) · `GitHub Status`
 - [CVE-2026-125926 - Server-side request forgery in the server registration and update API in mcp-gateway-registry](https://aws.amazon.com/security/security-bulletins/rss/2026-180-aws/) · `AWS`
 - [CVE-2026-100307 - Missing authorization on the external management API in mcp-gateway-registry enables privilege escalation to registry administrator](https://aws.amazon.com/security/security-bulletins/rss/2026-179-aws/) · `AWS`
+- [Incident with Webhooks](https://www.githubstatus.com/incidents/1h2wbly1y72t) · `GitHub Status`
 - [Test your applications against AWS locally with AWS Emulator](https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/) · `AWS`
 - [Choosing QuePaxa, an unusual consensus algorithm](https://blog.cloudflare.com/choosing-quepaxa/) · `Cloudflare`
 - [Google Cloud: Apigee Edge for Public Cloud Announcement On November 11, 2026, we began releasing Edge UI updates for Apigee ](https://docs.cloud.google.com/release-notes#November_11_2026) · `Google Cloud`
@@ -758,24 +831,30 @@ _Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
 - [CVE-2026-126087 - Untrusted search path in OpenJD Sessions for Python and the AWS Deadline Cloud worker agent](https://aws.amazon.com/security/security-bulletins/rss/2026-177-aws/) · `AWS`
 - [QM, Y Combinator's Open-Source Agent Harness, Now Deploys in One Click on DigitalOcean](https://www.digitalocean.com/blog/qm-ycombinator-digitalocean-one-click) · `DigitalOcean`
 - [I Knew Every AWS Security Service. I Still Failed the Exam. Here’s How I Passed.](https://medium.com/@basharraed/how-i-passed-the-aws-security-specialty-scs-c03-on-my-second-attempt-9e81e1751cee) · `aws-security`
+- [Incident with Git Operations and Pull Requests](https://www.githubstatus.com/incidents/hnf21m9jkl3c) · `GitHub Status`
 - [From insight to action: improving infrastructure risk posture with Terraform and Concert](https://www.hashicorp.com/blog/from-insight-to-action-improving-infrastructure-risk-posture-with-terraform-and-c) · `HashiCorp / Terraform`
 - [CVE-2026-125271 - AWS API MCP Server Security Policy Bypass via Incorrect Operation Name Normalization](https://aws.amazon.com/security/security-bulletins/rss/2026-176-aws/) · `AWS`
 - [Announcing scheduled Db2 database maintenance for IBM watsonx.governance](https://cloud.ibm.com/status?query=Announcing+scheduled+Db2+database+maintenance+for+IBM+watsonx.governance&selected=announcement) · `IBM Cloud Status`
 - [Announcing scheduled database (Db2) maintenance for IBM OpenPages as a Service](https://cloud.ibm.com/status?query=Announcing+scheduled+database+%28Db2%29+maintenance+for+IBM+OpenPages+as+a+Service&selected=announcement) · `IBM Cloud Status`
 - [Cloud Shell is transitioning to IBM Paver Shell](https://cloud.ibm.com/status?query=Cloud+Shell+is+transitioning+to+IBM+Paver+Shell&selected=announcement) · `IBM Cloud Status`
 - [Google Cloud: API Gateway Feature MCP method and tool name in request logs API Gateway request logs now include the Model Co](https://docs.cloud.google.com/release-notes#November_10_2026) · `Google Cloud`
+- [Degraded availability for GPT-5.3 Codex and GPT-5.6 models in Copilot](https://www.githubstatus.com/incidents/6jm5k16vyhfg) · `GitHub Status`
 - [Openshift AI cluster addon patch updates](https://cloud.ibm.com/status?query=Openshift+AI+cluster+addon+patch+updates&selected=release-notes) · `IBM Cloud Status`
 
 ## 2026-11-09
 
 - [CVE-2026-124034, CVE-2026-124035: Issues with Amazon Braket SDK](https://aws.amazon.com/security/security-bulletins/rss/2026-175-aws/) · `AWS`
 - [CVE-2026-124033 - Relative path traversal in the log export commands in AWS ParallelCluster CLI](https://aws.amazon.com/security/security-bulletins/rss/2026-174-aws/) · `AWS`
+- [Incident with Actions and Checks API](https://www.githubstatus.com/incidents/tp8cghg7tlc4) · `GitHub Status`
 - [AWS Weekly Roundup: AgentCore Runtime V2, Amazon DynamoDB bulk put items, and more (November 9, 2026)](https://aws.amazon.com/blogs/aws/aws-weekly-roundup-agentcore-runtime-v2-amazon-dynamodb-bulk-put-items-and-more-november-9-2026/) · `AWS`
 - [Launching the Vite Ecosystem Fund](https://blog.cloudflare.com/launching-vite-ecosystem-fund/) · `Cloudflare`
+- [Incident with Webhooks and Actions](https://www.githubstatus.com/incidents/xxb3l2bm76dr) · `GitHub Status`
+- [Increased timeouts due to surge in anonymous users](https://www.githubstatus.com/incidents/c9px7cw2ghrs) · `GitHub Status`
 - [Google Cloud: AI Hypercomputer Feature Generally available : Pathways on Cloud is now generally available on Google Kubernet](https://docs.cloud.google.com/release-notes#November_09_2026) · `Google Cloud`
 
 ## 2026-11-08
 
+- [Increase in timeouts for some unauthenticated users](https://www.githubstatus.com/incidents/pyynvrm1vskw) · `GitHub Status`
 - [AWS Security Groups vs Network ACLs: Key Differences Explained 2026](https://learnitguide.medium.com/aws-security-groups-vs-network-acls-key-differences-explained-2026-09f63ae05b38) · `aws-security`
 - [Google Cloud: Cloud Asset Inventory Feature The following resource type is publicly available through the SearchAllResources](https://docs.cloud.google.com/release-notes#November_08_2026) · `Google Cloud`
 
@@ -794,12 +873,14 @@ _Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
 - [Google Cloud: Agent Registry Feature Skill security scanning and governance in Agent Registry are available. You can automat](https://docs.cloud.google.com/release-notes#November_06_2026) · `Google Cloud`
 - [Consul 2.1.0: Advancing secure, resilient connectivity for modern and agentic applications](https://www.hashicorp.com/blog/consul-210-advancing-secure-resilient-connectivity-for-modern-and-agentic-applica) · `HashiCorp / Terraform`
 - [Docker Sandboxes vs. Containers: Choosing the Right Isolation for AI Agents](https://www.docker.com/blog/docker-sandboxes-vs-containers/) · `Docker`
+- [Degraded performance for multiple GitHub services](https://www.githubstatus.com/incidents/pfbmpxxfq1cy) · `GitHub Status`
 - [Unified email domain management and SMTP configurations](https://cloud.ibm.com/status?query=Unified+email+domain+management+and+SMTP+configurations&selected=release-notes) · `IBM Cloud Status`
 - [Expanded boot volume capacity for firstgeneration profiles select availability](https://cloud.ibm.com/status?query=Expanded+boot+volume+capacity+for+firstgeneration+profiles+select+availability&selected=release-notes) · `IBM Cloud Status`
 
 ## 2026-11-05
 
 - [Jobs with QPY versions older than 13 are no longer supported](https://cloud.ibm.com/status?query=Jobs+with+QPY+versions+older+than+13+are+no+longer+supported&selected=announcement) · `IBM Cloud Status`
+- [Incident with Actions](https://www.githubstatus.com/incidents/t89g2q1800fr) · `GitHub Status`
 - [Agents aren’t humans (but they kinda are)](https://blog.cloudflare.com/trusted-agent-delegation/) · `Cloudflare`
 - [Stop treating agents as one-off projects and start running them as a continuous discipline](https://azure.microsoft.com/en-us/blog/stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous-discipline/) · `Azure`
 - [Migrate Sentinel and OPA policies to Terraform policy faster with the Terraform policy agent](https://www.hashicorp.com/blog/migrate-sentinel-and-opa-policies-to-terraform-policy-faster) · `HashiCorp / Terraform`
@@ -810,10 +891,12 @@ _Last updated: 2026-12-01 05:34 UTC · 748 posts from the last 30 days_
 - [CNCF Score project improved its security posture by joining the Docker-Sponsored Open Source Program](https://www.docker.com/blog/cncf-score-project-improved-its-security-posture-by-joining-the-docker-sponsored-open-source-program/) · `Docker`
 - [AWS IAM : From Zero to Practical Implementation](https://medium.com/@mrajpolaris/aws-iam-from-zero-to-practical-implementation-a5aa1771786a) · `aws-security`
 - [Google Cloud: Apigee Edge for Public Cloud Announcement Scheduled maintenance of Management/Control Plane for the Apigee Edg](https://docs.cloud.google.com/release-notes#November_05_2026) · `Google Cloud`
+- [RESOLVED: Multiple services were experiencing issues in the europe-west2 region.](https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj) · `Google Cloud Status`
 
 ## 2026-11-04
 
 - [Amazon S3 Tables now offer managed migration of Apache Hive tables to Apache Iceberg](https://aws.amazon.com/blogs/aws/amazon-s3-tables-now-offer-managed-migration-of-apache-hive-tables-to-apache-iceberg/) · `AWS`
+- [Incident with Actions](https://www.githubstatus.com/incidents/h02n9572mx9y) · `GitHub Status`
 - [Predicting and detecting failures: How Azure strengthens reliability for mission-critical workloads](https://azure.microsoft.com/en-us/blog/predicting-and-detecting-failures-how-azure-strengthens-reliability-for-mission-critical-workloads/) · `Azure`
 - [See the agents, set the terms: New visibility and control for personal agents](https://blog.cloudflare.com/personal-agents-visibility-control/) · `Cloudflare`
 - [Google Cloud: API Gateway Announcement Negative backend deadlines are no longer deprecated The deprecation of negative backe](https://docs.cloud.google.com/release-notes#November_04_2026) · `Google Cloud`
