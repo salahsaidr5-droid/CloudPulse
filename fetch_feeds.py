@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """CloudPulse: pull RSS/Atom feeds (official cloud blogs, tool blogs, Medium/dev.to),
 render FEED.md, and send a Telegram digest organised by category and topic.
-Runs every 6 hours from GitHub Actions; subscribers live in a Cloudflare Worker."""
+Runs every 12 hours from GitHub Actions; subscribers live in a Cloudflare Worker."""
 import html
 import json
 import os
