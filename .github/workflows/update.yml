@@ -23,6 +23,8 @@ jobs:
       - run: python fetch_feeds.py
         env:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          WORKER_URL: ${{ secrets.WORKER_URL }}
+          API_KEY: ${{ secrets.API_KEY }}
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
