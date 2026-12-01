@@ -1,6 +1,6 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-01 09:10 UTC · 865 posts from the last 30 days_
+_Last updated: 2026-12-01 09:56 UTC · 893 posts from the last 30 days_
 
 
 ## 2026-12-15
@@ -51,13 +51,41 @@ _Last updated: 2026-12-01 09:10 UTC · 865 posts from the last 30 days_
 
 ## 2026-12-01
 
-- [Storage-Optimised Cloud Servers: ENTRONYX NS3 in Frankfurt and Helsinki, Not in the United States](https://dev.to/entronyx/storage-optimised-cloud-servers-entronyx-ns3-in-frankfurt-and-helsinki-not-in-the-united-states-1e01) · `dev.to devops`
+- [Guaranteed Uplink Options on the ENTRONYX Frankfurt List, From 1 Gbit/s Included to 25 Gbit/s](https://dev.to/entronyx/guaranteed-uplink-options-on-the-entronyx-frankfurt-list-from-1-gbits-included-to-25-gbits-56eb) · `dev.to cloud`
+- [Building a Home Internet Filtering System with AdGuard Home, Docker, and Google Mesh Wi-Fi](https://medium.com/@md.hasan/building-a-home-internet-filtering-system-with-adguard-home-docker-and-google-mesh-wi-fi-613ec4d46598) · `docker`
+- [The VPS checklist I use before paying for a server (2026)](https://dev.to/khanhvo_perk/the-vps-checklist-i-use-before-paying-for-a-server-2026-1haj) · `dev.to cloud`
+- [I healed a broken Ubuntu box and gave it an MCP tool: the transcript](https://dev.to/laura_builds/i-healed-a-broken-ubuntu-box-and-gave-it-an-mcp-tool-the-transcript-1iog) · `dev.to devops`
+- [Why GBase 8a Services Show CLOSE: A Field Checklist](https://dev.to/michaelfv/why-gbase-8a-services-show-close-a-field-checklist-56h6) · `dev.to devops`
+- [Testing Route53 AZ Affinity Routing](https://vinayakpandey-7997.medium.com/testing-route53-az-affinity-routing-ec41d9008eea) · `aws`
+- [Shared File Storage: An NFS and SMB Share on the Frankfurt List, Not a US Volume](https://dev.to/entronyx/shared-file-storage-an-nfs-and-smb-share-on-the-frankfurt-list-not-a-us-volume-36cm) · `dev.to cloud` `dev.to devops`
+- [A semicolon walked past our WAF: Cloudflare path rules vs. Traefik path sanitizing](https://dev.to/behzadsp/a-semicolon-walked-past-our-waf-cloudflare-path-rules-vs-traefik-path-sanitizing-383a) · `dev.to devops`
+- [My Vercel Deploys Failed for 2 Days, and the Build Log Said Nothing](https://medium.com/technology-hits/my-vercel-deploys-failed-for-2-days-and-the-build-log-said-nothing-2d0032ebd148) · `devops`
+- [No Fee for a Data Export: Six Items ENTRONYX Says It Does Not Charge For](https://dev.to/entronyx/no-fee-for-a-data-export-six-items-entronyx-says-it-does-not-charge-for-2fje) · `dev.to cloud` `dev.to devops`
+- [DMARC: from p=none to quarantine without breaking your mail](https://dev.to/attackscout/dmarc-from-pnone-to-quarantine-without-breaking-your-mail-3846) · `dev.to devops`
+- [I Condensed AWS Solutions Architect Prep into 60 Topics You Can Actually Remember](https://medium.com/@ragul18012006/i-condensed-aws-solutions-architect-prep-into-60-topics-you-can-actually-remember-2291e7d82de9) · `aws` `devops`
+- [How I Passed the KCSA Exam with 81% — My Experience, Study Resources and Tips](https://medium.com/@berkanosmanli/how-i-passed-the-kcsa-exam-with-81-my-experience-study-resources-and-tips-65d703931000) · `kubernetes`
+- [Cloud Bill Stories #3 — Lo que sobrevive al proyecto: snapshots, IPs y herramientas olvidadas](https://dev.to/juliandegracia/cloud-bill-stories-3-lo-que-sobrevive-al-proyecto-snapshots-ips-y-herramientas-olvidadas-3if1) · `dev.to cloud`
+- [NAT Gateways on the ENTRONYX Network Page: Outbound for Systems Without a Public Address, in Germany and Finland Only](https://dev.to/entronyx/nat-gateways-on-the-entronyx-network-page-outbound-for-systems-without-a-public-address-in-1eaf) · `dev.to cloud` `dev.to devops`
+- [Handling critical Java patches: addressing Java4Shell 🔒](https://dev.to/upsun/handling-critical-java-patches-addressing-java4shell-72d) · `dev.to devops`
+- [AWS Network Firewall from Scratch: Inspecting East-West Traffic Across VPCs (Part 3/3)](https://medium.com/@divya.chandan_19280/aws-network-firewall-from-scratch-inspecting-east-west-traffic-across-vpcs-part-3-3-d51c725e627f) · `aws`
+- [AWS CloudWatch Explained: Monitor EC2, Logs, Metrics and Alarms with Practical Examples](https://medium.com/@chandrasekharkondeti417/aws-cloudwatch-explained-monitor-ec2-logs-metrics-and-alarms-with-practical-examples-e7b7a1cb94ff) · `aws` `devops`
+- [Kubernetes Pod Stuck in Pending (Unschedulable): Complete Fix Guide](https://dev.to/kkkevins/kubernetes-pod-stuck-in-pending-unschedulable-complete-fix-guide-3n10) · `dev.to devops`
+- [Kubernetes CreateContainerConfigError: Causes & 30-Second Fix](https://dev.to/kkkevins/kubernetes-createcontainerconfigerror-causes-30-second-fix-2700) · `dev.to devops`
+- [Console Recorder for AWS Alternative for Manifest V3: Turn AWS Console Clicks Into CLI, CloudFormation & Terraform](https://dev.to/larkandlever/console-recorder-for-aws-alternative-for-manifest-v3-turn-aws-console-clicks-into-cli-4e1j) · `dev.to cloud` `dev.to devops`
+- [PHP2Shell and the November PHP Security Releases: Finding and Removing Vulnerable PHP on CI Servers…](https://medium.com/@vipandey.india/php2shell-and-the-november-php-security-releases-finding-and-removing-vulnerable-php-on-ci-servers-8a3954744127) · `cloud-security`
+- [Additional IPv4 Subnets: The Published Surcharges on ENTRONYX, Next to a DigitalOcean Instance List](https://dev.to/entronyx/additional-ipv4-subnets-the-published-surcharges-on-entronyx-next-to-a-digitalocean-instance-list-2k24) · `dev.to cloud` `dev.to devops`
+- [The Label Is Not the Boundary](https://dantorbz.medium.com/the-label-is-not-the-boundary-ed2accca54e0) · `sre`
+- [Hypothetical: A Self-Managed Message Queue on DigitalOcean and on ENTRONYX](https://dev.to/entronyx/hypothetical-a-self-managed-message-queue-on-digitalocean-and-on-entronyx-2e0p) · `dev.to cloud`
+- [Run Claude Code from a fixed IP without tying the project to one laptop](https://dev.to/aihubmix/run-claude-code-from-a-fixed-ip-without-tying-the-project-to-one-laptop-4jl4) · `dev.to cloud`
+- [Windows Server on a Cloud Instance: The Published Licence Add-On, Next to DigitalOcean Lists](https://dev.to/entronyx/windows-server-on-a-cloud-instance-the-published-licence-add-on-next-to-digitalocean-lists-40ef) · `dev.to cloud`
+- [Storage-Optimised Cloud Servers: ENTRONYX NS3 in Frankfurt and Helsinki, Not in the United States](https://dev.to/entronyx/storage-optimised-cloud-servers-entronyx-ns3-in-frankfurt-and-helsinki-not-in-the-united-states-1e01) · `dev.to cloud` `dev.to devops`
 - [Automate Your Development Workflow with GitHub Actions](https://medium.com/@thisarajayasooriya/automate-your-development-workflow-with-github-actions-838c62d5b4e7) · `devops`
+- [Understanding AWS Storage: EBS, S3, EFS and S3 Glacier Explained](https://medium.com/@happiness9979/understanding-aws-storage-ebs-s3-efs-and-s3-glacier-explained-0f8709cee8a8) · `aws`
 - [After the eMudhra CA compromise: audit your own TLS stack in 30 minutes](https://medium.com/@rozoomnews/after-the-emudhra-ca-compromise-audit-your-own-tls-stack-in-30-minutes-3dba9023c899) · `devops`
 - [Soul in Motion — 2:16 PM / 2026-12-01](https://dev.to/dev_rajput_2d46f92f8a3418/soul-in-motion-216-pm-2026-12-01-5cb) · `dev.to devops`
 - [Load Balancer, Ingress or Gateway API? How Kubernetes Traffic Really Works, and Which One to Choose](https://medium.com/@ahmedatya1288/load-balancer-ingress-or-gateway-api-how-kubernetes-traffic-really-works-and-which-one-to-choose-13f966aaf9a1) · `devops` `kubernetes`
-- [Security Automation That Developers Don’t Hate](https://gartdevops.medium.com/security-automation-that-developers-dont-hate-362a245f10b6) · `devops` `devsecops`
-- [Onshore, Nearshore or Offshore: How US Teams Should Choose a DevOps Partner](https://gartdevops.medium.com/onshore-nearshore-or-offshore-how-us-teams-should-choose-a-devops-partner-f4f8edb50168) · `devops`
+- [Security Automation That Developers Don’t Hate](https://gartdevops.medium.com/security-automation-that-developers-dont-hate-362a245f10b6) · `ci-cd` `devops` `devsecops`
+- [Onshore, Nearshore or Offshore: How US Teams Should Choose a DevOps Partner](https://gartdevops.medium.com/onshore-nearshore-or-offshore-how-us-teams-should-choose-a-devops-partner-f4f8edb50168) · `ci-cd` `devops`
 - [Choosing a Self-Hosted Jira Alternative: Reliability, Migration, and Operations](https://dev.to/benjamingrimes/choosing-a-self-hosted-jira-alternative-reliability-migration-and-operations-3ef) · `dev.to devops`
 - [Kustomize Without Pain: Overlays, Strategic Patches and Reusable Components per Environment](https://dev.to/florient_4262fab5463a691/kustomize-without-pain-overlays-strategic-patches-and-reusable-components-per-environment-511) · `dev.to devops`
 - [My Password Manager Got Hacked. Can They See My Passwords?](https://dev.to/untrace/my-password-manager-got-hacked-can-they-see-my-passwords-4jf8) · `dev.to cloud`

@@ -6370,7 +6370,8 @@
   "title": "Storage-Optimised Cloud Servers: ENTRONYX NS3 in Frankfurt and Helsinki, Not in the United States",
   "date": "2026-12-01T09:05:03+00:00",
   "tags": [
-   "dev.to devops"
+   "dev.to devops",
+   "dev.to cloud"
   ],
   "cat": "community"
  },
@@ -6657,7 +6658,8 @@
   "date": "2026-12-01T09:01:02+00:00",
   "tags": [
    "devsecops",
-   "devops"
+   "devops",
+   "ci-cd"
   ],
   "cat": "community"
  },
@@ -6706,7 +6708,8 @@
   "title": "Onshore, Nearshore or Offshore: How US Teams Should Choose a DevOps Partner",
   "date": "2026-12-01T09:01:02+00:00",
   "tags": [
-   "devops"
+   "devops",
+   "ci-cd"
   ],
   "cat": "community"
  },
@@ -6819,6 +6822,237 @@
  "https://medium.com/@hassanzadeh.sd/how-we-protect-our-apis-rate-limiting-capacity-planning-and-security-51fc4c6760fe": {
   "title": "How We Protect Our APIs: Rate Limiting, Capacity Planning, and Security",
   "date": "2026-12-01T07:51:32+00:00",
+  "tags": [
+   "sre"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/laura_builds/i-healed-a-broken-ubuntu-box-and-gave-it-an-mcp-tool-the-transcript-1iog": {
+  "title": "I healed a broken Ubuntu box and gave it an MCP tool: the transcript",
+  "date": "2026-12-01T09:51:46+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/michaelfv/why-gbase-8a-services-show-close-a-field-checklist-56h6": {
+  "title": "Why GBase 8a Services Show CLOSE: A Field Checklist",
+  "date": "2026-12-01T09:50:00+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/entronyx/shared-file-storage-an-nfs-and-smb-share-on-the-frankfurt-list-not-a-us-volume-36cm": {
+  "title": "Shared File Storage: An NFS and SMB Share on the Frankfurt List, Not a US Volume",
+  "date": "2026-12-01T09:49:23+00:00",
+  "tags": [
+   "dev.to devops",
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/behzadsp/a-semicolon-walked-past-our-waf-cloudflare-path-rules-vs-traefik-path-sanitizing-383a": {
+  "title": "A semicolon walked past our WAF: Cloudflare path rules vs. Traefik path sanitizing",
+  "date": "2026-12-01T09:46:18+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/entronyx/no-fee-for-a-data-export-six-items-entronyx-says-it-does-not-charge-for-2fje": {
+  "title": "No Fee for a Data Export: Six Items ENTRONYX Says It Does Not Charge For",
+  "date": "2026-12-01T09:40:15+00:00",
+  "tags": [
+   "dev.to devops",
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/attackscout/dmarc-from-pnone-to-quarantine-without-breaking-your-mail-3846": {
+  "title": "DMARC: from p=none to quarantine without breaking your mail",
+  "date": "2026-12-01T09:39:24+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/entronyx/nat-gateways-on-the-entronyx-network-page-outbound-for-systems-without-a-public-address-in-1eaf": {
+  "title": "NAT Gateways on the ENTRONYX Network Page: Outbound for Systems Without a Public Address, in Germany and Finland Only",
+  "date": "2026-12-01T09:34:34+00:00",
+  "tags": [
+   "dev.to devops",
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/upsun/handling-critical-java-patches-addressing-java4shell-72d": {
+  "title": "Handling critical Java patches: addressing Java4Shell 🔒",
+  "date": "2026-12-01T09:34:26+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/kkkevins/kubernetes-pod-stuck-in-pending-unschedulable-complete-fix-guide-3n10": {
+  "title": "Kubernetes Pod Stuck in Pending (Unschedulable): Complete Fix Guide",
+  "date": "2026-12-01T09:32:03+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/kkkevins/kubernetes-createcontainerconfigerror-causes-30-second-fix-2700": {
+  "title": "Kubernetes CreateContainerConfigError: Causes & 30-Second Fix",
+  "date": "2026-12-01T09:31:59+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/larkandlever/console-recorder-for-aws-alternative-for-manifest-v3-turn-aws-console-clicks-into-cli-4e1j": {
+  "title": "Console Recorder for AWS Alternative for Manifest V3: Turn AWS Console Clicks Into CLI, CloudFormation & Terraform",
+  "date": "2026-12-01T09:30:59+00:00",
+  "tags": [
+   "dev.to devops",
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/entronyx/additional-ipv4-subnets-the-published-surcharges-on-entronyx-next-to-a-digitalocean-instance-list-2k24": {
+  "title": "Additional IPv4 Subnets: The Published Surcharges on ENTRONYX, Next to a DigitalOcean Instance List",
+  "date": "2026-12-01T09:25:38+00:00",
+  "tags": [
+   "dev.to devops",
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/entronyx/guaranteed-uplink-options-on-the-entronyx-frankfurt-list-from-1-gbits-included-to-25-gbits-56eb": {
+  "title": "Guaranteed Uplink Options on the ENTRONYX Frankfurt List, From 1 Gbit/s Included to 25 Gbit/s",
+  "date": "2026-12-01T09:56:06+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/khanhvo_perk/the-vps-checklist-i-use-before-paying-for-a-server-2026-1haj": {
+  "title": "The VPS checklist I use before paying for a server (2026)",
+  "date": "2026-12-01T09:54:27+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/juliandegracia/cloud-bill-stories-3-lo-que-sobrevive-al-proyecto-snapshots-ips-y-herramientas-olvidadas-3if1": {
+  "title": "Cloud Bill Stories #3 — Lo que sobrevive al proyecto: snapshots, IPs y herramientas olvidadas",
+  "date": "2026-12-01T09:35:47+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/entronyx/hypothetical-a-self-managed-message-queue-on-digitalocean-and-on-entronyx-2e0p": {
+  "title": "Hypothetical: A Self-Managed Message Queue on DigitalOcean and on ENTRONYX",
+  "date": "2026-12-01T09:18:52+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/aihubmix/run-claude-code-from-a-fixed-ip-without-tying-the-project-to-one-laptop-4jl4": {
+  "title": "Run Claude Code from a fixed IP without tying the project to one laptop",
+  "date": "2026-12-01T09:18:45+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://dev.to/entronyx/windows-server-on-a-cloud-instance-the-published-licence-add-on-next-to-digitalocean-lists-40ef": {
+  "title": "Windows Server on a Cloud Instance: The Published Licence Add-On, Next to DigitalOcean Lists",
+  "date": "2026-12-01T09:12:31+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community"
+ },
+ "https://vinayakpandey-7997.medium.com/testing-route53-az-affinity-routing-ec41d9008eea": {
+  "title": "Testing Route53 AZ Affinity Routing",
+  "date": "2026-12-01T09:49:57+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community"
+ },
+ "https://medium.com/@ragul18012006/i-condensed-aws-solutions-architect-prep-into-60-topics-you-can-actually-remember-2291e7d82de9": {
+  "title": "I Condensed AWS Solutions Architect Prep into 60 Topics You Can Actually Remember",
+  "date": "2026-12-01T09:35:49+00:00",
+  "tags": [
+   "aws",
+   "devops"
+  ],
+  "cat": "community"
+ },
+ "https://medium.com/@divya.chandan_19280/aws-network-firewall-from-scratch-inspecting-east-west-traffic-across-vpcs-part-3-3-d51c725e627f": {
+  "title": "AWS Network Firewall from Scratch: Inspecting East-West Traffic Across VPCs (Part 3/3)",
+  "date": "2026-12-01T09:34:14+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community"
+ },
+ "https://medium.com/@chandrasekharkondeti417/aws-cloudwatch-explained-monitor-ec2-logs-metrics-and-alarms-with-practical-examples-e7b7a1cb94ff": {
+  "title": "AWS CloudWatch Explained: Monitor EC2, Logs, Metrics and Alarms with Practical Examples",
+  "date": "2026-12-01T09:32:45+00:00",
+  "tags": [
+   "aws",
+   "devops"
+  ],
+  "cat": "community"
+ },
+ "https://medium.com/@happiness9979/understanding-aws-storage-ebs-s3-efs-and-s3-glacier-explained-0f8709cee8a8": {
+  "title": "Understanding AWS Storage: EBS, S3, EFS and S3 Glacier Explained",
+  "date": "2026-12-01T09:03:41+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community"
+ },
+ "https://medium.com/@vipandey.india/php2shell-and-the-november-php-security-releases-finding-and-removing-vulnerable-php-on-ci-servers-8a3954744127": {
+  "title": "PHP2Shell and the November PHP Security Releases: Finding and Removing Vulnerable PHP on CI Servers…",
+  "date": "2026-12-01T09:27:44+00:00",
+  "tags": [
+   "cloud-security"
+  ],
+  "cat": "community"
+ },
+ "https://medium.com/technology-hits/my-vercel-deploys-failed-for-2-days-and-the-build-log-said-nothing-2d0032ebd148": {
+  "title": "My Vercel Deploys Failed for 2 Days, and the Build Log Said Nothing",
+  "date": "2026-12-01T09:43:06+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community"
+ },
+ "https://medium.com/@berkanosmanli/how-i-passed-the-kcsa-exam-with-81-my-experience-study-resources-and-tips-65d703931000": {
+  "title": "How I Passed the KCSA Exam with 81% — My Experience, Study Resources and Tips",
+  "date": "2026-12-01T09:35:48+00:00",
+  "tags": [
+   "kubernetes"
+  ],
+  "cat": "community"
+ },
+ "https://medium.com/@md.hasan/building-a-home-internet-filtering-system-with-adguard-home-docker-and-google-mesh-wi-fi-613ec4d46598": {
+  "title": "Building a Home Internet Filtering System with AdGuard Home, Docker, and Google Mesh Wi-Fi",
+  "date": "2026-12-01T09:55:14+00:00",
+  "tags": [
+   "docker"
+  ],
+  "cat": "community"
+ },
+ "https://dantorbz.medium.com/the-label-is-not-the-boundary-ed2accca54e0": {
+  "title": "The Label Is Not the Boundary",
+  "date": "2026-12-01T09:23:40+00:00",
   "tags": [
    "sre"
   ],
