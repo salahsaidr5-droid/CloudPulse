@@ -1,6 +1,6 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-01 10:06 UTC · 898 posts from the last 30 days_
+_Last updated: 2026-12-01 10:12 UTC · 904 posts from the last 30 days_
 
 
 ## 2026-12-15
@@ -51,6 +51,10 @@ _Last updated: 2026-12-01 10:06 UTC · 898 posts from the last 30 days_
 
 ## 2026-12-01
 
+- [What the ENTRONYX S3 API Supports, and What It Does Not, on the Frankfurt Object-Storage List](https://dev.to/entronyx/what-the-entronyx-s3-api-supports-and-what-it-does-not-on-the-frankfurt-object-storage-list-477i) · `dev.to devops`
+- [Hypothetical: A Self-Managed VPN Endpoint on DigitalOcean and on ENTRONYX](https://dev.to/entronyx/hypothetical-a-self-managed-vpn-endpoint-on-digitalocean-and-on-entronyx-8bl) · `dev.to devops`
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@natashajesipesxrv68/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-f9fca4d9b39a) · `devops`
+- [easyDNS Data Breach Exposes AWS Keys and Passwords](https://medium.com/@swatidg18/easydns-data-breach-exposes-aws-keys-and-passwords-31d3eec6e3f1) · `cloud-security`
 - [Building secure AI agent infrastructure with OpenShell](https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/) · `CNCF`
 - [WeasyPrint pages came out pixel-identical on Pillow 13.0.0](https://dev.to/robswierk/weasyprint-pages-came-out-pixel-identical-on-pillow-1300-623) · `dev.to devops`
 - [What I Learned Moving Scheduled Jobs from GitHub Actions to a Windows PC](https://dev.to/danielmason77/what-i-learned-moving-scheduled-jobs-from-github-actions-to-a-windows-pc-5g7k) · `dev.to devops`
@@ -59,6 +63,7 @@ _Last updated: 2026-12-01 10:06 UTC · 898 posts from the last 30 days_
 - [Guaranteed Uplink Options on the ENTRONYX Frankfurt List, From 1 Gbit/s Included to 25 Gbit/s](https://dev.to/entronyx/guaranteed-uplink-options-on-the-entronyx-frankfurt-list-from-1-gbits-included-to-25-gbits-56eb) · `dev.to cloud` `dev.to devops`
 - [Building a Home Internet Filtering System with AdGuard Home, Docker, and Google Mesh Wi-Fi](https://medium.com/@md.hasan/building-a-home-internet-filtering-system-with-adguard-home-docker-and-google-mesh-wi-fi-613ec4d46598) · `docker`
 - [The VPS checklist I use before paying for a server (2026)](https://dev.to/khanhvo_perk/the-vps-checklist-i-use-before-paying-for-a-server-2026-1haj) · `dev.to cloud` `dev.to devops`
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@sheasbhicklegdk35/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-d8f4aff54ba0) · `devops`
 - [I healed a broken Ubuntu box and gave it an MCP tool: the transcript](https://dev.to/laura_builds/i-healed-a-broken-ubuntu-box-and-gave-it-an-mcp-tool-the-transcript-1iog) · `dev.to devops`
 - [Why GBase 8a Services Show CLOSE: A Field Checklist](https://dev.to/michaelfv/why-gbase-8a-services-show-close-a-field-checklist-56h6) · `dev.to devops`
 - [Testing Route53 AZ Affinity Routing](https://vinayakpandey-7997.medium.com/testing-route53-az-affinity-routing-ec41d9008eea) · `aws`
@@ -130,6 +135,7 @@ _Last updated: 2026-12-01 10:06 UTC · 898 posts from the last 30 days_
 - [Dev containers for Claude Code, step by step](https://medium.com/@babaian2001dan/dev-containers-for-claude-code-step-by-step-4e93ffcce74c) · `docker`
 - [Generative AI on AWS, Explained: What It Is and Which Services to Use (2026 Edition)](https://medium.com/@sakemadhav97/generative-ai-on-aws-explained-what-it-is-and-which-services-to-use-2026-edition-ffe35831be7f) · `aws`
 - [Introducing node-oracledb 26.1.0:](https://medium.com/@sharad-chandran/introducing-node-oracledb-26-1-0-2b74c7347527) · `cloud-security`
+- [Introducing node-oracledb 26.1.0:](https://medium.com/oracledevs/introducing-node-oracledb-26-1-0-2b74c7347527) · `cloud-security`
 - [What Is Brownfield Infrastructure? A Codification Guide / Blog / StackGuardian](https://medium.com/@StackGuardian/what-is-brownfield-infrastructure-a-codification-guide-blog-stackguardian-1412c96885a6) · `terraform`
 - [Creating a 3-tier architecture High Available, Fault Tolerant and Secure AWS Web Architecture](https://aws.plainenglish.io/creating-a-3-tier-architecture-high-available-fault-tolerant-and-secure-aws-web-architecture-3957f9d53aca) · `aws`
 - [Getting Hands-On with Docker: From “Hello World” to Environment Cleanup](https://medium.com/@bakhuyamilka/getting-hands-on-with-docker-from-hello-world-to-environment-cleanup-b9a53f9c73a5) · `docker`
