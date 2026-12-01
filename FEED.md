@@ -1,6 +1,6 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-01 11:19 UTC · 959 posts from the last 30 days_
+_Last updated: 2026-12-01 11:35 UTC · 965 posts from the last 30 days_
 
 
 ## 2026-12-15
@@ -51,7 +51,13 @@ _Last updated: 2026-12-01 11:19 UTC · 959 posts from the last 30 days_
 
 ## 2026-12-01
 
+- [Managing Systems and Applications with Reemote](https://dev.to/kimbofab/managing-systems-and-applications-with-reemote-31a4) · `dev.to devops`
+- [Can CNAPP Really Replace My Existing Security Tools?](https://dev.to/offload-security/can-cnapp-really-replace-my-existing-security-tools-127m) · `dev.to cloud`
+- [88 Checks for Kubernetes Operators: Auditing for What Breaks, Not What Exists](https://medium.com/@azalio_16174/88-checks-for-kubernetes-operators-auditing-for-what-breaks-not-what-exists-c6f45070aeb3) · `devops`
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@robyndxswaniawldh685/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-3eb9ebf2d3cf) · `devops`
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@bartholxcryanxmh30/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-3e12bf082f12) · `devops`
 - [Do you build your Python SBOM from requirements.txt or from what is actually installed?](https://dev.to/alessio99xx/do-you-build-your-python-sbom-from-requirementstxt-or-from-what-is-actually-installed-5clc) · `dev.to devops`
+- [What was running on our cloud bill while nobody used it](https://medium.com/@thenoahsalas/what-was-running-on-our-cloud-bill-while-nobody-used-it-4336a67ff971) · `devops`
 - [What was running on our cloud bill while nobody used it](https://dev.to/noahsalas/what-was-running-on-our-cloud-bill-while-nobody-used-it-4bdc) · `dev.to devops`
 - [PgBouncer Transaction Mode ERROR 42P05 & PostgreSQL FATAL 53300 Connection Exhaustion](https://dev.to/dev_in_the_fog/pgbouncer-transaction-mode-error-42p05-postgresql-fatal-53300-connection-exhaustion-1f15) · `dev.to devops`
 - [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@austyngwdubuquesut474/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-560b2c157568) · `devops`
