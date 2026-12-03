@@ -2,7 +2,7 @@
 
 A Telegram bot and a public feed that collect new **cloud, DevOps and cloud security** content from official provider blogs, tool blogs and the community, and deliver it every 12 hours, organised by category and topic.
 
-**Bot:** CloudPulse on Telegram: [@CloudPulseAlertBot](https://t.me/CloudPulseAlertBot). Send it any message to subscribe, `/stop` to unsubscribe, `/help` for the commands.
+**Bot:** CloudPulse on Telegram: [@CloudPulseAlertBot](https://t.me/CloudPulseAlertBot). Send it any message to subscribe, `/settings` to choose your topics and how often (every 12 or 24 hours), `/stop` to unsubscribe, `/help` for the commands.
 **Feed:** [FEED.md](FEED.md) (everything collected in the last 30 days)
 
 ## What you get
@@ -43,7 +43,8 @@ A post that appears in several sources is sent once, under its first source, wit
 Cloudflare Worker (worker.js)
   ├─ Cron Trigger (every 12 hours): starts the GitHub workflow on time
   ├─ Telegram webhook: subscribes / unsubscribes people instantly
-  ├─ sends new subscribers the last 48 hours (data/recent.json), once
+  ├─ asks each new subscriber for topics and interval (buttons; /settings changes them later)
+  ├─ sends new subscribers the last 48 hours of their topics (data/recent.json), once
   └─ stores subscribers in Workers KV (never in this repository)
 
 GitHub Actions (update-feed, every 12 hours; runs never overlap)
@@ -53,10 +54,11 @@ GitHub Actions (update-feed, every 12 hours; runs never overlap)
        ├─ writes FEED.md, data/posts.json, data/recent.json
        ├─ checks source health (data/health.json) and alerts the admin
        ├─ asks the Worker for the subscriber list
-       └─ sends each subscriber only the posts they have not received yet
+       └─ sends each subscriber only the posts in their topics they have not received yet,
+          every 12 or 24 hours as they chose
 ```
 
-Subscribers are stored only in Cloudflare KV, so this repository can stay public. While a post is still being delivered, `data/posts.json` tracks who received it with a keyed hash of the chat id (never the real id); that tracking is deleted once every subscriber has the post. If sending to one subscriber fails, only that subscriber is retried on the next run.
+Subscribers are stored only in Cloudflare KV, so this repository can stay public. While a post is still being delivered, `data/posts.json` tracks who received it with a keyed hash of the chat id (never the real id); that tracking is deleted once every subscriber who wants the post has it. `data/delivery.json` keeps the time of each subscriber's last digest the same way (hashed ids only), which is how 24-hour subscribers are skipped on alternate runs. If sending to one subscriber fails, only that subscriber is retried on the next run.
 
 Source health: a source that fails, or returns 0 posts (status feeds excepted), for 4 runs in a row triggers one Telegram message to `ADMIN_CHAT_ID`, and another when it recovers.
 
@@ -86,6 +88,7 @@ terraform
 2. **Cloudflare Worker:** create a Worker from `worker.js`, bind a KV namespace named `SUBS`, and set:
    - secrets `BOT_TOKEN`, `WEBHOOK_SECRET`, `API_KEY`
    - variable `RECENT_URL` = the raw URL of `data/recent.json` in this repository
+   - optional secret `ADMIN_CHAT_ID` (your own Telegram chat id): enables the `/stats` command for you only, which shows active / joined / left counts. The same numbers are available at `GET <WORKER_URL>/stats` with the `x-api-key` header. Only counts are stored, never a list of users outside Workers KV.
    - Cron Trigger `0 */12 * * *` (Settings > Triggers), secret `GH_TOKEN` (fine-grained token for this repo only, Actions: read & write), optional variables `GH_REPO` and `GH_WORKFLOW`. GitHub's own cron is also in `update.yml` as a backup; runs never overlap.
 3. **Webhook:** point Telegram at the Worker:
    ```
