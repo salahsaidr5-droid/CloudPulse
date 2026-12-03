@@ -32,6 +32,9 @@ RETRY_HOURS = 96         # unsent posts are retried until they are this old
 TG_LIMIT = 3800          # Telegram max is 4096, keep a safety margin
 UA = "Mozilla/5.0 (compatible; cloud-writeups-feed/1.0)"
 HEALTH = ROOT / "data" / "health.json"   # consecutive bad runs per source (public repo: no personal data)
+DELIVERY = ROOT / "data" / "delivery.json"   # last digest time per subscriber (hashed ids, see sub_key)
+DAILY_MIN_HOURS = 20     # a "every 24 hours" subscriber is skipped if they got a digest less than this ago
+CATS = ["status", "official", "tools", "community"]   # same order as the topic flags in the Worker
 HEALTH_RUNS = 4                          # alert the admin after this many bad runs in a row (4 x 12h = 2 days)
 
 CAT_LABELS = {
@@ -221,10 +224,11 @@ def group_items(items, name_order):
     ]
 
 
-def build_messages(items, name_order, label="new"):
-    """Telegram HTML messages: category -> topic -> posts, split if too long."""
+def build_messages(items, name_order, label="new", header=True):
+    """Telegram HTML messages: category -> topic -> posts, split if too long.
+    header=False omits the "CloudPulse: N new" line (used for the per-topic backlog)."""
     items = items[:MAX_NOTIFY]
-    header = f"<b>CloudPulse: {len(items)} {label}</b>"
+    head = f"<b>CloudPulse: {len(items)} {label}</b>" if header else ""
     blocks = []
     for cat, groups in group_items(items, name_order):
         for name, posts in groups:
@@ -238,17 +242,20 @@ def build_messages(items, name_order, label="new"):
                 lines.append(f"<i>+{len(posts) - len(shown)} more in FEED.md</i>")
             blocks.append((cat, "\n".join(lines)))
 
-    messages, current, cur_cat = [], header, None
+    messages, current, cur_cat = [], head, None
     for cat, block in blocks:
         with_label = f"{CAT_LABELS[cat]}\n\n{block}"
         piece = block if cat == cur_cat else with_label
-        if len(current) + len(piece) + 2 > TG_LIMIT:
-            messages.append(current)
+        sep = "\n\n" if current else ""
+        if len(current) + len(piece) + len(sep) > TG_LIMIT:
+            if current:
+                messages.append(current)
             current = with_label
         else:
-            current += "\n\n" + piece
+            current += sep + piece
         cur_cat = cat
-    messages.append(current)
+    if current:
+        messages.append(current)
     return messages
 
 
@@ -259,17 +266,56 @@ def sub_key(chat_id) -> str:
                     hashlib.sha256).hexdigest()[:16]
 
 
-def deliver(token, chats, db, candidates, name_order):
-    """Send each subscriber ONLY the posts they have not received yet.
-    Delivery is tracked per subscriber in db[link]["sent_to"], so one failing
-    subscriber never affects the others. db is saved after every subscriber.
+def cat_of(cat) -> str:
+    return cat if cat in CATS else "community"
+
+
+def parse_subscribers(raw):
+    """Worker /subscribers?full=1 -> {chat_id: {"cats": set, "every": 12|24}}.
+    Also accepts the old format (a plain list of ids = everything, every 12 hours)."""
+    subs = {}
+    for r in raw:
+        if isinstance(r, dict):
+            cid = r["id"]
+            mask = r.get("c") or "1111"
+            if len(mask) != 4 or "1" not in mask:
+                mask = "1111"
+            cats = {c for c, bit in zip(CATS, mask) if bit == "1"}
+            every = 24 if r.get("f") == 24 else 12
+        else:
+            cid, cats, every = r, set(CATS), 12
+        subs[cid] = {"cats": cats, "every": every}
+    return subs
+
+
+def due(pref, last_iso, now) -> bool:
+    """12-hour subscribers get every digest; 24-hour ones only if the last one is old enough."""
+    if pref["every"] != 24 or not last_iso:
+        return True
+    try:
+        last = datetime.fromisoformat(last_iso)
+    except ValueError:
+        return True
+    return now - last >= timedelta(hours=DAILY_MIN_HOURS)
+
+
+def deliver(token, subs, db, candidates, name_order, delivered_at):
+    """Send each subscriber ONLY the posts in their topics that they have not received yet,
+    and only when their digest interval (12 / 24 hours) is due.
+    Delivery is tracked per subscriber in db[link]["sent_to"], so one failing subscriber never
+    affects the others. db and delivered_at are saved after every subscriber.
     candidates: (title, link, tags, cat). Returns (blocked chats, messages sent OK)."""
     blocked = []
-    sent = failed = 0
+    sent = failed = skipped = 0
     cache = {}      # same pending set -> same messages, build once
-    for cid in chats:
+    now = datetime.now(timezone.utc)
+    for cid, pref in subs.items():
         key = sub_key(cid)
-        pending = [c for c in candidates if key not in db[c[1]].setdefault("sent_to", [])]
+        if not due(pref, delivered_at.get(key), now):
+            skipped += 1
+            continue
+        pending = [c for c in candidates
+                   if cat_of(c[3]) in pref["cats"] and key not in db[c[1]].setdefault("sent_to", [])]
         if not pending:
             continue
         ck = tuple(c[1] for c in pending)
@@ -292,9 +338,21 @@ def deliver(token, chats, db, candidates, name_order):
             # build_messages() caps at MAX_NOTIFY posts: only those were really sent
             for _, l, _, _ in pending[:MAX_NOTIFY]:
                 db[l]["sent_to"].append(key)
+            delivered_at[key] = now.isoformat()
         DB.write_text(json.dumps(db, indent=1, ensure_ascii=False))   # persist progress
-    log(f"telegram: sent={sent} failed={failed} blocked={len(blocked)}")
+        DELIVERY.write_text(json.dumps(delivered_at, indent=1))
+    log(f"telegram: sent={sent} failed={failed} blocked={len(blocked)} skipped_24h={skipped}")
     return blocked, sent
+
+
+def mark_done(to_send, subs, blocked, db):
+    """A post is finished once every still-active subscriber who wants its topic has it."""
+    blocked_keys = {sub_key(b) for b in blocked}
+    for _, l, _, cat in to_send:
+        relevant = {sub_key(c) for c, pref in subs.items() if cat_of(cat) in pref["cats"]} - blocked_keys
+        if relevant <= set(db[l].get("sent_to", [])):
+            db[l]["sent"] = True
+            db[l].pop("sent_to", None)      # finished: nothing left to track
 
 
 def recent_items(db, kws, hours=FRESH_HOURS):
@@ -425,10 +483,12 @@ def main():
     log(f"keywords loaded: {len(kws)}")
 
     # What the Worker sends instantly to anyone who just subscribed (last 48h)
+    # recent.json = {topic: [messages]} so the Worker can send only the topics the person chose
     backlog = recent_items(db, kws)
-    RECENT.write_text(json.dumps(
-        build_messages(backlog, name_order, "recent") if backlog else []
-    ))
+    RECENT.write_text(json.dumps({
+        c: build_messages([i for i in backlog if cat_of(i[3]) == c], name_order, header=False)
+        for c in CATS if any(cat_of(i[3]) == c for i in backlog)
+    }))
     log(f"recent backlog (last {FRESH_HOURS}h): {len(backlog)} posts")
 
     token = os.environ.get("TG_BOT_TOKEN")
@@ -460,24 +520,22 @@ def main():
         return
 
     try:
-        chats = worker_call("/subscribers")
+        subs = parse_subscribers(worker_call("/subscribers?full=1"))
     except Exception as e:
         log(f"worker FAIL: {e}")
         DB.write_text(json.dumps(db, indent=1, ensure_ascii=False))
         return
-    log(f"subscribers: {len(chats)}")
-    if not chats:
+    log(f"subscribers: {len(subs)} (every 24h: {sum(1 for p in subs.values() if p['every'] == 24)})")
+    if not subs:
         log("no subscribers: posts stay pending")
         DB.write_text(json.dumps(db, indent=1, ensure_ascii=False))
         return
 
-    blocked, sent = deliver(token, chats, db, to_send, name_order)
-    # A post is finished once every subscriber that is still active has it.
-    active = {sub_key(c) for c in chats} - {sub_key(b) for b in blocked}
-    for _, l, _, _ in to_send:
-        if active <= set(db[l].get("sent_to", [])):
-            db[l]["sent"] = True
-            db[l].pop("sent_to", None)      # finished: nothing left to track
+    delivered_at = json.loads(DELIVERY.read_text()) if DELIVERY.exists() else {}
+    blocked, sent = deliver(token, subs, db, to_send, name_order, delivered_at)
+    mark_done(to_send, subs, blocked, db)
+    live = {sub_key(c) for c in subs}               # forget people who left
+    DELIVERY.write_text(json.dumps({k: v for k, v in delivered_at.items() if k in live}, indent=1))
     if not sent:
         log("nothing delivered: posts stay pending and will be retried next run")
     DB.write_text(json.dumps(db, indent=1, ensure_ascii=False))
