@@ -1,14 +1,62 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-03 20:04 UTC · 1651 posts from the last 30 days_
+_Last updated: 2026-12-04 00:01 UTC · 1700 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2026-12-03
 
+- ✍️ [Your scanner says transformers 5.12 is safe. It isn't.](https://dev.to/samuelrojasdev/your-scanner-says-transformers-512-is-safe-it-isnt-18he) · `dev.to devops`
+- ✍️ [Why Merging a 4,000-Line PR Is Basically Defusing a Nuclear Bomb in the Dark](https://medium.com/@zaydislam25/why-merging-a-4-000-line-pr-is-basically-defusing-a-nuclear-bomb-in-the-dark-92f61c9459d8) · `ci-cd`
+- ✍️ [Your LLM Bill Says $865.26. Your Dashboard Says $966.58. Here's Where the Difference Comes From](https://dev.to/yuya_ai_lab/your-llm-bill-says-86526-your-dashboard-says-96658-heres-where-the-difference-comes-from-32h4) · `dev.to devops`
+- ✍️ [Harvest Now Decrypt Later: Why Post-Quantum TLS Became Urgent This Week](https://dev.to/rbonweb/harvest-now-decrypt-later-why-post-quantum-tls-became-urgent-this-week-4leb) · `dev.to cloud` `dev.to devops`
+- 🛠 [Copilot code review: Dependency vulnerability and license compliance scans](https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/) · `GitHub`
+- ✍️ [What an AI-built feature actually costs — and the open-source tool I built to find out](https://dev.to/uri_berman/what-an-ai-built-feature-actually-costs-and-the-open-source-tool-i-built-to-find-out-40ad) · `dev.to devops`
+- ✍️ [Let Your AI Know How to Work With Your Database (Safely, Without Raw Credentials)](https://dev.to/anselvo/let-your-ai-know-how-to-work-with-your-database-safely-without-raw-credentials-5de4) · `dev.to devops`
+- ✍️ [Prompt rules are not a security boundary for background coding agents](https://dev.to/dano_vanco/prompt-rules-are-not-a-security-boundary-for-background-coding-agents-41ld) · `dev.to devops`
+- ✍️ [Remote KiroCrew running on a Lambda](https://aws.plainenglish.io/remote-kirocrew-running-on-a-lambda-d38bf9a8f96b) · `aws`
+- ✍️ [Multiple GitHub Runners on a Single Machine](https://dev.to/tomipnh/multiple-github-runners-on-a-single-machine-2fm4) · `dev.to devops`
+- ✍️ [From Wild West Infrastructure to a Structured Cloud Migration: How I Used AWS MGN and Azure Migrate](https://dev.to/aws-builders/from-wild-west-infrastructure-to-a-structured-cloud-migration-how-i-used-aws-mgn-and-azure-migrate-3a9g) · `dev.to cloud`
+- ✍️ [I Tested OpenRouter. The Model Was Only Half the Decision.](https://medium.com/@crhisto/i-tested-openrouter-the-model-was-only-half-the-decision-b5e5448d0aa5) · `aws`
+- ✍️ [Designing Automated Recovery for Gray Failures](https://medium.com/chaos-engineering-field-guide-experiments/designing-automated-recovery-for-gray-failures-e3109f3c0857) · `devops` `sre`
+- ✍️ [Do zero ao Front Door: provisionando um site WordPress corporativo no Azure em 4 dias](https://medium.com/@emissaodev/do-zero-ao-front-door-provisionando-um-site-wordpress-corporativo-no-azure-em-4-dias-3224b9e5830d) · `azure` `devops`
+- ✍️ [The AI Agent Didn’t Go Rogue. It Had the Keys.](https://medium.com/@tar1z/the-ai-agent-didnt-go-rogue-it-had-the-keys-aafaea2b3ed0) · `devops`
+- ✍️ [Kubernetes as the Linux kernel, part 3: a router on Kubernetes without a single container](https://dev.to/tym83/kubernetes-as-the-linux-kernel-part-3-a-router-on-kubernetes-without-a-single-container-33na) · `dev.to devops`
+- ✍️ [AutoCon6 Post Thoughts #3: If You Can’t Compete with a Small CSP, Why Are You Trying to Be One?](https://medium.com/@trevorpatch73/autocon6-post-thoughts-3-if-you-cant-compete-with-a-small-csp-why-are-you-trying-to-be-one-1c20ad90af08) · `devops`
+- ✍️ [Why Your Docker Image Is 100x Bigger Than Your App (and How to Fix It)](https://medium.com/@sovannara.photo/why-your-docker-image-is-100x-bigger-than-your-app-and-how-to-fix-it-95c3f2f4c27c) · `devops` `docker`
+- ✍️ [Kubernetes as the Linux kernel, part 2: kubepkg, a Debian-style package manager for any cluster](https://dev.to/tym83/kubernetes-as-the-linux-kernel-part-2-kubepkg-a-debian-style-package-manager-for-any-cluster-4bil) · `dev.to devops`
+- ✍️ [I Was Paying $20 a Day for a Database My Store Didn’t Need](https://medium.com/@asadaboh/i-was-paying-20-a-day-for-a-database-my-store-didnt-need-1e3a0befdc29) · `devops`
+- ✍️ [Kubernetes as the Linux kernel: a toolkit for building your own Kubernetes distributions, and a package manager for any cluster](https://dev.to/tym83/kubernetes-as-the-linux-kernel-a-toolkit-for-building-your-own-kubernetes-distributions-and-a-42ad) · `dev.to devops`
+- ✍️ [Learn Docker networking with a lesson AI Tutor builds for you, and a real VM to try it on](https://medium.com/@chanya_1518/learn-docker-networking-with-a-lesson-ai-tutor-builds-for-you-and-a-real-vm-to-try-it-on-87e1d42471ad) · `devops` `docker`
+- ✍️ [Running your own private CA for internal mTLS](https://dev.to/manojkagitha/running-your-own-private-ca-for-internal-mtls-1mi9) · `dev.to devops`
+- ✍️ [Cloud pricing pages are not comparable as written - what 366 captured price rows actually say](https://dev.to/cloudcompare/cloud-pricing-pages-are-not-comparable-as-written-what-366-captured-price-rows-actually-say-4eic) · `dev.to cloud`
+- ✍️ [La IA ya ataca redes empresariales sin ayuda humana](https://dev.to/hlo21/la-ia-ya-ataca-redes-empresariales-sin-ayuda-humana-230) · `dev.to devops`
+- ✍️ [Building Docker Images for a C# Game API](https://kodelan.medium.com/building-docker-images-for-a-c-game-api-a707bfbce2f9) · `docker`
+- ✍️ [Give Your AI Rollout Two Switches](https://medium.com/codetodeploy/give-your-ai-rollout-two-switches-954ff7583a5c) · `devops`
+- ☁️ [CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew](https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/) · `AWS`
+- ✍️ [OpenAI tested six AI models for safety — every one performed better in production](https://thenewstack.io/openai-safety-eval-awareness/) · `The New Stack`
+- ✍️ [Your Deployment Pipeline Is a Tier 0 Identity. Treat It Like One.](https://medium.com/@akamdasi/your-deployment-pipeline-is-a-tier-0-identity-treat-it-like-one-2971457c9885) · `cloud-security` `devsecops`
+- ✍️ [Exchange Online Was Disrupted for Nearly a Day. The Bug Had Shipped in July.](https://medium.com/@yusufssen/exchange-online-was-disrupted-for-nearly-a-day-the-bug-had-shipped-in-july-6fff232992f6) · `sre`
+- ✍️ [NORTHBYTE NORWAY TEC](https://dogukanyegin.medium.com/northbyte-norway-tec-fe37d2b8dec6) · `cloud-security`
+- ✍️ [Free Cloud GPUs vs Spot GPU Rentals in 2026: Exact Hourly Break-Even Math](https://dev.to/priceory/free-cloud-gpus-vs-spot-gpu-rentals-in-2026-exact-hourly-break-even-math-plc) · `dev.to cloud`
+- ✍️ [EBS Adaptive Volumes: When gp3a Saves You Money, and When It Does Not](https://bhatiahitesh.medium.com/ebs-adaptive-volumes-when-gp3a-saves-you-money-and-when-it-does-not-8206008ce8b7) · `aws`
+- ✍️ [Leaving a client’s site well is part of the job](https://medium.com/@gregcorrie/leaving-a-clients-site-well-is-part-of-the-job-a2b2ef814814) · `devops`
+- ✍️ [The Database Anyone Could Read](https://medium.com/@saidulbadhon/the-database-anyone-could-read-35cb5a90abbf) · `aws`
+- ✍️ [Google Cloud Vertex AI Search Pricing per GB vs Single-GPU Sovereign VPC RAG](https://dev.to/jcorners68/google-cloud-vertex-ai-search-pricing-per-gb-vs-single-gpu-sovereign-vpc-rag-1728) · `dev.to cloud`
+- ✍️ [Cohere Rerank 3.5 Pricing vs Unmetered Single-GPU Neural Reranking: 2026 TCO Math](https://dev.to/jcorners68/cohere-rerank-35-pricing-vs-unmetered-single-gpu-neural-reranking-2026-tco-math-2pcl) · `dev.to cloud`
+- ✍️ [I Wanted macOS on Linux. Turns Out, I Didn’t Even Need It.](https://medium.com/@samay15jan/i-wanted-macos-on-linux-turns-out-i-didnt-even-need-it-30735ee8b2a9) · `docker`
+- ✍️ [Your Infrastructure Repo and Your Code Disagree, and Nothing Errors](https://medium.com/@miteshpant/your-infrastructure-repo-and-your-code-disagree-and-nothing-errors-cdbc049040b4) · `aws`
+- ✍️ [Device Code Phishing to Entra ID Persistence: How Threat Actors Turn Stolen OAuth Sessions into…](https://medium.com/@espadar.julian/device-code-phishing-to-entra-id-persistence-how-threat-actors-turn-stolen-oauth-sessions-into-22ba6bfb7f81) · `cloud-security`
+- ✍️ [Data Docs Nobody Reads, and How I Fixed That](https://medium.com/@nbdeeptha/data-docs-nobody-reads-and-how-i-fixed-that-b2ad93719c27) · `google-cloud-platform`
+- ✍️ [Managing production AI agents with SRE controls](https://medium.com/majordigest/managing-production-ai-agents-with-sre-controls-c98d64744289) · `kubernetes` `sre`
+- ✍️ [Beyond Deployment: Adding Monitoring and Observability to My Serverless AWS Application](https://medium.com/@ajara811/beyond-deployment-adding-monitoring-and-observability-to-my-serverless-aws-application-c7f17af76b7b) · `aws` `terraform`
+- 🛠 [Focused issue timeline in public preview](https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/) · `GitHub`
+- ✍️ [Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key](https://thenewstack.io/vercel-mcp-inference-tools/) · `The New Stack`
+- ✍️ [GitHub Just Switched Off pull_request_target. Here’s What Breaks and How to Fix It Properly.](https://medium.com/@davidaderibigbe47/github-just-switched-off-pull-request-target-heres-what-breaks-and-how-to-fix-it-properly-02d5c6d6a4b9) · `devsecops`
+- 🛠 [Connect Azure DevOps, Trello, Cypress, and more to Copilot](https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/) · `GitHub`
 - ✍️ [7 Things That Break When You Upgrade to Kubernetes 1.37](https://dev.to/mango7777/7-things-that-break-when-you-upgrade-to-kubernetes-137-fee) · `dev.to devops`
-- ✍️ [How I Replaced a Shared AWS Root Login With 11 Named Users, and What Broke](https://medium.com/@samiashafique/how-i-replaced-a-shared-aws-root-login-with-11-named-users-and-what-broke-9b26aab1a73e) · `aws` `cloud-security`
+- ✍️ [How I Replaced a Shared AWS Root Login With 11 Named Users, and What Broke](https://medium.com/@samiashafique/how-i-replaced-a-shared-aws-root-login-with-11-named-users-and-what-broke-9b26aab1a73e) · `aws` `cloud-security` `terraform`
 - ✍️ [How I rebuilt my AWS web server as code with CloudFormation](https://techwriterb.medium.com/how-i-rebuilt-my-aws-web-server-as-code-with-cloudformation-2722c6b256bf) · `aws` `devops`
 - ✍️ [Five logging decisions we would keep after four months of sleep lost](https://dev.to/xinyue_zhan_35ea4c0965196/five-logging-decisions-we-would-keep-after-four-months-of-sleep-lost-2fcb) · `dev.to cloud`
 - ✍️ [I Stopped Typing Full SSH Commands](https://medium.com/@TusharKanjariya/i-stopped-typing-full-ssh-commands-0da4fdcc9020) · `devops`
@@ -205,6 +253,7 @@ For two weeks, nobody was…](https://medium.com/@mishfahkhan692/no-human-at-the
 - ✍️ [Agent swarm development with Antigravity, Part 2: a 12-hour benchmark and the agy swarm playbook](https://medium.com/google-cloud/agent-swarm-development-with-antigravity-part-2-a-12-hour-benchmark-and-the-agy-swarm-playbook-178269b7d3c9) · `google-cloud-platform`
 - ✍️ [Agent swarm development with Antigravity, Part 1: why swarms, and what /swarm offers](https://medium.com/google-cloud/agent-swarm-development-with-antigravity-part-1-why-swarms-and-what-swarm-offers-966c7c860777) · `google-cloud-platform`
 - ✍️ [How my homelab evolved into a personal hybrid cloud](https://dev.to/tobagin/how-my-homelab-evolved-into-a-personal-hybrid-cloud-3ml7) · `dev.to cloud`
+- ☁️ [Google Cloud: Agent Platform Workbench Deprecated Gemini CLI removed from Agent Platform Workbench images The legacy Gemini ](https://docs.cloud.google.com/release-notes#December_03_2026) · `Google Cloud`
 - ✍️ [How I Built a 100% Free All-Thailand Fair-Price, 5km Map & Voice AI Guide on Cloudflare Workers](https://dev.to/phuket_mydestinationtrave/how-i-built-a-100-free-all-thailand-fair-price-5km-map-voice-ai-guide-on-cloudflare-workers-2094) · `dev.to cloud`
 - ✍️ [Which Kubernetes Certifications Should You Consider for Your IT Career in 2027?](https://medium.com/@georgewalters887/which-kubernetes-certifications-should-you-consider-for-your-it-career-in-2027-df7c9237e691) · `kubernetes`
 - ✍️ [Three replicas, zero availability: why I replaced Pomerium with a 15 MiB oAuth gateway](https://medium.com/@leen15/three-replicas-zero-availability-why-i-replaced-pomerium-with-a-15-mib-oauth-gateway-75d5ee7b5a28) · `kubernetes`
