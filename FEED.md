@@ -1,17 +1,32 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-04 12:01 UTC · 1802 posts from the last 30 days_
+_Last updated: 2026-12-04 12:19 UTC · 1817 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2026-12-04
 
+- ✍️ [Managing Incus with Python](https://dev.to/kimbofab/managing-incus-with-python-5b58) · `dev.to devops`
+- ✍️ [How to install and configure Fluent Bit using Python](https://dev.to/kimbofab/how-to-install-and-configure-fluent-bit-using-python-5aoe) · `dev.to devops`
+- ✍️ [Fail2ban intrusion prevention for your servers in Python](https://dev.to/kimbofab/fail2ban-intrusion-prevention-for-your-servers-in-python-28p1) · `dev.to devops`
+- ✍️ [Deploy applications with docker compose in Python](https://dev.to/kimbofab/deploy-applications-with-docker-compose-in-python-3k43) · `dev.to devops`
+- ✍️ [Implement Wireguard and Crowdsec security for your servers in Python](https://dev.to/kimbofab/implement-wireguard-and-crowdsec-security-for-your-servers-in-python-j0j) · `dev.to devops`
+- ✍️ [Proxy works in curl but not in browser: 8 causes, tested](https://dev.to/proxymint/proxy-works-in-curl-but-not-in-browser-8-causes-tested-3n13) · `dev.to devops`
+- ✍️ [Wazuh Upgrade on AWS: How to Move to 4.14.11 Safely](https://dev.to/techforce_global/wazuh-upgrade-on-aws-how-to-move-to-41411-safely-5h56) · `dev.to devops`
+- ✍️ [How to Monitor AI Agents in Production: Traces, Metrics, and What to Alert On](https://dev.to/amroar_technologies/how-to-monitor-ai-agents-in-production-traces-metrics-and-what-to-alert-on-38nj) · `dev.to devops`
+- ✍️ [El-Sayed on the Muslim Brotherhood. “Yeah, Sure.”](https://medium.com/@pluralus/el-sayed-on-the-muslim-brotherhood-yeah-sure-14f0c2569a9d) · `terraform`
+- ✍️ [Manage Crontab on servers in Python](https://dev.to/kimbofab/manage-crontab-on-servers-in-python-3pg1) · `dev.to devops`
+- ✍️ [How Amazon’s 1.1-Trillion-Parameter Ergo Model and Trainium3SR Chip Redefine Agentic Coding](https://sagar-majumdar.medium.com/how-amazons-1-1-trillion-parameter-ergo-model-and-trainium3sr-chip-redefine-agentic-coding-851d15bbedf2) · `aws`
+- ✍️ [Achieving IT/OT Convergence with Azure Cloud](https://sdtslmn.medium.com/achieving-it-ot-convergence-with-azure-cloud-92c1144e4eda) · `azure`
+- ✍️ [From cloud to control: Run Local LLMs on Google Colab](https://dev.to/mendy_kevin_94ec1db73e1df/from-cloud-to-control-run-local-llms-on-google-colab-30cp) · `dev.to cloud`
 - 🚨 [Maintenance: IAD (Ashburn) on 2026-12-09](https://www.cloudflarestatus.com/incidents/owtsaao1bc35) · `Cloudflare Status`
 - 🚨 [Maintenance: SYD (Sydney) on 2026-12-09](https://www.cloudflarestatus.com/incidents/nfx8vh5kixr8) · `Cloudflare Status`
 - ✍️ [5 Things to Check Before GitHub Blocks pull_request_target on December 2](https://dev.to/mango7777/5-things-to-check-before-github-blocks-pullrequesttarget-on-december-2-1bgp) · `dev.to devops`
 - ✍️ [OpenAI API spend limits: what they actually stop (and what they don't)](https://dev.to/ut181749ut/openai-api-spend-limits-what-they-actually-stop-and-what-they-dont-1cp0) · `dev.to devops`
+- ✍️ [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@xinasanala361/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-fcda9169a959) · `devops`
 - ✍️ [Caddy websites with Python](https://dev.to/kimbofab/caddy-websites-with-python-1h5k) · `dev.to devops`
+- ✍️ [Self-hosting AI tools? Check these ports before you share the link](https://medium.com/@WriteSolve/self-hosting-ai-tools-check-these-ports-before-you-share-the-link-e2b794332a89) · `devops`
 - ✍️ [A History Row Should Name Its Transition](https://dev.to/ilya_mozerov_867dbdd91feb/a-history-row-should-name-its-transition-iam) · `dev.to devops`
 - ✍️ [Configuring Alpine Linux with Python](https://dev.to/kimbofab/configuring-alpine-linux-with-python-2ahl) · `dev.to devops`
 - ✍️ [Is your stack post-quantum ready? A hands-on checklist with real outputs](https://dev.to/freerave/is-your-stack-post-quantum-ready-a-hands-on-checklist-with-real-outputs-944) · `dev.to devops`
