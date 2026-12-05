@@ -1,12 +1,60 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-05 00:01 UTC · 1938 posts from the last 30 days_
+_Last updated: 2026-12-05 05:30 UTC · 1988 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2026-12-05
 
+- ✍️ [108 of 112: Do Kubernetes Admission Controllers Agree With Cosign?](https://medium.com/@harshitnagila555/108-of-112-do-kubernetes-admission-controllers-agree-with-cosign-e23da87a488b) · `devsecops` `kubernetes`
+- ✍️ [A Security Scanner Should Not Take Orders From the Repo It Scans](https://medium.com/@asamassekou/a-security-scanner-should-not-take-orders-from-the-repo-it-scans-234d65a7c09e) · `devsecops`
+- ✍️ [The Path You Checked Is Not the File You Opened: Practical openat2 on Linux](https://dev.to/lyraalishaikh/the-path-you-checked-is-not-the-file-you-opened-practical-openat2-on-linux-5h59) · `dev.to devops`
+- ✍️ [Your agent sandbox needs an exit plan](https://dev.to/vakeeshmoorthy/your-agent-sandbox-needs-an-exit-plan-26pm) · `dev.to devops`
+- ✍️ [Schedule delayed tasks up to a year ahead without Redis or BullMQ](https://dev.to/hpoyrazk/schedule-delayed-tasks-up-to-a-year-ahead-without-redis-or-bullmq-3nc2) · `dev.to devops`
+- ✍️ [AWS IAM Explained: Understanding Identity and Access Management in AWS](https://dev.to/dhilli-prasad2004/aws-iam-explained-understanding-identity-and-access-management-in-aws-1g7c) · `dev.to cloud`
+- ✍️ [163 Broken vs 1: Moving KQL Off Legacy Container Apps Tables](https://medium.com/@harshitnagila555/163-broken-vs-1-moving-kql-off-legacy-container-apps-tables-08ba9b70ccc6) · `azure` `devops`
+- ✍️ [Chrome Plans to Distrust P-256 CA Keys on March 15, 2027. Check Your Certificate Chain Today](https://dev.to/furqank729/chrome-plans-to-distrust-p-256-ca-keys-on-march-15-2027-check-your-certificate-chain-today-156b) · `dev.to devops`
+- ✍️ [Google Wants More SpaceX Compute](https://dev.to/rohan_techofficial_81a0f/google-wants-more-spacex-compute-3geh) · `dev.to cloud`
+- ✍️ [Week 5: Building an AI-Assisted Sprint Health Report Using Jira MCP / DMI DevOps Micro-Internship](https://medium.com/@bandiamrutha45/week-5-building-an-ai-assisted-sprint-health-report-using-jira-mcp-dmi-devops-micro-internship-9d78f5725170) · `devops`
+- ✍️ [Building a Self-Hosted AI Chatbot on an $8 VPS with n8n, Ollama and Tox](https://dev.to/vitaliibalint/building-a-self-hosted-ai-chatbot-on-an-8-vps-with-n8n-ollama-and-tox-26pk) · `dev.to devops`
+- ✍️ [Putting Amazon Bedrock in My CI/CD Pipeline to Audit Terraform PRs](https://medium.com/@yogesh.vk/putting-amazon-bedrock-in-my-ci-cd-pipeline-to-audit-terraform-prs-2b8972977ef2) · `aws` `devops` `terraform`
+- ✍️ [Deployment Strategies Explained: Rolling, Blue-Green, Canary and More](https://medium.com/devops-ai-decoded/deployment-strategies-explained-rolling-blue-green-canary-and-more-e0282e63209a) · `devops` `kubernetes`
+- ✍️ [TCS DevOps Engineer Interview: 34 Scenario-Based Questions with Answers for 4–6 Years of Experience](https://medium.com/@arvindverma021/tcs-devops-engineer-interview-34-scenario-based-questions-with-answers-for-4-6-years-of-experience-fed86ce19c6b) · `aws` `devops` `docker` `kubernetes`
+- ✍️ [TeamCity CVE-2026-136858: how a build agent gets impersonated, and what to do](https://dev.to/rokkhe/teamcity-cve-2026-136858-how-a-build-agent-gets-impersonated-and-what-to-do-2lj8) · `dev.to devops`
+- ✍️ [I Stopped Typing Long ssh Commands. A 10-Line ~/.ssh/config Did It for Me](https://sahilkhaire.medium.com/i-stopped-typing-long-ssh-commands-a-10-line-ssh-config-did-it-for-me-a630c5b7740a) · `devops`
+- ✍️ [The Day Valid Signatures Moved $6.3B: Why Agent Action Evidence Must Be Independent](https://dev.to/correctover/the-day-valid-signatures-moved-63b-why-agent-action-evidence-must-be-independent-3ofo) · `dev.to devops`
+- ✍️ [Why Your Synology API Login Returns 401 With the Correct Password](https://dev.to/hoelee/why-your-synology-api-login-returns-401-with-the-correct-password-2coi) · `dev.to devops`
+- ✍️ [Give Palettes a Searchable Memory](https://dev.to/estherlindgren/give-palettes-a-searchable-memory-4249) · `dev.to cloud`
+- ✍️ [Calculating Cloud & Data Certification Costs in India (Handling USD Pricing + 18% GST Cleanly)](https://dev.to/technical_worldofaditya/calculating-cloud-data-certification-costs-in-india-handling-usd-pricing-18-gst-cleanly-4mo9) · `dev.to devops`
+- ✍️ [YAML Coerced My Config Into Other Types](https://medium.com/@mizcausevic/yaml-coerced-my-config-into-other-types-a4aa6aac91b7) · `devops`
+- ✍️ [Week 07: My Azure Cloud & DevOps Learning Journey — DMI Cohort 3](https://medium.com/@nagajyothigatadi37/week-07-my-azure-cloud-devops-learning-journey-dmi-cohort-3-4edcf38d907e) · `devops`
+- ✍️ [The Agent SDLC: A Demo Is Not a System](https://dev.to/weiwuji/the-agent-sdlc-a-demo-is-not-a-system-44li) · `dev.to devops`
+- ✍️ [*/5 the same syntax as a systemd timer?](https://dev.to/ameenusman/5-the-same-syntax-as-a-systemd-timer-554m) · `dev.to devops`
+- ✍️ [Automated Database Secrets Rotation](https://medium.com/@vaikuntaraojagalingi/automated-database-secrets-rotation-e42e46f38653) · `aws` `cloud-security`
+- ✍️ [Automated Threat Detection and Incident Response](https://medium.com/@vaikuntaraojagalingi/automated-threat-detection-and-incident-response-64c96801ce12) · `aws`
+- ✍️ [Continuous Compliance and Configuration Monitoring](https://medium.com/@vaikuntaraojagalingi/continuous-compliance-and-configuration-monitoring-0c69b8dc03a1) · `aws` `cloud-security`
+- ✍️ [Centralized AWS Security Findings Architecture](https://medium.com/@vaikuntaraojagalingi/centralized-aws-security-findings-architecture-98e6378fe4ee) · `aws` `cloud-security`
+- ✍️ [Cross-Account IAM Access Architecture](https://medium.com/@vaikuntaraojagalingi/cross-account-iam-access-architecture-f24b2d09abae) · `aws` `cloud-security`
+- ✍️ [M365 Copilot ReLeak: 3 Zero-Click Data Leak Paths Security Teams Should Check](https://medium.com/@kay504839/m365-copilot-releak-3-zero-click-data-leak-paths-security-teams-should-check-81b44c1f545f) · `cloud-security`
+- ✍️ [SaaS Security: You Don’t Own the Stack, So Design Around the Data (Part 3)](https://medium.com/@luck4zhang/saas-security-you-dont-own-the-stack-so-design-around-the-data-part-3-8f201bd77974) · `cloud-security`
+- ✍️ [Why Standard Python Obfuscators Break FastAPI & Pydantic v2 Type Annotations (And How AST Vaults Fix It)](https://dev.to/pykevlar/why-standard-python-obfuscators-break-fastapi-pydantic-v2-type-annotations-and-how-ast-vaults-253b) · `dev.to devops`
+- ✍️ [How to use n8n for free on your laptop, with Docker](https://medium.com/@saarathiacademy/how-to-use-n8n-for-free-on-your-laptop-with-docker-aeba0d5f5d05) · `docker`
+- ✍️ [SaaS Security: You Don’t Own the Stack, So Design Around the Data (Part 2)](https://medium.com/@luck4zhang/saas-security-you-dont-own-the-stack-so-design-around-the-data-part-2-bb94560172f0) · `cloud-security`
+- ✍️ [How to Cut LLM API Bills by 60%: Token Math, Prompt Caching & Python Guardrails](https://dev.to/_9e21de4e3a3194154f76a/how-to-cut-llm-api-bills-by-60-token-math-prompt-caching-python-guardrails-547i) · `dev.to cloud`
+- ✍️ [Preparing My Homelab for IAM Deployment: Reducing Linux Startup Time by 90.57%](https://medium.com/@Kwindisch/preparing-my-homelab-for-iam-deployment-reducing-linux-startup-time-by-90-57-ff27537c4020) · `iam`
+- ✍️ [SaaS Security: You Don’t Own the Stack, So Design Around the Data (Part 1)](https://medium.com/@luck4zhang/saas-security-you-dont-own-the-stack-so-design-around-the-data-part-1-556d98e80464) · `cloud-security`
+- ✍️ [Title upar wala likho.](https://medium.com/@seoesapeshilist/title-upar-wala-likho-96f09a8b3cf0) · `aws`
+- ✍️ [Three Small Terminal Tools That Find AWS Waste Before Your Bill Does](https://whodeven.medium.com/three-small-terminal-tools-that-find-aws-waste-before-your-bill-does-080cdeb1042f) · `aws` `devops`
+- ✍️ [Cheapest Cloud GPU for AI in December 2026: The $0.27-$0.59 Floor](https://dev.to/wayne_lay_957709c8ebac47a/cheapest-cloud-gpu-for-ai-in-december-2026-the-027-059-floor-44om) · `dev.to cloud`
+- ✍️ [Where are the sequences downloaded from biological databases stored in bioinformatics analysis?](https://dev.to/lisw05/where-are-the-sequences-downloaded-from-biological-databases-stored-in-bioinformatics-analysis-2ep3) · `dev.to cloud`
+- ✍️ [Observabilidade e Monitoramento](https://medium.com/@devPablo/observalidade-e-monitoramento-7fe09e4c717c) · `devops`
+- ✍️ [How to Set Up Nginx Reverse Proxy for Node.js on AWS EC2 (Ubuntu)](https://medium.com/@jahidhiron/how-to-set-up-nginx-reverse-proxy-for-node-js-on-aws-ec2-ubuntu-b8d2a5235a01) · `aws`
+- ✍️ [Day 3/24 — Docker Images vs Containers: What’s the Difference?](https://medium.com/@akulasaikiran/day-3-24-docker-images-vs-containers-whats-the-difference-3aaaebcbd7c9) · `docker`
+- ✍️ [Headlamp on a vSphere Supervisor: one UI for all your VKS clusters](https://navneet-verma.medium.com/headlamp-on-a-vsphere-supervisor-one-ui-for-all-your-vks-clusters-e15a0735e437) · `kubernetes`
+- ✍️ [CodeFlow: Bringing Automated Code Review into Modern DevSecOps](https://meetcyber.net/codeflow-bringing-automated-code-review-into-modern-devsecops-4ebf452685bc) · `devsecops`
+- ✍️ [The Rounding Tax: What GitHub Actions Minutes Really Cost in Late 2026](https://dev.to/signalsilicon/the-rounding-tax-what-github-actions-minutes-really-cost-in-late-2026-10j4) · `dev.to cloud`
+- ✍️ [Anatomy of a Developer Laptop: What Can Attackers Steal?](https://medium.com/@ShiftLeftShow-101/anatomy-of-a-developer-laptop-what-can-attackers-steal-e9454c6ab7fa) · `devsecops`
 - 🚨 [Maintenance: ATL (Atlanta) on 2026-12-11](https://www.cloudflarestatus.com/incidents/fjffbr2u6fw8) · `Cloudflare Status`
 - 🚨 [Maintenance: EWR (Newark) on 2026-12-11](https://www.cloudflarestatus.com/incidents/mno63u50rb1y) · `Cloudflare Status`
 - 🚨 [Maintenance: MIA (Miami) on 2026-12-11](https://www.cloudflarestatus.com/incidents/wi8g4do1irk5) · `Cloudflare Status`
@@ -50,6 +98,7 @@ _Last updated: 2026-12-05 00:01 UTC · 1938 posts from the last 30 days_
 - ✍️ [The 39 GB of Files Linux Was Hiding Under a Mount Point](https://medium.com/@amuythida/the-39-gb-of-files-linux-was-hiding-under-a-mount-point-f8b7f3da122d) · `devops`
 - 🛠 [New GitHub Apps and OAuth apps require expiring user tokens](https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/) · `GitHub`
 - ✍️ [Building a RAG Application with Amazon Bedrock Knowledge Bases — Step by Step in VS Code](https://medium.com/@mr.sureshs36/building-a-rag-application-with-amazon-bedrock-knowledge-bases-step-by-step-in-vs-code-4899f238daa3) · `aws`
+- ☁️ [AWS Interconnect - last mile is now generally available with Megaport](https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/) · `AWS`
 - ✍️ [Getting Started with Google Cloud Spanner: From Service Account to Your First Database](https://medium.com/nandoswithgoogle/getting-started-with-google-cloud-spanner-from-service-account-to-your-first-database-b29115be365c) · `google-cloud-platform`
 - ✍️ [Model Garden on Vertex AI: The Basic Concepts, From Browsing to Your First Deployed Model](https://medium.com/nandoswithgoogle/model-garden-on-vertex-ai-the-basic-concepts-from-browsing-to-your-first-deployed-model-223d475ea722) · `google-cloud-platform`
 - ✍️ [OxidePM: a process manager for the age of AI agents](https://medium.com/@nayiemwillems/oxidepm-a-process-manager-for-the-age-of-ai-agents-b7954dee36db) · `devops`
@@ -633,6 +682,7 @@ For two weeks, nobody was…](https://medium.com/@mishfahkhan692/no-human-at-the
 - ☁️ [AWS Ops Agent code change risk analysis is now generally available](https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/) · `AWS`
 - ☁️ [Announcing database branching for Amazon Aurora PostgreSQL (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/) · `AWS`
 - ✍️ [Part 3: Implementing SAML SSO with Keycloak](https://medium.com/@kulkarnidhananjay89/part-3-implementing-saml-sso-with-keycloak-02461202c3bb) · `cloud-security` `iam`
+- ✍️ [Part 3: Implementing SAML SSO with Keycloak](https://blog.devops.dev/part-3-implementing-saml-sso-with-keycloak-02461202c3bb) · `iam`
 - ✍️ [How to Automatically Fix Public S3 Buckets on AWS in Seconds](https://medium.com/@bilalamjad-devops/how-to-automatically-fix-public-s3-buckets-on-aws-in-seconds-cf229f625500) · `cloud-security`
 - ✍️ [What Does Enterprise AI Consulting Involve?](https://medium.com/@cloudifyopsseo/what-does-enterprise-ai-consulting-involve-62d728cc136f) · `sre`
 - ✍️ [1 - Introduction to Containers: Why Is Docker So Important?](https://medium.com/@mehmetcan.burunguz/1-introduction-to-containers-why-is-docker-so-important-d7594052607b) · `docker`
