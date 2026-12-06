@@ -1,13 +1,58 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-05 19:44 UTC · 2130 posts from the last 30 days_
+_Last updated: 2026-12-06 00:01 UTC · 2170 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
+## 2026-12-06
+
+- ✍️ [A One-Hour Triage Method for Third-Party Vendor Breaches](https://dev.to/mr_thankyou_58b14997d0c77/a-one-hour-triage-method-for-third-party-vendor-breaches-1iaj) · `dev.to devops`
+
 ## 2026-12-05
 
+- ✍️ [KPF-432 v1.4.0: Preparing for the H1 2027 PQC Window with a 6-Axis Holistic Resilience Radar & MCP](https://dev.to/omnisavalon/kpf-432-v140-preparing-for-the-h1-2027-pqc-window-with-a-6-axis-holistic-resilience-radar-mcp-b0b) · `dev.to devops`
+- ✍️ [I Killed a Server at 2:07 PM on a Tuesday (On Purpose): Chaos Engineering the Netflix Way with AWS FIS](https://dev.to/aws-builders/i-killed-a-server-at-207-pm-on-a-tuesday-on-purpose-chaos-engineering-the-netflix-way-with-aws-2ham) · `dev.to devops`
+- ✍️ [42 sites, one $20 bill](https://dev.to/makaminski1337/42-sites-one-20-bill-2c4) · `dev.to cloud` `dev.to devops`
+- ✍️ [4,401 Failures, Zero Alerts: The Monitor That Could Not See Itself](https://dev.to/makaminski1337/4401-failures-zero-alerts-the-monitor-that-could-not-see-itself-2e1c) · `dev.to devops`
+- ✍️ [Guard Jobs Are Free: Four Agents, Three Human Gates, and Zero Model Calls on a Bad Request](https://dev.to/makaminski1337/guard-jobs-are-free-four-agents-three-human-gates-and-zero-model-calls-on-a-bad-request-3khp) · `dev.to devops`
+- ✍️ [I Shipped the Same Pull Request Twice and Only Noticed the Second Time](https://dev.to/makaminski1337/i-shipped-the-same-pull-request-twice-and-only-noticed-the-second-time-59b8) · `dev.to devops`
+- ✍️ [How to Attack and Secure AWS Lambda: A Hands-On Serverless Pentesting Guide](https://peachycloudsecurity.medium.com/how-to-attack-and-secure-aws-lambda-a-hands-on-serverless-pentesting-guide-52efa083a190) · `aws`
+- ✍️ [Behind the Scenes: My Journey Building Ship It](https://dev.to/coder0214h/behind-the-scenes-my-journey-building-ship-it-541a) · `dev.to devops`
+- ✍️ [My Automations Didn't Crash. They Just Stopped Talking.](https://dev.to/makaminski1337/my-automations-didnt-crash-they-just-stopped-talking-450j) · `dev.to devops`
+- ✍️ [I Built an AI On-Call Agent That Triages Server Crashes Before I Wake Up](https://medium.com/nandoswithgoogle/i-built-an-ai-on-call-agent-that-triages-server-crashes-before-i-wake-up-29be8f6578c0) · `devops` `sre`
+- ✍️ [The Platform Doesn’t End at the Cluster Boundary](https://medium.com/@salwan.mohamed/the-platform-doesnt-end-at-the-cluster-boundary-06af456d06b0) · `devops`
+- ✍️ [Connect WHMCS to Codex, Claude and Cursor with MCP](https://dev.to/mehdijabin/connect-whmcs-to-codex-claude-and-cursor-with-mcp-2ldc) · `dev.to devops`
+- ✍️ [How to Attack and Secure AWS EKS: A Hands-On Guide with OWASP EKS Goat](https://peachycloudsecurity.medium.com/how-to-attack-and-secure-aws-eks-a-hands-on-guide-with-owasp-eks-goat-f762d2228f4d) · `aws` `kubernetes`
+- ✍️ [What Is Offensive Container Security? (How to Secure Docker Container 101)](https://peachycloudsecurity.medium.com/what-is-offensive-container-security-how-to-secure-containers-101-f34f2bce5751) · `aws` `docker`
+- ✍️ [OpenClaw production readiness: 12 checks that can actually fail](https://dev.to/miprojt/openclaw-production-readiness-12-checks-that-can-actually-fail-3bo9) · `dev.to devops`
+- ✍️ [Still running your coding agents on your laptop? give every coding agent its own cloud computer that fully own and control](https://dev.to/arnav_gupta_7575/stop-paying-for-idle-machines-giving-every-coding-agent-its-own-cloud-computer-j44) · `dev.to devops`
+- ✍️ [CISA’s Dec 7 Deadline: Azure APIM Needs Key Rotation, Not a Patch](https://medium.com/@kay504839/cisas-dec-7-deadline-azure-apim-needs-key-rotation-not-a-patch-0f872cee101f) · `azure` `cloud-security`
+- ✍️ [3 Checks for Better Startup App Cloud Logging and Attributed Import Logs](https://dev.to/winslowknight8469/3-checks-for-better-startup-app-cloud-logging-and-attributed-import-logs-5e2f) · `dev.to cloud`
+- ✍️ [Production Release Engineering: Deployment Strategies, Safe Migrations, Rollbacks and a Release…](https://medium.com/engineering-playbook/production-release-engineering-deployment-strategies-safe-migrations-rollbacks-and-a-release-672fe1915cc8) · `devops`
+- ✍️ [AutoCon6 Post Thoughts #5: Push-Happy Automation: What Happens After the Change?](https://medium.com/@trevorpatch73/autocon6-post-thoughts-5-push-happy-automation-what-happens-after-the-change-32f462caaf24) · `devops`
+- ✍️ [AI-Assisted Engineering in Production: Safe Rules for Coding Agents, Code Review, Debugging and…](https://medium.com/engineering-playbook/ai-assisted-engineering-in-production-safe-rules-for-coding-agents-code-review-debugging-and-02c638435260) · `devops`
+- ✍️ [Azure Functions Python Key Vault References Locally](https://dev.to/felixnullbyte/azure-functions-python-key-vault-references-locally-57f0) · `dev.to cloud`
+- ✍️ [(Boost)](https://dev.to/isaque_silvachaves/-318n) · `dev.to cloud`
+- ✍️ [Week 1: Learning about Cloud Fundamentals](https://medium.com/@qwyn3501/week-1-learning-about-cloud-fundamentals-153431cf3a95) · `aws`
+- ✍️ [Incident Response and On-Call Guide: Runbooks, Severity Levels, Communication and Blameless…](https://medium.com/engineering-playbook/incident-response-and-on-call-guide-runbooks-severity-levels-communication-and-blameless-e34135208e14) · `devops`
+- ✍️ [Spring Boot Production Troubleshooting: A Complete Guide to HikariCP, Transactions, Threads, Kafka…](https://medium.com/engineering-playbook/spring-boot-production-troubleshooting-a-complete-guide-to-hikaricp-transactions-threads-kafka-597557a52c90) · `devops`
+- ✍️ [Kubernetes Production Debugging: A Complete Guide to CrashLoopBackOff, OOMKilled, Probes and…](https://medium.com/engineering-playbook/kubernetes-production-debugging-a-complete-guide-to-crashloopbackoff-oomkilled-probes-and-20e97b32d39b) · `devops` `docker` `kubernetes`
+- ✍️ [The Complete Senior Backend Engineer Guide: Production Debugging, System Design, Interviews and…](https://medium.com/engineering-playbook/the-complete-senior-backend-engineer-guide-production-debugging-system-design-interviews-and-b203b9953fad) · `devops`
+- ✍️ [Your AI Agent Does Not Need an Environment Variable. It Needs an Airlock.](https://medium.com/@kamidu/your-ai-agent-does-not-need-an-environment-variable-it-needs-an-airlock-50fc6d8f811b) · `devops`
+- ✍️ [When Spot Nodes Eat Your CI Pipeline](https://medium.com/@seshikanthguduri/when-spot-nodes-eat-your-ci-pipeline-1bfc53a7f79b) · `aws` `kubernetes`
+- ✍️ [Silicon Drama Episode 32: Huang Under Fire, Bitcoin in Freefall](https://medium.com/@DirkR/silicon-drama-episode-32-huang-under-fire-bitcoin-in-freefall-154ff4b63c97) · `aws`
+- ✍️ [Amazon ECS Service Connect](https://medium.com/@luadmlp/amazon-ecs-service-connect-ca064d3bfaf4) · `aws`
+- ✍️ [Mastering Ansible Server Operations](https://dev.to/muhammad_zeeshan_c5b0bf5b/mastering-ansible-server-operations-14p9) · `dev.to cloud`
+- ✍️ [Juggling Five Balls: Docker Compose and the Orchestration Itch](https://medium.com/@sarkarbikram90/juggling-five-balls-docker-compose-and-the-orchestration-itch-da189f4b2bce) · `kubernetes`
+- ✍️ [Modeling a Connected Retail Supply Chain with BigQuery Graph](https://medium.com/google-cloud/modeling-a-connected-retail-supply-chain-with-bigquery-graph-7dc881a60fd0) · `google-cloud-platform`
+- ✍️ [KEP-4080: Kubernetes will finally let you throw containers out of its core.](https://blog.aenix.io/kep-4080-kubernetes-will-finally-let-you-throw-containers-out-of-its-core-5eae48f0d7ec) · `kubernetes`
+- ✍️ [5 Docker Habits That Are Fine on a Laptop and Risky in Production](https://s0sta.medium.com/5-docker-habits-that-are-fine-on-a-laptop-and-risky-in-production-8ed82a4f8a63) · `docker`
+- ✍️ [Security Groups vs NACLs: The AWS Firewall Guide I Wish I’d Had](https://medium.com/@neehad_10768/security-groups-vs-nacls-the-aws-firewall-guide-i-wish-id-had-de3aac9bc5e8) · `aws` `cloud-security`
+- ✍️ [Rightsizing a Shared Kubernetes Platform: Find, Measure, Suggest, Repeat](https://medium.com/@christian_cadieux/rightsizing-a-shared-kubernetes-platform-find-measure-suggest-repeat-9117ce45ab35) · `kubernetes`
+- ✍️ [Docker vs Kubernetes: When Do You Actually Need Both?](https://blog.devops.dev/docker-vs-kubernetes-when-do-you-actually-need-both-d1b915580989) · `docker` `kubernetes`
 - 🚨 [NYC1 Network Maintenance](https://status.digitalocean.com/incidents/v1wvs6cz6jhy) · `DigitalOcean Status`
+- ✍️ [Supply-Chain Trust for Security Tooling](https://medium.com/@miteshpant/supply-chain-trust-for-security-tooling-f7c0896fd65a) · `devsecops`
 - ✍️ [Ops without the ceremony](https://medium.com/@stuart.haas2/ops-without-the-ceremony-8e9ba5323618) · `devops`
 - ✍️ [Practical AI FinOps: 3 Guardrails for LLM Token Routing and Cloud Quotas in Solo Dev](https://dev.to/kanta13jp1/practical-ai-finops-3-guardrails-for-llm-token-routing-and-cloud-quotas-in-solo-dev-4o40) · `dev.to devops`
 - ✍️ [AlloyDB Without Lock-In: Omni Local Parity, pglogical Migration, and Safe Exit](https://dev.to/gde/alloydb-without-lock-in-omni-local-parity-pglogical-migration-and-safe-exit-m88) · `dev.to devops`
@@ -263,6 +308,7 @@ _Last updated: 2026-12-05 19:44 UTC · 2130 posts from the last 30 days_
 - ✍️ [SAA-C03: S3 storage classes and lifecycle rules, and the cost traps the exam hides in them](https://dev.to/getnivaro/saa-c03-s3-storage-classes-and-lifecycle-rules-and-the-cost-traps-the-exam-hides-in-them-2fbp) · `dev.to cloud`
 - ☁️ [Introducing AWS Credential Daemon](https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/) · `AWS`
 - ✍️ [Building Quality In: A CI/CD Pipeline, Stage by Stage — Part 8: Unit Tests for the Infrastructure](https://medium.com/@robert_mcbryde/building-quality-in-a-ci-cd-pipeline-stage-by-stage-part-8-unit-tests-for-the-infrastructure-29e2a01ca495) · `aws` `ci-cd`
+- ☁️ [GLM 5.4 by Z.ai is now generally available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/) · `AWS`
 - ✍️ [Docker Host Security Guide](https://dev.to/muhammad_zeeshan_c5b0bf5b/docker-host-security-guide-4d9k) · `dev.to cloud`
 - ✍️ [What keeps CTOs up at night? An AI agent’s next move.](https://thenewstack.io/kubernetes-ai-agent-approvals/) · `The New Stack`
 - ✍️ [A/B Testing Local LLMs: How I Picked My Daily Driver](https://medium.com/@light.pen8923/a-b-testing-local-llms-how-i-picked-my-daily-driver-11ea3e420f66) · `devops`
@@ -2223,9 +2269,3 @@ Run your ML in Fabric on Snowflake Data](https://blog.infostrux.com/snowflake-op
 - 🛠 [Consul 2.1.0: Advancing secure, resilient connectivity for modern and agentic applications](https://www.hashicorp.com/blog/consul-210-advancing-secure-resilient-connectivity-for-modern-and-agentic-applica) · `HashiCorp / Terraform`
 - 🛠 [Docker Sandboxes vs. Containers: Choosing the Right Isolation for AI Agents](https://www.docker.com/blog/docker-sandboxes-vs-containers/) · `Docker`
 - 🚨 [Degraded performance for multiple GitHub services](https://www.githubstatus.com/incidents/pfbmpxxfq1cy) · `GitHub Status`
-- ☁️ [Unified email domain management and SMTP configurations](https://cloud.ibm.com/status?query=Unified+email+domain+management+and+SMTP+configurations&selected=release-notes) · `IBM Cloud Status`
-- ☁️ [Expanded boot volume capacity for firstgeneration profiles select availability](https://cloud.ibm.com/status?query=Expanded+boot+volume+capacity+for+firstgeneration+profiles+select+availability&selected=release-notes) · `IBM Cloud Status`
-
-## 2026-11-05
-
-- ☁️ [Jobs with QPY versions older than 13 are no longer supported](https://cloud.ibm.com/status?query=Jobs+with+QPY+versions+older+than+13+are+no+longer+supported&selected=announcement) · `IBM Cloud Status`
