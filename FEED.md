@@ -1,12 +1,52 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-06 00:01 UTC · 2170 posts from the last 30 days_
+_Last updated: 2026-12-06 05:07 UTC · 2209 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2026-12-06
 
+- ✍️ [Your Event Loop Is Spinning: Practical epoll Semantics on Linux](https://dev.to/lyraalishaikh/your-event-loop-is-spinning-practical-epoll-semantics-on-linux-1bbj) · `dev.to devops`
+- ✍️ [Your homepage returns 200. What does Google get for robots.txt?](https://dev.to/zilla_baba_9a66ccc2ccbebb/your-homepage-returns-200-what-does-google-get-for-robotstxt-1kn7) · `dev.to devops`
+- ✍️ [Remote cloud dev environments without Docker Desktop or local KVM](https://dev.to/hpoyrazk/remote-cloud-dev-environments-without-docker-desktop-or-local-kvm-2il7) · `dev.to cloud` `dev.to devops`
+- ✍️ [Observability 101: Memantau Metrics dan Logs Kubernetes dengan Prometheus, Loki, dan Grafana](https://medium.com/@rendinicolasm/observability-101-memantau-metrics-dan-logs-kubernetes-dengan-prometheus-loki-dan-grafana-5e73e813a830) · `kubernetes`
+- ✍️ [SQL Server Backup to Azure Blob in 2026: The 200 GB Trap, Managed Identity and What It Costs](https://dev.to/lingamsuyambu/sql-server-backup-to-azure-blob-in-2026-the-200-gb-trap-managed-identity-and-what-it-costs-3hl3) · `dev.to devops`
+- ✍️ [MDM for a startup, from zero: enrol laptops, set a baseline, and handle a lost one](https://dev.to/rokkhe/mdm-for-a-startup-from-zero-enrol-laptops-set-a-baseline-and-handle-a-lost-one-3jma) · `dev.to devops`
+- ✍️ [Ansible vs Terraform: What Is the Difference and When to Use Each?](https://medium.com/devops-ai-decoded/ansible-vs-terraform-what-is-the-difference-and-when-to-use-each-2ca1dac20f05) · `devops` `terraform`
+- ✍️ [Helm Charts Explained: How to Manage Kubernetes Applications Easily — By Dhairya Panchal](https://medium.com/@PanchalDhairya16/helm-charts-explained-how-to-manage-kubernetes-applications-easily-by-dhairya-panchal-2fdf03ffad84) · `kubernetes`
+- ✍️ [AWS Turned Your Account’s Metadata Into Iceberg Tables.](https://medium.com/@mohamedaasir1992/aws-turned-your-accounts-metadata-into-iceberg-tables-4a1159471001) · `aws`
+- ✍️ [Running an Indian broker-API trading bot from a static IP: SEBI rules, a VPS, systemd and the IPv6 trap](https://dev.to/bigdomainhost/running-an-indian-broker-api-trading-bot-from-a-static-ip-sebi-rules-a-vps-systemd-and-the-ipv6-1d4g) · `dev.to devops`
+- ✍️ [CI/CD Pipelines From Zero: Build Your First Pipeline (With Conditions) Today](https://medium.com/@neehad_10768/ci-cd-pipelines-from-zero-build-your-first-pipeline-with-conditions-today-c988ebd7b40d) · `devops`
+- ✍️ [Read a Container's Own API Docs Instead of the Vendor's](https://dev.to/hoelee/read-a-containers-own-api-docs-instead-of-the-vendors-4n7k) · `dev.to devops`
+- ✍️ [Your AI Agent Has Production Credentials. Nobody on the Team Noticed.](https://medium.com/@speed_enginner/your-ai-agent-has-production-credentials-nobody-on-the-team-noticed-fbb780804c43) · `aws`
+- ✍️ [A checklist before you give an agent a shell](https://dev.to/vakeeshmoorthy/a-checklist-before-you-give-an-agent-a-shell-2bbl) · `dev.to devops`
+- ✍️ [I left a fake AWS key on the internet. Eleven hours later, someone used it against AWS Bedrock.](https://medium.com/@cybersecz3r0/i-left-a-fake-aws-key-on-the-internet-eleven-hours-later-someone-used-it-against-aws-bedrock-4fe6b763a2d3) · `cloud-security`
+- ✍️ [Why Staging Always Looks Fast: 4 Hidden Bottlenecks That Only Show Up in Production](https://dev.to/zubair933/why-staging-always-looks-fast-4-hidden-bottlenecks-that-only-show-up-in-production-l26) · `dev.to cloud`
+- ✍️ [Production IAM Role-Based Access and Permission Boundaries](https://medium.com/@vaikuntaraojagalingi/production-iam-role-based-access-and-permission-boundaries-248a045491cb) · `aws` `cloud-security` `devsecops`
+- ✍️ [Enterprise Encryption Architecture with AWS KMS](https://medium.com/@vaikuntaraojagalingi/enterprise-encryption-architecture-with-aws-kms-f081faf12776) · `aws` `cloud-security`
+- ✍️ [Why I Stopped Using SSH & Bastion Hosts to Access AWS EC2](https://iampankajaswal.medium.com/why-i-stopped-using-ssh-bastion-hosts-to-access-aws-ec2-82a1ee303c6f) · `aws` `devops`
+- ✍️ [Running EBS Adaptive Volumes (gp3a, io2a): when TRIM lowers stored data, how to confirm it, and the cost crossover with gp3](https://dev.to/aws-builders/running-ebs-adaptive-volumes-gp3a-io2a-when-trim-lowers-stored-data-how-to-confirm-it-and-the-bo1) · `dev.to cloud`
+- ✍️ [Stop sharing .env files over Slack: a practical setup for small teams (and AI coding agents)](https://dev.to/envshed/stop-sharing-env-files-over-slack-a-practical-setup-for-small-teams-and-ai-coding-agents-2pjf) · `dev.to devops`
+- ✍️ [Designing multi-AZ block storage on AWS: write latency, IOPS, and failover for EBS multi-AZ volumes and FSx for ONTAP LUNs](https://dev.to/aws-builders/designing-multi-az-block-storage-on-aws-write-latency-iops-and-failover-for-ebs-multi-az-volumes-1do5) · `dev.to cloud` `dev.to devops`
+- ✍️ [Hardening Nginx & Caddy Reverse Proxies in 2026: TLS 1.3, Strict CSP, COOP/CORP Isolation & Avoiding add_header Pitfalls](https://dev.to/woojinlim530/hardening-nginx-caddy-reverse-proxies-in-2026-tls-13-strict-csp-coopcorp-isolation--1j5i) · `dev.to devops`
+- ✍️ [From “What Is a Pod?” to Event-Driven Autoscaling on AKS](https://medium.com/@danasuya/azure-kubernetes-service-aks-7e05160bb8c3) · `azure`
+- ✍️ [How to Sell a Commercial Python CLI Tool With Offline Ed25519 & Hardware-Bound License Keys](https://dev.to/pykevlar/how-to-sell-a-commercial-python-cli-tool-with-offline-ed25519-hardware-bound-license-keys-2489) · `dev.to devops`
+- ✍️ [Advanced Kubernetes free course on damn.academy: from junior to middle+](https://medium.com/@tym83/advanced-kubernetes-free-course-on-damn-academy-from-junior-to-middle-3d9297e96afa) · `devops` `kubernetes`
+- ✍️ [DevOps Engineer: a free, open-source program from zero to your first job](https://medium.com/@tym83/devops-engineer-a-free-open-source-program-from-zero-to-your-first-job-1136e7615ebd) · `devops` `kubernetes`
+- ✍️ [Your Kubernetes Cluster Has Two Doors. Are Both Protected?](https://medium.com/@naveedkumbhar/your-kubernetes-cluster-has-two-doors-are-both-protected-7fb2d5a43b2f) · `devops` `kubernetes`
+- ✍️ [Streaming Every Bag: The Full AWS Architecture for Real-Time Airline Baggage Tracking, with Kafka…](https://medium.com/@vijay.v.gokarn/streaming-every-bag-the-full-aws-architecture-for-real-time-airline-baggage-tracking-with-kafka-f7b0c1e9932e) · `aws`
+- ✍️ [How to Encrypt Your .env File and Commit It to Git With dotenvx](https://whodeven.medium.com/how-to-encrypt-your-env-file-and-commit-it-to-git-with-dotenvx-9ccedf4451bf) · `devops`
+- ✍️ [Claude Managed Agents just landed on Amazon Bedrock. Here's what a solo builder should know](https://medium.com/ship-radar/claude-managed-agents-just-landed-on-amazon-bedrock-heres-what-a-solo-builder-should-know-2f8331c5a94b) · `aws`
+- ✍️ [Day 04/24 — Essential Docker Commands Every DevOps Engineer Should Know](https://medium.com/@akulasaikiran/day-04-24-essential-docker-commands-every-devops-engineer-should-know-e18b480067e3) · `devops`
+- ✍️ [What a Coding Agent in a Sandbox Can Still Reach](https://medium.com/@ie2891/what-a-coding-agent-in-a-sandbox-can-still-reach-84ee2291ce53) · `docker`
+- ✍️ [Forget the Defaults! Copy This Ready-to-Use tmux Config for Mac and Windows](https://hackernews.medium.com/forget-the-defaults-copy-this-ready-to-use-tmux-config-for-mac-and-windows-d904a5f62695) · `devops`
+- ✍️ [Performing Root Cause Analysis for Cloud Security Issues](https://awstip.com/performing-root-cause-analysis-for-cloud-security-issues-cc47286611ff) · `cloud-security`
+- ✍️ [O que eu reviso num Deployment antes de escalar / What I check in a Deployment before scaling](https://medium.com/@moreirachristopher100/o-que-eu-reviso-num-deployment-antes-de-escalar-what-i-check-in-a-deployment-before-scaling-defb9bbe45f8) · `devops` `kubernetes`
+- ✍️ [Hands-on lab — Docker Sandboxes with GitHub Copilot](https://itnext.io/hands-on-lab-docker-sandboxes-with-github-copilot-69b8a8ead9b8) · `docker`
+- ✍️ [Agent Substrate: The Runtime Layer Your Agent Stack Is Missing](https://medium.com/@abyakod/agent-substrate-the-runtime-layer-your-agent-stack-is-missing-b76ce15e723e) · `kubernetes`
+- ✍️ [The Quarter Rule: What 40 TB of Object Storage Actually Costs in Late 2026](https://dev.to/signalsilicon/the-quarter-rule-what-40-tb-of-object-storage-actually-costs-in-late-2026-cl) · `dev.to cloud`
+- ✍️ [Why I Left KeePassXC (and Vaultwarden) After 8 Years for Pass, GPG, and Git And Why Your Excel…](https://medium.com/@amilakothalawala/why-i-left-keepassxc-and-vaultwarden-after-8-years-for-pass-gpg-and-git-and-why-your-excel-58fe413fbe56) · `devsecops`
 - ✍️ [A One-Hour Triage Method for Third-Party Vendor Breaches](https://dev.to/mr_thankyou_58b14997d0c77/a-one-hour-triage-method-for-third-party-vendor-breaches-1iaj) · `dev.to devops`
 
 ## 2026-12-05
@@ -15,6 +55,7 @@ _Last updated: 2026-12-06 00:01 UTC · 2170 posts from the last 30 days_
 - ✍️ [I Killed a Server at 2:07 PM on a Tuesday (On Purpose): Chaos Engineering the Netflix Way with AWS FIS](https://dev.to/aws-builders/i-killed-a-server-at-207-pm-on-a-tuesday-on-purpose-chaos-engineering-the-netflix-way-with-aws-2ham) · `dev.to devops`
 - ✍️ [42 sites, one $20 bill](https://dev.to/makaminski1337/42-sites-one-20-bill-2c4) · `dev.to cloud` `dev.to devops`
 - ✍️ [4,401 Failures, Zero Alerts: The Monitor That Could Not See Itself](https://dev.to/makaminski1337/4401-failures-zero-alerts-the-monitor-that-could-not-see-itself-2e1c) · `dev.to devops`
+- ✍️ [We generated an app’s sound library with 500 lines of Python and shipped it from S3](https://mobigaurav.medium.com/we-generated-an-apps-sound-library-with-500-lines-of-python-and-shipped-it-from-s3-760b64763817) · `aws`
 - ✍️ [Guard Jobs Are Free: Four Agents, Three Human Gates, and Zero Model Calls on a Bad Request](https://dev.to/makaminski1337/guard-jobs-are-free-four-agents-three-human-gates-and-zero-model-calls-on-a-bad-request-3khp) · `dev.to devops`
 - ✍️ [I Shipped the Same Pull Request Twice and Only Noticed the Second Time](https://dev.to/makaminski1337/i-shipped-the-same-pull-request-twice-and-only-noticed-the-second-time-59b8) · `dev.to devops`
 - ✍️ [How to Attack and Secure AWS Lambda: A Hands-On Serverless Pentesting Guide](https://peachycloudsecurity.medium.com/how-to-attack-and-secure-aws-lambda-a-hands-on-serverless-pentesting-guide-52efa083a190) · `aws`
@@ -2267,5 +2308,3 @@ Run your ML in Fabric on Snowflake Data](https://blog.infostrux.com/snowflake-op
 - 🛠 [The post-quantum future of web privacy](https://blog.cloudflare.com/vole-mole/) · `Cloudflare`
 - ☁️ [Google Cloud: Agent Registry Feature Skill security scanning and governance in Agent Registry are available. You can automat](https://docs.cloud.google.com/release-notes#November_06_2026) · `Google Cloud`
 - 🛠 [Consul 2.1.0: Advancing secure, resilient connectivity for modern and agentic applications](https://www.hashicorp.com/blog/consul-210-advancing-secure-resilient-connectivity-for-modern-and-agentic-applica) · `HashiCorp / Terraform`
-- 🛠 [Docker Sandboxes vs. Containers: Choosing the Right Isolation for AI Agents](https://www.docker.com/blog/docker-sandboxes-vs-containers/) · `Docker`
-- 🚨 [Degraded performance for multiple GitHub services](https://www.githubstatus.com/incidents/pfbmpxxfq1cy) · `GitHub Status`
