@@ -1,12 +1,53 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-06 19:44 UTC · 2326 posts from the last 30 days_
+_Last updated: 2026-12-07 00:01 UTC · 2368 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2026-12-06
 
+- ✍️ [One Failed Message Shouldn't Break Your Entire Queue: Handling AWS SQS and Lambda Properly](https://dev.to/weichen31490/one-failed-message-shouldnt-break-your-entire-queue-handling-aws-sqs-and-lambda-properly-46fc) · `dev.to devops`
+- ✍️ [Retell AI & Vapi DIY Receptionist Cost (2026 TCO): Why $0.05/min Hosting Hits $350-$425+/mo](https://dev.to/oncrew/retell-ai-vapi-diy-receptionist-cost-2026-tco-why-005min-hosting-hits-350-425mo-ppk) · `dev.to devops`
+- ✍️ [(GUIA AWS CLOUD PRACTITIONER) #06 - ARMAZENAMENTO](https://dev.to/lima1301lucas/guia-aws-cloud-practitioner-06-armazenamento-1epc) · `dev.to cloud` `dev.to devops`
+- ✍️ [Your Architecture Model Will Drift. Here’s How to Catch It](https://itnext.io/your-architecture-model-will-drift-heres-how-to-catch-it-cd8c118c9ff7) · `devops` `docker` `kubernetes`
+- ✍️ [Seventeen LLMs on call as SREs. One outage. Only five found the cause three times out of three.](https://itnext.io/seventeen-llms-on-call-as-sres-one-outage-only-five-found-the-cause-three-times-out-of-three-5063ea606cfd) · `sre`
+- ✍️ [A Practical Patch Management Routine for Small Business Networks](https://dev.to/brickcityit/a-practical-patch-management-routine-for-small-business-networks-1548) · `dev.to devops`
+- ✍️ [When a Secret Leaks, Disable the Identity Behind It](https://dev.to/seshikanthguduri/when-a-secret-leaks-disable-the-identity-behind-it-3n48) · `dev.to devops`
+- ✍️ [The Capacity Contract: Why We Stopped Running Critical CI on Spot](https://dev.to/seshikanthguduri/the-capacity-contract-why-we-stopped-running-critical-ci-on-spot-4345) · `dev.to devops`
+- ✍️ [Mitigating CVE-2026-141380 Before the Vendor Patch Drops — Telnet Daemon](https://dev.to/exultia-tech/mitigating-cve-2026-141380-before-the-vendor-patch-drops-telnet-daemon-2064) · `dev.to devops`
+- ✍️ [When a Secret Leaks, Disable the Identity Behind It](https://medium.com/@seshikanthguduri/when-a-secret-leaks-disable-the-identity-behind-it-29108bd05ac4) · `devops` `kubernetes`
+- ✍️ [Two Serving Stacks, One Missing Check: Transformers and vLLM in the Same Week](https://medium.com/@kay504839/two-serving-stacks-one-missing-check-transformers-and-vllm-in-the-same-week-493bacce9721) · `cloud-security`
+- ✍️ [The Capacity Contract: Why We Stopped Running Critical CI on Spot](https://faun.pub/the-capacity-contract-why-we-stopped-running-critical-ci-on-spot-9377883d175a) · `aws` `devops` `kubernetes`
+- ✍️ [A CVSS 10.0 That Needs No Login: What LiteLLM Actually Leaked](https://medium.com/@kay504839/a-cvss-10-0-that-needs-no-login-what-litellm-actually-leaked-18383f619904) · `cloud-security`
+- ✍️ [Engineering Metrics That Actually Matter: Moving Beyond Vanity DORA Scores](https://medium.com/@solvytech/engineering-metrics-that-actually-matter-moving-beyond-vanity-dora-scores-77302908290f) · `devops`
+- ✍️ [AutoCon6 Post Thoughts #6: From Vibe Coding to Spec-Driven Development: What Finally Clicked for Me](https://medium.com/@trevorpatch73/autocon6-post-thoughts-6-from-vibe-coding-to-spec-driven-development-what-finally-clicked-for-me-d3c51c6acc82) · `devops`
+- ✍️ [Migrating from Ingress NGINX to Cilium Gateway API: A Practical Walkthrough](https://medium.com/@chhinsoportrakhou/migrating-from-ingress-nginx-to-cilium-gateway-api-a-practical-walkthrough-3cd711c4ff62) · `devops` `kubernetes`
+- ✍️ [Top 30 Amazon Bedrock Guardrails Interview Questions and Answers for 2027](https://skphd.medium.com/top-30-amazon-bedrock-guardrails-interview-questions-and-answers-for-2027-d24768b019c6) · `aws`
+- ✍️ [Build an AI Code Review Pipeline in One Afternoon (Step by Step)](https://medium.com/@ryanmarfone/build-an-ai-code-review-pipeline-in-one-afternoon-step-by-step-c20e08b9cb5e) · `devops`
+- ✍️ [How Do You Ship New Code Without Taking Your App Offline — and Roll Back in One Second?](https://medium.com/@shinjaehyun2018/how-do-you-ship-new-code-without-taking-your-app-offline-and-roll-back-in-one-second-a534fa1f91b8) · `devops` `kubernetes`
+- ✍️ [Clone an App to Create a Staging Environment: A Checklist](https://dev.to/andrewll/clone-an-app-to-create-a-staging-environment-a-checklist-fje) · `dev.to devops`
+- ✍️ [Why Did Kubernetes Freeze Ingress and Build the Gateway API?](https://medium.com/@shinjaehyun2018/why-did-kubernetes-freeze-ingress-and-build-the-gateway-api-c43df82229e3) · `devops` `kubernetes`
+- ✍️ [The GCP AI Toolbox in 2026: A Developer's Map](https://dev.to/monarene/the-gcp-ai-toolbox-in-2026-a-developers-map-4d9a) · `dev.to devops`
+- ✍️ [Why Break Your Own System on Purpose? Chaos Engineering, Steady State, and Blast Radius Explained](https://medium.com/@shinjaehyun2018/why-break-your-own-system-on-purpose-chaos-engineering-steady-state-and-blast-radius-explained-192d9c84bcb2) · `devops`
+- ✍️ [How to Monitor Nginx for Security Problems](https://dev.to/cerberusguard/how-to-monitor-nginx-for-security-problems-5cbj) · `dev.to devops`
+- ✍️ [The Kubernetes CrashLoopBackOff That Hides a Memory Leak](https://medium.com/@yalovoy/the-kubernetes-crashloopbackoff-that-hides-a-memory-leak-5757f7f7c1a6) · `kubernetes`
+- ✍️ [TCP Retransmissions, TIME_WAIT and the Hidden Cost of Short-Lived Connections](https://dev.to/sovrab/tcp-retransmissions-timewait-and-the-hidden-cost-of-short-lived-connections-3d7p) · `dev.to devops`
+- ✍️ [How Antigravity took over 90% of my dev workflow](https://medium.com/@mambojambo/how-antigravity-took-over-90-of-my-dev-workflow-f0503f128483) · `google-cloud-platform`
+- ✍️ [Transactional Emails Land in Spam: Fix SPF, DKIM and DMARC Alignment Before Switching Between Resend, Postmark and SES](https://dev.to/libme/transactional-emails-land-in-spam-fix-spf-dkim-and-dmarc-alignment-before-switching-between-1fc) · `dev.to devops`
+- ✍️ [Automating DevOps Tasks](https://dev.to/muhammad_zeeshan_c5b0bf5b/automating-devops-tasks-5625) · `dev.to cloud`
+- ✍️ [Caddy: A Modern Web Server That Just Makes Sense](https://dev.to/samay15jan/caddy-a-modern-web-server-that-just-makes-sense-2pkl) · `dev.to cloud`
+- ✍️ [Building an Agentic AI Application with Amazon Bedrock AgentCore and Strands Agents](https://dev.to/duubemmm/building-an-agentic-ai-application-with-amazon-bedrock-agentcore-and-strands-agents-38eh) · `dev.to cloud`
+- ✍️ [Agentic Runtime Security in Google ADK 2.x with Evals](https://infosecwriteups.com/agentic-runtime-security-in-google-adk-2-x-with-evals-5ff88101b3f8) · `gcp`
+- ✍️ [How Long Must a Canary Run?](https://medium.com/engineering-playbook/how-long-must-a-canary-run-d03cd9a7226c) · `kubernetes`
+- ✍️ [Running kagent on Amazon EKS: A Hands-On Guide to AI Agents in Kubernetes](https://medium.com/@ajaychinthapallijava/running-kagent-on-amazon-eks-a-hands-on-guide-to-ai-agents-in-kubernetes-2a6d0c30e8e4) · `aws` `kubernetes` `sre`
+- ✍️ [Building Lathe with Kiro: The Agent can build, but it cannnot certify](https://medium.com/@oussama.bewerbung/building-lathe-with-kiro-the-agent-can-build-but-it-cannnot-certify-ab70c0195373) · `docker`
+- ✍️ [Fixing Trivy Debian Backport False Positives with Official Distro Feeds](https://medium.com/@ostydev/fixing-trivy-debian-backport-false-positives-with-official-distro-feeds-2c70007fdc73) · `devsecops` `docker`
+- ✍️ [9 kubectl Commands for When Pods Misbehave](https://s0sta.medium.com/9-kubectl-commands-for-when-pods-misbehave-2345a07ef352) · `docker` `kubernetes`
+- ✍️ [Persistent Volume Claim Lab](https://medium.com/@cc0a/persistent-volume-claim-lab-d41b08820526) · `aws`
+- ✍️ [Google Cloud Run vs Amazon ECS Express Mode vs Fly.io](https://dev.to/david_roberts_56add5ffe37/google-cloud-run-vs-amazon-ecs-express-mode-vs-flyio-4jid) · `dev.to cloud`
+- ✍️ [Docker](https://medium.com/@alpernafizalp12/docker-7cb03d7e094f) · `docker`
+- ✍️ [Fly.io vs Vercel vs Railway For AI Apps: Which Should You Use?](https://dev.to/david_roberts_56add5ffe37/flyio-vs-vercel-vs-railway-for-ai-apps-which-should-you-use-5bkp) · `dev.to cloud`
 - ✍️ [How Rootless Podman Maps Container Users to the Host](https://dev.to/syntaxbender/how-rootless-podman-maps-container-users-to-the-host-ih6) · `dev.to devops`
 - ✍️ [Using Netplan with Python](https://dev.to/kimbofab/using-netplan-with-python-4lg) · `dev.to devops`
 - ✍️ [Firewall handling using nftables in Python](https://dev.to/kimbofab/firewall-handling-using-nftables-in-python-5d8m) · `dev.to devops`
@@ -116,6 +157,7 @@ _Last updated: 2026-12-06 19:44 UTC · 2326 posts from the last 30 days_
 - ✍️ [Why I Switched from SSH to AWS Systems Manager for EC2 Access](https://medium.com/@bijitakc/why-i-switched-from-ssh-to-aws-systems-manager-for-ec2-access-1d05ed77f406) · `terraform`
 - ✍️ [Google’s AI Cost Alert Came 10 Hours Late. The Bill: C$76,000](https://medium.com/@vinay221097/googles-ai-cost-alert-came-10-hours-late-the-bill-c-76-000-7424283071df) · `google-cloud-platform`
 - ✍️ [Container Image Hardening Beyond Minimal Base Images](https://medium.com/@meghraj312002/container-image-hardening-beyond-minimal-base-images-ce10269054d9) · `cloud-security` `devsecops` `kubernetes`
+- ☁️ [Google Cloud: Google SecOps Feature Log Types and Parsers in Content Hub You can now browse, search, and inspect supported l](https://docs.cloud.google.com/release-notes#December_06_2026) · `Google Cloud`
 - ✍️ [What Is Cloud Computing? A Beginner's Guide to How It Works](https://dev.to/trickmela/what-is-cloud-computing-a-beginners-guide-to-how-it-works-425k) · `dev.to cloud`
 - ✍️ [How to Work With an AI Coding Agent on Production Data Pipelines Without Getting Burned](https://medium.com/@dougdavis/how-to-work-with-an-ai-coding-agent-on-production-data-pipelines-without-getting-burned-0434d6b9cfd6) · `azure`
 - ✍️ [Google Cloud Cost, Part 1: Read Your Bill Right with the BigQuery Billing Export](https://medium.com/google-cloud/google-cloud-cost-part-1-read-your-bill-right-with-the-bigquery-billing-export-a63b09b77c1e) · `google-cloud-platform`
