@@ -1,14 +1,27 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-08 00:01 UTC · 2635 posts from the last 30 days_
+_Last updated: 2026-12-08 01:03 UTC · 2647 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
+## 2026-12-08
+
+- ✍️ [What if the coding agent subscriptions you already pay for came with free cloud computers?](https://dev.to/arul28/giving-the-coding-agents-you-already-pay-for-a-cloud-computer-so-they-keep-working-with-your-4nii) · `dev.to cloud`
+- ✍️ [Read this before cleaning up disk space on Windows 11 (and wrecking your setup)](https://dev.to/floklein/read-this-before-cleaning-up-disk-space-on-windows-11-and-wrecking-your-setup-4k74) · `dev.to devops`
+- ✍️ [A restore drill designed so you cant hurt anything: empty databases only, no admin UI, no automation](https://dev.to/tx7do/a-restore-drill-designed-so-you-cant-hurt-anything-empty-databases-only-no-admin-ui-no-automation-3p68) · `dev.to devops`
+- ✍️ [Performance monitoring as a shipped feature: pprof on every endpoint, the cache three-protections, and joined spans](https://dev.to/tx7do/performance-monitoring-as-a-shipped-feature-pprof-on-every-endpoint-the-cache-three-protections-m44) · `dev.to devops`
+- ✍️ [File storage done properly: three upload modes, presigned everything, and a filename that survives path traversal](https://dev.to/tx7do/file-storage-done-properly-three-upload-modes-presigned-everything-and-a-filename-that-survives-1755) · `dev.to devops`
+- ✍️ [E2B vs Daytona: which sandbox is better for AI agents?](https://dev.to/viswaretas_kotra/e2b-vs-daytona-which-sandbox-is-better-for-ai-agents-1pg6) · `dev.to cloud` `dev.to devops`
+- ✍️ [The load test that invalidated itself: MQTT shared subscriptions, a dead consumer, and what 522 deliveries really were](https://dev.to/tx7do/the-load-test-that-invalidated-itself-mqtt-shared-subscriptions-a-dead-consumer-and-what-522-2oj5) · `dev.to devops`
+- ✍️ [Is the failing check on your PR also broken on main? How to check the default branch first](https://dev.to/markus_delossantos_4f2ae/is-the-failing-check-on-your-pr-also-broken-on-main-how-to-check-the-default-branch-first-a5d) · `dev.to devops`
+- ✍️ [How to check your WordPress plugins for PHP 8.5 problems when exec() is disabled](https://dev.to/markus_delossantos_4f2ae/how-to-check-your-wordpress-plugins-for-php-85-problems-when-exec-is-disabled-1f3i) · `dev.to devops`
+
 ## 2026-12-07
 
 - ✍️ [Python logging.basicConfig(filename=...) Did Nothing and Exited 0: One Import Had Already Configured Logging](https://dev.to/superfunicular/python-loggingbasicconfigfilename-did-nothing-and-exited-0-one-import-had-already-143e) · `dev.to devops`
-- ✍️ [Building a Production-Ready GKE Project: Structure, Components and Best Practices](https://medium.com/google-cloud/building-a-production-ready-gke-project-structure-components-and-best-practices-0e26377e7645) · `devops`
+- ✍️ [AI-Driven SDLC on Google Cloud: Testing Agents with Harbor](https://medium.com/google-cloud/ai-driven-sdlc-on-google-cloud-testing-agents-with-harbor-c6f687fda44e) · `google-cloud-platform`
+- ✍️ [Building a Production-Ready GKE Project: Structure, Components and Best Practices](https://medium.com/google-cloud/building-a-production-ready-gke-project-structure-components-and-best-practices-0e26377e7645) · `devops` `google-cloud-platform` `kubernetes`
 - ✍️ [We Replayed Our Security Grader Over 52 Audits: 87% of Findings Were Hygiene Noise](https://dev.to/_arsoncode/we-replayed-our-security-grader-over-52-audits-87-of-findings-were-hygiene-noise-2p8o) · `dev.to devops`
 - ✍️ [Zero-Noise Slack & Discord Alerts for SEC Filings, Shopify Drops, and CVEs in n8n (No Proxies, No Duplicate Spam)](https://dev.to/simon_kundrik_0b32cf7309f/zero-noise-slack-discord-alerts-for-sec-filings-shopify-drops-and-cves-in-n8n-no-proxies-no-2dh) · `dev.to devops`
 - ✍️ [Apprise v2.4.0 Eases Adoption with New Scheduling and Integrations, Introducing Security and Operational Liability Risks](https://dev.to/elenbit/apprise-v240-eases-adoption-with-new-scheduling-and-integrations-introducing-security-and-2cf5) · `dev.to devops`
@@ -41,6 +54,7 @@ _Last updated: 2026-12-08 00:01 UTC · 2635 posts from the last 30 days_
 - ✍️ [My Kubernetes Journey: ALive App on Azure](https://medium.com/@engineerageless/my-kubernetes-journey-alive-app-on-azure-ba9a45d1fba1) · `kubernetes`
 - ✍️ [AWS Lambda timeout: the limit is now 30 minutes, and what to do when a job needs longer](https://dev.to/hpoyrazk/aws-lambda-timeout-the-limit-is-now-30-minutes-and-what-to-do-when-a-job-needs-longer-81j) · `dev.to cloud`
 - ✍️ [Ten downloads to save a terabyte](https://medium.com/@iliass2ayaou/ten-downloads-to-save-a-terabyte-72a9fb998557) · `google-cloud-platform`
+- ✍️ [Ten downloads to save a terabyte](https://medium.com/google-cloud/ten-downloads-to-save-a-terabyte-72a9fb998557) · `google-cloud-platform`
 - ✍️ [Why BigQuery + AI Is the Best Practical Combination in Enterprise Tech](https://medium.com/@ishmeetbindra/why-bigquery-ai-is-the-best-practical-combination-in-enterprise-tech-4cb7b85d65d6) · `google-cloud-platform`
 - ✍️ [Understanding Access Control Models in Identity and Access Management](https://medium.com/@Kwindisch/understanding-access-control-models-in-identity-and-access-management-0fa703b1e6a8) · `iam`
 - ✍️ [From Fragile Demos to Production AI: My Takeaways from AWS re:Invent 2026](https://medium.com/@gowravmannem/from-fragile-demos-to-production-ai-my-takeaways-from-aws-re-invent-2026-e05529d0419a) · `aws`
@@ -195,6 +209,7 @@ _Last updated: 2026-12-08 00:01 UTC · 2635 posts from the last 30 days_
 - ☁️ [Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences](https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/) · `AWS`
 - ☁️ [AWS IoT Core now supports custom domain names for the AWS IoT credential provider](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-custom-domain-credentials/) · `AWS`
 - ☁️ [Google Cloud: Agent Registry Feature Customer-managed encryption keys (CMEK) for standalone skills in Agent Registry are gen](https://docs.cloud.google.com/release-notes#December_07_2026) · `Google Cloud`
+- ☁️ [Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region](https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/) · `AWS`
 - ✍️ [Restore a SQL Server .bak on macOS for Umbraco (Docker + VS Code)](https://medium.com/@shekhartarare/restore-a-sql-server-bak-on-macos-for-umbraco-docker-vs-code-1ee9aad3e9c6) · `docker`
 - ✍️ [Which Providers Offer NVIDIA H200 GPUs in Indian Data Centres?](https://dev.to/umesh_singh/which-providers-offer-nvidia-h200-gpus-in-indian-data-centres-2na8) · `dev.to cloud`
 - ✍️ [Deploying NGINX on Kubernetes (K3s) with Deployment and Service, and Testing It with busybox](https://itnext.io/deploying-nginx-on-kubernetes-k3s-with-deployment-and-service-and-testing-it-with-busybox-d3e9b36c4739) · `docker`
