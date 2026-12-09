@@ -1,16 +1,41 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-08 22:54 UTC · 2884 posts from the last 30 days_
+_Last updated: 2026-12-09 00:01 UTC · 2906 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
+## 2026-12-09
+
+- ✍️ [Fixing “No Matching Host Key Type Found” Without Weakening SSH Globally](https://dev.to/__3381495fd2b/fixing-no-matching-host-key-type-found-without-weakening-ssh-globally-2c86) · `dev.to devops`
+
 ## 2026-12-08
 
+- ✍️ [Fix SSH “error in libcrypto” by Checking the Key Input](https://dev.to/__3381495fd2b/fix-ssh-error-in-libcrypto-by-checking-the-key-input-4o61) · `dev.to devops`
+- ✍️ [Using an SSH Private Key Without Guessing Which Identity Gets Used](https://dev.to/__3381495fd2b/using-an-ssh-private-key-without-guessing-which-identity-gets-used-1aad) · `dev.to devops`
+- ✍️ [10 ways AI agents break in real operations (and the one-line fix for each)](https://dev.to/yatongsin/10-ways-ai-agents-break-in-real-operations-and-the-one-line-fix-for-each-38f4) · `dev.to devops`
+- ✍️ [Air-Gapped AI Deployment Guide: Offline LLMs, Local RAG, and Deterministic Workflows With Zero Egress](https://dev.to/vitalisorenko/air-gapped-ai-deployment-guide-offline-llms-local-rag-and-deterministic-workflows-with-zero-2hmj) · `dev.to devops`
+- ✍️ [Jain Said 1.0. Your Apps Were at 4%: Fairness for Multi-Tenant LLM Gateways in Pure Python](https://dev.to/yuya_ai_lab/jain-said-10-your-apps-were-at-4-fairness-for-multi-tenant-llm-gateways-in-pure-python-iim) · `dev.to devops`
+- ✍️ [Amazon Ergo Explained: What It Is, Why Amazon Built It, and Where It Fits](https://medium.com/@sayedebad.777/amazon-ergo-explained-what-it-is-why-amazon-built-it-and-where-it-fits-7eb3b6f89f15) · `aws`
+- ✍️ [How to Build an AI Code Reviewer That Checks Your Design: 7 Steps](https://dev.to/agenticguild/how-to-build-an-ai-code-reviewer-that-checks-your-design-7-steps-227e) · `dev.to devops`
+- ✍️ [Turn a screen recording into Markdown. / SOPSheet](https://medium.com/@yingjieapple2026/turn-a-screen-recording-into-markdown-sopsheet-3713f9a3b5c9) · `devops`
+- ✍️ [Why Markdown ZIP imports lose screenshots in Notion, Confluence Cloud, IT Glue and Hudu](https://dev.to/jieying_dev/why-markdown-zip-imports-lose-screenshots-in-notion-confluence-cloud-it-glue-and-hudu-4gcd) · `dev.to devops`
+- ✍️ [Git push deploys with a dashboard, rollback and health checks, for your own server](https://dev.to/thegdsks/git-push-deploys-with-a-dashboard-rollback-and-health-checks-for-your-own-server-mjh) · `dev.to devops`
+- ✍️ [One issue, one decision: what happened after I closed the chat](https://dev.to/mottych/one-issue-one-decision-what-happened-after-i-closed-the-chat-3en0) · `dev.to devops`
+- ✍️ [Terraform "Error acquiring the state lock": When force-unlock Is Safe, and S3 Native Locking vs DynamoDB](https://dev.to/libme/terraform-error-acquiring-the-state-lock-when-force-unlock-is-safe-and-s3-native-locking-vs-1h0n) · `dev.to devops`
+- ✍️ [Every AI Agent Needs Its Own Identity: What AWS IAM for Agents Means for Enterprise Architecture](https://medium.com/@gashwin7/every-ai-agent-needs-its-own-identity-what-aws-iam-for-agents-means-for-enterprise-architecture-4d7e45637758) · `aws`
+- ✍️ [llm-d Deep Dive T01: Gateway API and the Inference Extension](https://gyliu513.medium.com/llm-d-deep-dive-t01-gateway-api-and-the-inference-extension-3a68b50d412d) · `kubernetes`
+- ✍️ [llm-d Deep Dive M02: What llm-d is](https://gyliu513.medium.com/llm-d-deep-dive-m02-what-llm-d-is-480ed83aeaaf) · `kubernetes`
+- ✍️ [Building Iterative, Layer-Aware Image Workflows with Nano Banana 3](https://devenes.medium.com/building-iterative-layer-aware-image-workflows-with-nano-banana-3-8f0f01ca6621) · `google-cloud-platform`
+- ✍️ [AutoCon6 Post Thoughts #8: Don’t Let the AI Grade Its Own Homework](https://medium.com/@trevorpatch73/autocon6-post-thoughts-8-dont-let-the-ai-grade-its-own-homework-7f4d6299be1f) · `devops`
+- ✍️ [Production Post-Mortem: The Single Connection Pool Leak That Took Down Our Cluster](https://medium.com/@solvytech/production-post-mortem-the-single-connection-pool-leak-that-took-down-our-cluster-fdb2c6a2ca73) · `devops` `sre`
+- ☁️ [Account Resolution Center is now available in AWS Support](https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/) · `AWS`
+- ✍️ [Anthropic wants to kill shared API keys — and give AI agents their own identities](https://thenewstack.io/anthropic-agent-identity-wag/) · `The New Stack`
 - 🛠 [Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations](https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat) · `HashiCorp / Terraform`
 - 🚨 [NYC3 Network Maintenance](https://status.digitalocean.com/incidents/0d49fhx06mh4) · `DigitalOcean Status`
 - ✍️ [EUA indiciam executivo por suposto desvio de servidores com chips Nvidia](https://dev.to/guiadeti/eua-indiciam-executivo-por-suposto-desvio-de-servidores-com-chips-nvidia-1a5p) · `dev.to cloud`
 - ✍️ [Alemanha seleciona OpenProject para substituir ambientes Jira no governo federal](https://dev.to/guiadeti/alemanha-seleciona-openproject-para-substituir-ambientes-jira-no-governo-federal-2i0c) · `dev.to cloud`
+- ✍️ [Zot: Self-Hosting a Private Docker Registry](https://medium.com/@george.benjamin.lopez/zot-self-hosting-a-private-docker-registry-e951cf78348c) · `devops` `docker`
 - ✍️ [What Really Happens When Your Server Shuts Down: A Practical Guide to Graceful Shutdown from ACPI to SIGKILL](https://dev.to/eme_gug_0821b41b948be6516/what-really-happens-when-your-server-shuts-down-a-practical-guide-to-graceful-shutdown-from-acpi-2mhh) · `dev.to devops`
 - ✍️ [SFTP Uploads to the “Wrong” Directory? Map the Chroot Path to the Server Filesystem](https://dev.to/__3381495fd2b/sftp-uploads-to-the-wrong-directory-map-the-chroot-path-to-the-server-filesystem-4jl3) · `dev.to devops`
 - ✍️ [SSH Tunnel to a Private Database by Its Remote DNS Name](https://dev.to/__3381495fd2b/ssh-tunnel-to-a-private-database-by-its-remote-dns-name-14dp) · `dev.to devops`
@@ -87,6 +112,7 @@ _Last updated: 2026-12-08 22:54 UTC · 2884 posts from the last 30 days_
 - ☁️ [Introducing Nano Banana 3: Precision and control over every image, at enterprise scale](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/) · `Google Cloud`
 - ☁️ [How Airwallex ships real-time AI with Zipline and Bigtable](https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/) · `Google Cloud`
 - ☁️ [The ultimate Nano Banana 3 prompting guide](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/) · `Google Cloud`
+- ☁️ [AWS Direct Connect announces 100G expansion near Paris, France](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris) · `AWS`
 - ✍️ [TDE Is On. Can Your DBA Still Read the Card Numbers? Always Encrypted vs TDE in 2026](https://medium.com/@suyambulingam2025/tde-is-on-can-your-dba-still-read-the-card-numbers-always-encrypted-vs-tde-in-2026-0982e852f348) · `azure`
 - ✍️ [Deploying kube-prometheus-stack](https://medium.com/h7w/deploying-kube-prometheus-stack-7ef976c56d02) · `kubernetes`
 - ✍️ [Ringleader helps you safely wrangle your AI agents from your smartphone](https://thenewstack.io/ringleader-ai-agent-workstations/) · `The New Stack`
@@ -2979,4 +3005,3 @@ Run your ML in Fabric on Snowflake Data](https://blog.infostrux.com/snowflake-op
 - 🚨 [Incident with Webhooks and Actions](https://www.githubstatus.com/incidents/xxb3l2bm76dr) · `GitHub Status`
 - 🚨 [Increased timeouts due to surge in anonymous users](https://www.githubstatus.com/incidents/c9px7cw2ghrs) · `GitHub Status`
 - ☁️ [Google Cloud: AI Hypercomputer Feature Generally available : Pathways on Cloud is now generally available on Google Kubernet](https://docs.cloud.google.com/release-notes#November_09_2026) · `Google Cloud`
-- 🚨 [Added support for functions runtime Python 315](https://cloud.ibm.com/status?query=Added+support+for+functions+runtime+Python+315&selected=release-notes) · `IBM Cloud Status`
