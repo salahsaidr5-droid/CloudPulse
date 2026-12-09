@@ -1,12 +1,77 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-09 08:52 UTC · 2997 posts from the last 30 days_
+_Last updated: 2026-12-09 12:01 UTC · 3060 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2026-12-09
 
+- ✍️ [Kasm Workspaces alternative: compare workload before seat price](https://dev.to/dosaygo/kasm-workspaces-alternative-compare-workload-before-seat-price-21ef) · `dev.to devops`
+- ✍️ [I ran my own AI code reviewer on 3 real open-source PRs. Here's what broke.](https://dev.to/sweety717/i-ran-my-own-ai-code-reviewer-on-3-real-open-source-prs-heres-what-broke-efh) · `dev.to devops`
+- ✍️ [A100 GPU: Architecture, Memory and AI Computing Workloads](https://dev.to/vikas_thakur_ab8ba72585d5/a100-gpu-architecture-memory-and-ai-computing-workloads-59ld) · `dev.to cloud`
+- ✍️ [Best Laravel Hosting Services in 2026](https://dev.to/dataengineeringguide/best-laravel-hosting-services-2026-43cg) · `dev.to devops`
+- ✍️ [How to Learn DevOps from Scratch in 2027: A Beginner Roadmap with the Best Courses, Books, and…](https://medium.com/@danielcartertech/how-to-learn-devops-from-scratch-in-2027-a-beginner-roadmap-with-the-best-courses-books-and-0ead2cdfdc5e) · `devops` `docker` `kubernetes`
+- ✍️ [A zip file took my site down: Python's zipfile gives every file 0600](https://dev.to/okutan/a-zip-file-took-my-site-down-pythons-zipfile-gives-every-file-0600-1iai) · `dev.to devops`
+- ✍️ [Why "please run the linter" doesn't work on an AI agent](https://dev.to/uagents8/why-please-run-the-linter-doesnt-work-on-an-ai-agent-dd1) · `dev.to devops`
+- ✍️ [H100 GPU Price: Hardware Costs, Cloud Rental and Performance](https://dev.to/vikas_thakur_ab8ba72585d5/h100-gpu-price-hardware-costs-cloud-rental-and-performance-nnm) · `dev.to cloud`
+- ✍️ [— …](https://medium.com/@naveenkvisualpath/-1744f69067f9) · `azure`
+- ✍️ [From Tags to a Service Catalog: Keeping Atlassian Compass in Sync with AWS](https://medium.com/@stas.kolenkin/from-tags-to-a-service-catalog-keeping-atlassian-compass-in-sync-with-aws-e3fe86e18160) · `aws` `sre`
+- ✍️ [Pacemaker Resource Won't Start on a Node: fail-count=INFINITY Explained](https://dev.to/ooyu_a97cfac41c3/pacemaker-resource-wont-start-on-a-node-fail-countinfinity-explained-1bc4) · `dev.to devops`
+- ✍️ [Pacemaker Node "UNCLEAN (offline)": What It Means and How to Recover](https://dev.to/ooyu_a97cfac41c3/pacemaker-node-unclean-offline-what-it-means-and-how-to-recover-3do6) · `dev.to devops`
+- ✍️ [Best GPU for AI and Machine Learning: Performance, Memory and Workloads](https://dev.to/vikas_thakur_ab8ba72585d5/best-gpu-for-ai-and-machine-learning-performance-memory-and-workloads-4lo2) · `dev.to cloud`
+- ✍️ [How to Keep AI Models and Agents Inside Your Network With Foundry on AKS](https://pub.towardsai.net/foundry-models-ai-agents-on-your-own-aks-clusters-gpu-flex-nodes-agent-grid-c63dc924ec47) · `azure` `kubernetes`
+- ✍️ [Advanced Site Reliability Engineering Course — Free Demo](https://medium.com/@rakeshvisualpath01/advanced-site-reliability-engineering-course-free-demo-7b77bdca27c8) · `sre`
+- ✍️ [The dumbest outage in tech is also the most common one: your domain expired](https://medium.com/@tenium.app/the-dumbest-outage-in-tech-is-also-the-most-common-one-your-domain-expired-67f652e9c4b3) · `devops`
+- ✍️ [How to Access Private Terraform Modules Using GitHub Apps (Within and Across Organizations)](https://medium.com/@iamkeerthik/how-to-access-private-terraform-modules-using-github-apps-within-and-across-organizations-612519279e09) · `aws` `devops`
+- ✍️ [Your site is returning 200 OK. It has also been broken since Tuesday.](https://dev.to/teniumapp/your-site-is-returning-200-ok-it-has-also-been-broken-since-tuesday-5518) · `dev.to devops`
+- ✍️ [Google Cloud NSI In-Band Integration with Palo Alto NGFW — In real life](https://medium.com/zencore/google-cloud-nsi-in-band-integration-with-palo-alto-ngfw-in-real-life-9142cfe693a3) · `google-cloud-platform`
+- ✍️ [The Application Blind Spot: What Web Application RASP Actually Does — and How It Differs from WAF…](https://medium.com/@0xHer0/the-application-blind-spot-what-web-application-rasp-actually-does-and-how-it-differs-from-waf-e5db3bdd1796) · `cloud-security`
+- ✍️ [Best Cloud Server Hosting: Performance, Security and Scalability](https://dev.to/vikas_thakur_ab8ba72585d5/best-cloud-server-hosting-performance-security-and-scalability-1bej) · `dev.to cloud`
+- ✍️ [What Is the Best DevOps Training Course to Buy in India for Someone Transitioning from a Developer…](https://medium.com/@mnptechnologie/what-is-the-best-devops-training-course-to-buy-in-india-for-someone-transitioning-from-a-developer-a7ca0411b914) · `devops`
+- ✍️ [Docker Compose vs Kubernetes: Unplug the Server Before You Declare a Winner.](https://ai.plainenglish.io/docker-compose-vs-kubernetes-unplug-the-server-before-you-declare-a-winner-ba77f4ff59ea) · `devops` `docker` `kubernetes`
+- ✍️ [That Beautiful p99 Chart Might Be Mathematically Meaningless.](https://blog.stackademic.com/that-beautiful-p99-chart-might-be-mathematically-meaningless-d5d26f07e52c) · `devops`
+- ✍️ [Just blame the AI…](https://jnagase.medium.com/just-blame-the-ai-bfa6aa9ee622) · `kubernetes`
+- ✍️ [Cloud GPU Pricing: What Determines the Cost of GPU Computing?](https://dev.to/vikas_thakur_ab8ba72585d5/cloud-gpu-pricing-what-determines-the-cost-of-gpu-computing-13cm) · `dev.to cloud`
+- ✍️ [Snowflake service matches need a stage and role context](https://dev.to/johnettagaweraks/snowflake-service-matches-need-a-stage-and-role-context-4305) · `dev.to cloud`
+- ✍️ [Entry 123 — Making RAG Retrieval Harder](https://medium.com/@patrick.hogen/entry-123-making-rag-retrieval-harder-03185e0763a6) · `aws`
+- ✍️ [The AWS Data Engineer Certification Won’t Get You Hired. Here’s What It’s Actually Good For](https://towardsaws.com/the-aws-data-engineer-certification-wont-get-you-hired-here-s-what-it-s-actually-good-for-dbc9d8ce6dec) · `aws`
+- ✍️ [Governing Your Data: The Kafka Compliance Checklist (updated for 2027)](https://dev.to/jvandizz/governing-your-data-the-kafka-compliance-checklist-updated-for-2027-54kb) · `dev.to devops`
+- ✍️ [Understanding Azure Networking:](https://dev.to/ayanwole_ayangbade_a24819/understanding-azure-networking-5gi2) · `dev.to cloud`
+- ✍️ [Top 20 Kubernetes Service.yaml Interview Questions and Answers — Complete 360° Guide (2026)](https://maliwaddevops.medium.com/top-20-kubernetes-service-yaml-interview-questions-and-answers-complete-360-guide-2026-57986a3d4d9c) · `devops` `kubernetes`
+- ✍️ [Testing SMS one-time codes on an Android phone in the cloud](https://dev.to/mobilebox/testing-sms-one-time-codes-on-an-android-phone-in-the-cloud-1j0b) · `dev.to cloud`
+- ✍️ [Best Nuxt Hosting Services in 2026](https://dev.to/dataengineeringguide/best-nuxt-hosting-services-2026-4o66) · `dev.to devops`
+- ✍️ [Linux Firewall Troubleshooting: 15 Commands to Diagnose Blocked Ports and Network Access Problems](https://medium.com/@harristarstech/linux-firewall-troubleshooting-15-commands-to-diagnose-blocked-ports-and-network-access-problems-5449530ef037) · `devops`
+- ✍️ [What I Learned at AWS re:Invent 2026](https://generativeai.pub/what-i-learned-at-aws-re-invent-2026-032d27a264fa) · `aws`
+- ✍️ [Mastering AWS Event-Driven & Monitoring Interviews: 5 Concepts That Separate Seniors from Juniors](https://medium.com/@poojns/mastering-aws-event-driven-monitoring-interviews-5-concepts-that-separate-seniors-from-juniors-0dc954273a65) · `aws`
+- ✍️ [A One-Request Transcription API Still Needs a Retry Policy](https://nikke-io.medium.com/a-one-request-transcription-api-still-needs-a-retry-policy-5000c3e642cc) · `aws`
+- ✍️ [Hire Your AWS Migration Consultant for the Day They Leave](https://gartdevops.medium.com/hire-your-aws-migration-consultant-for-the-day-they-leave-57995d88feee) · `aws` `devops`
+- ✍️ [Tag It or Lose It: Azure Cost Control Starts With Policy](https://gartdevops.medium.com/tag-it-or-lose-it-azure-cost-control-starts-with-policy-6cd5ec5fbf2c) · `azure` `devops`
+- ✍️ [How to check AWS savings after the next invoice](https://dev.to/automatumio/how-to-check-aws-savings-after-the-next-invoice-28ep) · `dev.to cloud`
+- ✍️ [SOA-C03 Practice Questions (2026): 8 AWS CloudOps Engineer Associate Questions with Explanations](https://dev.to/getnivaro/soa-c03-practice-questions-2026-8-aws-cloudops-engineer-associate-questions-with-explanations-56k0) · `dev.to cloud`
+- ✍️ [PulseOps: Building an AI-Assisted Incident Response Platform on Kubernetes](https://medium.com/@neelbosen.jr21/pulseops-building-an-ai-assisted-incident-response-platform-on-kubernetes-06e4ff56b5c7) · `aws` `kubernetes`
+- ✍️ [MuleSoft Migration: Strategy, Challenges & Best Practices](https://medium.com/@bhartikumaritesting/mulesoft-migration-strategy-challenges-best-practices-a2403ce6acee) · `aws`
+- ✍️ [Your Kubernetes Pod Is Running. But Is Your Java Application Actually Ready?](https://medium.com/@prashantkumar4393/your-kubernetes-pod-is-running-but-is-your-java-application-actually-ready-0cd47c1a83b3) · `kubernetes`
+- ✍️ [Comparing translation capabilites on Azure Databricks](https://medium.com/@tim.akhalaya/comparing-translation-capabilites-on-azure-databricks-ec5f1b4ab6d0) · `azure`
+- ✍️ [Top 20 Kubernetes Deployment.yaml Interview Questions and Answers — Complete 360° Guide (2026)](https://maliwaddevops.medium.com/top-20-kubernetes-deployment-yaml-interview-questions-and-answers-complete-360-guide-2026-1d11ef641f33) · `kubernetes`
+- ✍️ [Secretless Is Not Permissionless: Designing Workload Identity on AKS](https://medium.com/@gaboh18/secretless-is-not-permissionless-designing-workload-identity-on-aks-5594cfc36717) · `azure` `cloud-security` `kubernetes`
+- ✍️ [I built a product launch site on Cloudflare Workers + Next.js static export. Here's what I learned](https://dev.to/ehtesham_ali_c133648aaac7/i-built-a-product-launch-site-on-cloudflare-workers-nextjs-static-export-heres-what-i-learned-gbb) · `dev.to cloud`
+- ✍️ [Brace for Cloud Price Hikes: How to Cut Your Cloud Bill in 2027](https://medium.com/@ttechsolutionslabisb/brace-for-cloud-price-hikes-how-to-cut-your-cloud-bill-in-2027-155004b4ebe2) · `cloud-security`
+- ✍️ [Dedicated Server Hosting in India: Infrastructure, Performance and Reliability](https://dev.to/vikas_thakur_ab8ba72585d5/dedicated-server-hosting-in-india-infrastructure-performance-and-reliability-2p29) · `dev.to cloud`
+- ✍️ [AWS Local Zone, Huawei HomeZone or Azure Local: hosting payment workloads under the CBN data…](https://medium.com/@oladejoolamide2/aws-local-zone-huawei-homezone-or-azure-local-hosting-payment-workloads-under-the-cbn-data-617b36eefe40) · `azure`
+- ✍️ [Why Docker’s 64 MiB /dev/shm Aborts PostgreSQL 18 Parallel Queries: timescaledb-ha:pg18 Internals](https://medium.com/@dx_13752/why-dockers-64-mib-dev-shm-aborts-postgresql-18-parallel-queries-timescaledb-ha-pg18-internals-185bd549eb20) · `docker`
+- ✍️ [IAM Training in Hyderabad: Build Your Career in Identity and Access Management](https://medium.com/@sowmyaversionit/iam-training-in-hyderabad-build-your-career-in-identity-and-access-management-00172a659354) · `cloud-security`
+- ✍️ [Google Cloud Artificial Intelligence Training / GCP AI Training](https://medium.com/@vamsivisualpath408/google-cloud-artificial-intelligence-training-gcp-ai-training-ce9ae256039d) · `google-cloud-platform`
+- ✍️ [Securing software supply chains beyond simple image signatures](https://medium.com/@meghraj312002/securing-software-supply-chains-beyond-simple-image-signatures-7f55412faa04) · `cloud-security` `devsecops` `kubernetes`
+- ✍️ [Microsoft Azure Data Engineering Course / Microsoft Fabric Online](https://medium.com/@naveenkvisualpath/microsoft-azure-data-engineering-course-microsoft-fabric-online-c2898f863c89) · `azure`
+- ✍️ [Dari VM ke Platform: Memasang Nginx, PHP-FPM, dan MySQL dengan Docker di Server Lab ITN](https://medium.com/@analeeu740/dari-vm-ke-platform-memasang-nginx-php-fpm-dan-mysql-dengan-docker-di-server-lab-itn-a171ab32ca97) · `docker`
+- ✍️ [IAM Cheat Sheet for AWS Cloud Practitioner (CLF-C02)](https://medium.com/certnotes/iam-cheat-sheet-for-aws-cloud-practitioner-clf-c02-527945fe655e) · `cloud-security`
+- ✍️ [Resilience Bulletin #3 / Before You Call a Service Reliable, Show What You Measure](https://medium.com/@kaanberkozbek/resilience-bulletin-3-before-you-call-a-service-reliable-show-what-you-measure-ee01cad86d2a) · `sre`
+- ✍️ [Resilience Bulletin #2 /RSA-2048 Is Not a Critical Vulnerability Today, But It Is a Post-Quantum…](https://medium.com/@kaanberkozbek/resilience-bulletin-2-rsa-2048-is-not-a-critical-vulnerability-today-but-it-is-a-post-quantum-a1cbb14f7230) · `sre`
+- ✍️ [Stop Copying Secrets by Hand: Syncing Secrets into AWS with Terraform](https://geek0ps.medium.com/stop-copying-secrets-by-hand-syncing-secrets-into-aws-with-terraform-10d93bb62840) · `terraform`
+- ✍️ [HashiCorp’s CI Incident: When a Valid Signature Is Not Enough](https://medium.com/@yusufenestatar/hashicorps-ci-incident-when-a-valid-signature-is-not-enough-6fb76776dc02) · `devsecops` `terraform`
+- ✍️ [Hippius vs Phala Cloud: Confidential VMs Compared](https://medium.com/@Hippius/hippius-vs-phala-cloud-confidential-vms-compared-0c43635f768f) · `cloud-security`
+- ✍️ [Stop Over-Engineering dbt Pipelines in Airflow: Moving from GKE to Cloud Run Jobs](https://medium.astrafy.io/stop-over-engineering-dbt-pipelines-in-airflow-moving-from-gke-to-cloud-run-jobs-573347b7add6) · `google-cloud-platform`
 - ✍️ [31 Errors in Two Hours and No Alerts](https://levelup.gitconnected.com/31-errors-in-two-hours-and-no-alerts-8ccafce11cdf) · `devops`
 - ✍️ [31 Errors in Two Hours and No Alerts](https://dbslone.medium.com/31-errors-in-two-hours-and-no-alerts-8ccafce11cdf) · `kubernetes`
 - ✍️ [Building a software factory with AI agents](https://dev.to/bimsaragunarathna/building-a-software-factory-with-ai-agents-5560) · `dev.to devops`
@@ -3094,5 +3159,3 @@ Run your ML in Fabric on Snowflake Data](https://blog.infostrux.com/snowflake-op
 - 🚨 [Incident with Actions and Checks API](https://www.githubstatus.com/incidents/tp8cghg7tlc4) · `GitHub Status`
 - ☁️ [AWS Weekly Roundup: AgentCore Runtime V2, Amazon DynamoDB bulk put items, and more (November 9, 2026)](https://aws.amazon.com/blogs/aws/aws-weekly-roundup-agentcore-runtime-v2-amazon-dynamodb-bulk-put-items-and-more-november-9-2026/) · `AWS`
 - 🛠 [Launching the Vite Ecosystem Fund](https://blog.cloudflare.com/launching-vite-ecosystem-fund/) · `Cloudflare`
-- 🚨 [Incident with Webhooks and Actions](https://www.githubstatus.com/incidents/xxb3l2bm76dr) · `GitHub Status`
-- 🚨 [Increased timeouts due to surge in anonymous users](https://www.githubstatus.com/incidents/c9px7cw2ghrs) · `GitHub Status`
