@@ -1,19 +1,46 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-10 00:01 UTC · 3183 posts from the last 30 days_
+_Last updated: 2026-12-10 02:03 UTC · 3210 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2026-12-10
 
+- ✍️ [What Kubernetes Shouldn't Solve for You](https://dev.to/zenmesh/what-kubernetes-shouldnt-solve-for-you-33d3) · `dev.to devops`
+- ✍️ [NAT Gateway vs VPC Endpoints on AWS: Routing, Cost and When to Use](https://dev.to/pavan_yn/nat-gateway-vs-vpc-endpoints-on-aws-routing-cost-and-when-to-use-m0d) · `dev.to cloud`
+- ✍️ [A Container Tag Is Not Deployment Evidence](https://dev.to/zenmesh/a-container-tag-is-not-deployment-evidence-1g1j) · `dev.to devops`
+- ✍️ [Understanding Identity Federation, Single Sign-On, and SCIM](https://medium.com/@Kwindisch/understanding-identity-federation-single-sign-on-and-scim-b70c2c071206) · `iam`
+- ✍️ [Domain Validation, ACME Shifts, and New gTLDs: The 2026–2027 Agency Infrastructure Playbook](https://dev.to/instarenewal/domain-validation-acme-shifts-and-new-gtlds-the-2026-2027-agency-infrastructure-playbook-jpk) · `dev.to devops`
+- ✍️ [Debugging CrashLoopBackOff in Kubernetes Step by Step: Exit Codes, Logs and Probes](https://dev.to/devopsdrops/debugging-crashloopbackoff-in-kubernetes-step-by-step-exit-codes-logs-and-probes-2jip) · `dev.to devops`
+- ✍️ [Where a developer's Mac disk space really goes (and what is safe to delete)](https://dev.to/zaynstack/where-a-developers-mac-disk-space-really-goes-and-what-is-safe-to-delete-2adk) · `dev.to devops`
+- ✍️ [Offline WebCrypto generator for JWT_SECRET, NEXTAUTH_SECRET & AES-256 keys](https://dev.to/_e498b2d7ee4ac62198933/offline-webcrypto-generator-for-jwtsecret-nextauthsecret-aes-256-keys-2g5f) · `dev.to devops`
+- ✍️ [EVM & HyperEVM RPC Node Costs (2026): Self-Hosted NVMe vs. Managed](https://dev.to/jack_phantom_4d82ff040770/evm-hyperevm-rpc-node-costs-2026-self-hosted-nvme-vs-managed-238h) · `dev.to cloud` `dev.to devops`
+- ✍️ [How to Get a Dedicated HyperEVM RPC Endpoint (Chain 999 Guide)](https://dev.to/jack_phantom_4d82ff040770/how-to-get-a-dedicated-hyperevm-rpc-endpoint-chain-999-guide-242d) · `dev.to devops`
+- ✍️ [How to Roll Back a Bad Frontend Update With One Command (Versions, Channels and Private Previews)](https://medium.com/@taggor/how-to-roll-back-a-bad-frontend-update-with-one-command-versions-channels-and-private-previews-597201071949) · `devops`
+- ✍️ [RunPod vs Colab in December 2026: $0.27 an Hour vs Free-and-Queued](https://dev.to/wayne_lay_957709c8ebac47a/runpod-vs-colab-in-december-2026-027-an-hour-vs-free-and-queued-4948) · `dev.to cloud`
+- ✍️ [Agentic Governance, Security & Identity Interceptions: Operationalizing Human-in-the-Loop Control for Autonomous](https://dev.to/instachime/agentic-governance-security-identity-interceptions-operationalizing-human-in-the-loop-control-2mb4) · `dev.to devops`
+- ✍️ [How to Roll Back a Bad Frontend Update With One Command (Versions, Channels and Private Previews)](https://dev.to/taggor/how-to-roll-back-a-bad-frontend-update-with-one-command-versions-channels-and-private-previews-188c) · `dev.to devops`
+- ✍️ [Multi-Cloud Security: How Do You Protect AWS, Azure and Google Cloud Together?](https://ip-specialist.medium.com/multi-cloud-security-how-do-you-protect-aws-azure-and-google-cloud-together-b82a3adeea2e) · `cloud-security`
+- ✍️ [SC-500 practice, week 8: 5 questions (other people's front doors)](https://dev.to/cdsecuritylab/sc-500-practice-week-8-5-questions-other-peoples-front-doors-258) · `dev.to cloud`
+- ✍️ [Running Side Projects on a $5/Month Seoul VPS: Vultr Pricing and Hourly Billing Breakdown](https://medium.com/@kay504839/running-side-projects-on-a-5-month-seoul-vps-vultr-pricing-and-hourly-billing-breakdown-a2f9b5a02044) · `devops`
+- ✍️ [Alert Fatigue in a Five-Person IT Team: A Practical Triage](https://dev.to/goip-secunet/alert-fatigue-in-a-five-person-it-team-a-practical-triage-1oh5) · `dev.to devops`
+- ✍️ [Smoke-test a GitLab deployment and report the result in the Tests tab](https://dev.to/staticbox/smoke-test-a-gitlab-deployment-and-report-the-result-in-the-tests-tab-32mc) · `dev.to devops`
+- ✍️ [While You Sleep, 864 Million IoT Events Await a 4 AM Pipeline: Engineering Data at Scale with Azure…](https://medium.com/@gullashekar/while-you-sleep-864-million-iot-events-await-a-4-am-pipeline-engineering-data-at-scale-with-azure-9c878f402374) · `azure`
+- ✍️ [Hands-On Tekton Review After Jenkins and GitHub Actions](https://medium.com/@raniaa.brahmi/hands-on-tekton-review-after-jenkins-and-github-actions-44ec4221c093) · `devops` `kubernetes`
+- ✍️ [Post-quantum TLS on Google Cloud, part 2 — GKE Gateway, Cloud Run egress, and auditing](https://medium.com/google-cloud/post-quantum-tls-on-google-cloud-part-2-gke-gateway-cloud-run-egress-and-auditing-615bc6237c41) · `devops` `google-cloud-platform` `kubernetes`
+- ✍️ [How I Set Up an RTX Spark Laptop for AI Development and Remote Desktop](https://medium.com/@dorangao/how-i-set-up-an-rtx-spark-laptop-for-ai-development-and-remote-desktop-6e1560f944ad) · `docker`
+- 🛠 [Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines](https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/) · `CNCF`
+- ✍️ [One Service Network for EKS, ECS and Lambda Across Accounts: VPC Lattice, Hands-On](https://geek0ps.medium.com/one-service-network-for-eks-ecs-and-lambda-across-accounts-vpc-lattice-hands-on-342a278cac7f) · `aws` `devops`
+- ✍️ [The AI Fixed a Customer’s Outage While I Slept in Bangkok](https://medium.com/@sergefabiano/the-ai-fixed-a-customers-outage-while-i-slept-in-bangkok-08f113183ba6) · `devops`
+- ✍️ [Instant Server Health: Deploying Netdata Real-Time Linux Monitoring with Docker](https://medium.com/@solvytech/instant-server-health-deploying-netdata-real-time-linux-monitoring-with-docker-324be2adf013) · `devops` `docker`
 - 🚨 [Maintenance: SJC (San Jose) on 2026-12-11](https://www.cloudflarestatus.com/incidents/svdnorim2xyr) · `Cloudflare Status`
 - 🚨 [Maintenance: NQZ (Astana) on 2026-12-14](https://www.cloudflarestatus.com/incidents/bimtvl4tqnmy) · `Cloudflare Status`
 - 🚨 [Maintenance: FOR (Fortaleza) on 2026-12-15](https://www.cloudflarestatus.com/incidents/mopt24kufnt3) · `Cloudflare Status`
 
 ## 2026-12-09
 
-- ✍️ [Kubernetes: How to Back Up and Restore etcd](https://medium.com/@avinashbabu/kubernetes-how-to-back-up-and-restore-etcd-5b0df464e6ee) · `devops`
+- ✍️ [Kubernetes: How to Back Up and Restore etcd](https://medium.com/@avinashbabu/kubernetes-how-to-back-up-and-restore-etcd-5b0df464e6ee) · `devops` `kubernetes`
 - ✍️ [NEVER SWITCH UP](https://dev.to/ppierrelindor/never-switch-up-alc) · `dev.to devops`
 - ✍️ [Your Firewall Says Everything Is Blocked. Docker Might Be Exposing PostgreSQL.](https://medium.com/@virtualik/your-firewall-says-everything-is-blocked-docker-might-be-exposing-postgresql-4bef38d07840) · `docker`
 - ✍️ [SAP corrige 24 falhas, incluindo duas CVSS 10 no Commerce Cloud e no Kyma API Gateway](https://dev.to/guiadeti/sap-corrige-24-falhas-incluindo-duas-cvss-10-no-commerce-cloud-e-no-kyma-api-gateway-4k0n) · `dev.to cloud`
@@ -223,6 +250,7 @@ _Last updated: 2026-12-10 00:01 UTC · 3183 posts from the last 30 days_
 - ☁️ [AWS Direct Connect announces maintenance signaling BGP communities](https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/) · `AWS`
 - ☁️ [Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore](https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/) · `AWS`
 - ☁️ [Google Cloud: BigQuery Feature You can now use stream-to-table joins in continuous queries to analyze data from live event s](https://docs.cloud.google.com/release-notes#December_09_2026) · `Google Cloud`
+- ☁️ [Amazon EKS Cluster Insights now provides CA rotation worker node status](https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/) · `AWS`
 - ✍️ [Kinference Explained: A Control Plane That Knows Your Prompt](https://medium.com/todea-engineering/kinference-explained-a-control-plane-that-knows-your-prompt-8f5edabb91ff) · `kubernetes`
 - ✍️ [How to Create Smaller PostgreSQL Databases for Development Without Exposing Sensitive Production…](https://medium.com/@subveil.dev/how-to-create-smaller-postgresql-databases-for-development-without-exposing-sensitive-production-028a6c52f67a) · `devops`
 - ✍️ [The eMudhra CA Compromise: Why Patching Kubernetes Nodes Isn’t Enough](https://medium.com/todea-engineering/the-emudhra-ca-compromise-why-patching-kubernetes-nodes-isnt-enough-f026a9c7a55d) · `kubernetes`
@@ -3281,4 +3309,3 @@ Run your ML in Fabric on Snowflake Data](https://blog.infostrux.com/snowflake-op
 - ☁️ [Announcing scheduled database (Db2) maintenance for IBM OpenPages as a Service](https://cloud.ibm.com/status?query=Announcing+scheduled+database+%28Db2%29+maintenance+for+IBM+OpenPages+as+a+Service&selected=announcement) · `IBM Cloud Status`
 - ☁️ [Cloud Shell is transitioning to IBM Paver Shell](https://cloud.ibm.com/status?query=Cloud+Shell+is+transitioning+to+IBM+Paver+Shell&selected=announcement) · `IBM Cloud Status`
 - ☁️ [Google Cloud: API Gateway Feature MCP method and tool name in request logs API Gateway request logs now include the Model Co](https://docs.cloud.google.com/release-notes#November_10_2026) · `Google Cloud`
-- 🚨 [Degraded availability for GPT-5.3 Codex and GPT-5.6 models in Copilot](https://www.githubstatus.com/incidents/6jm5k16vyhfg) · `GitHub Status`
