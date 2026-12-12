@@ -1,12 +1,62 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-12 00:01 UTC · 3680 posts from the last 30 days_
+_Last updated: 2026-12-12 04:56 UTC · 3732 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2026-12-12
 
+- ✍️ [Most S3 Objects Land in Standard by Accident, Not by Decision](https://bhatiahitesh.medium.com/most-s3-objects-land-in-standard-by-accident-not-by-decision-25f28c1ec29f) · `aws`
+- ✍️ [VITALS Framework](https://medium.com/devsecops-insights/vitals-framework-e53eb06e9e3a) · `devsecops` `sre`
+- ✍️ [Shadow AI agents: why the same agent incident keeps happening (Harness 2026 report)](https://dev.to/kmantheone/shadow-ai-agents-why-the-same-agent-incident-keeps-happening-harness-2026-report-5g5k) · `dev.to devops`
+- ✍️ [AWS / AZURE Course in Telugu: Understand Virtual Machines and Cloud Infrastructure](https://dev.to/abhi_prabha_355717f55b8a3/aws-azure-course-in-telugu-understand-virtual-machines-and-cloud-infrastructure-2gm) · `dev.to cloud`
+- ✍️ [Why are Docker Private Networks and Private IP Addresses still necessary in Production if a Web…](https://medium.com/@piyalidas.it/why-are-docker-private-networks-and-private-ip-addresses-still-necessary-in-production-if-a-web-6cedfbe7fde3) · `docker`
+- ✍️ [DVA-C03 Exam Guide 2026: Difficulty, Cost, Domains and How to Prepare](https://medium.com/@sajeevsebastian/dva-c03-exam-guide-2026-difficulty-cost-domains-and-how-to-prepare-82575579f3d4) · `aws`
+- ✍️ [I Migrated a Live MySQL Database to Amazon RDS, and the First Run Copied Zero Rows](https://dev.to/shadow_scribe_a39af3d80a2/i-migrated-a-live-mysql-database-to-amazon-rds-and-the-first-run-copied-zero-rows-5ed0) · `dev.to devops`
+- ✍️ [Building and Automating a Retrieval-Augmented Generation (RAG) App with Python, FastAPI, and Docker](https://dev.to/fabricio_ramos/building-and-automating-a-retrieval-augmented-generation-rag-app-with-python-fastapi-and-docker-3eja) · `dev.to devops`
+- ✍️ [The Safest AI Agent Is the One With Fewer Things It Can Do](https://medium.com/@harshpardhi477/the-safest-ai-agent-is-the-one-with-fewer-things-it-can-do-cfc7e5381be2) · `azure`
+- ✍️ [Snowflake HTTP Rules: The Hidden Risk of CREATE OR REPLACE](https://snowflakechronicles.medium.com/snowflake-http-rules-the-hidden-risk-of-create-or-replace-c86e5b74f4b5) · `cloud-security`
+- ✍️ [What is HCL Language? The Language Behind Terraform and Infrastructure as Code — By Dhairya Panchal](https://medium.com/@PanchalDhairya16/what-is-hcl-language-a1f491623f5e) · `devops` `terraform`
+- ✍️ [How to Migrate from Jenkins to GitHub Actions: A Step-by-Step Plan](https://medium.com/devops-ai-decoded/how-to-migrate-from-jenkins-to-github-actions-a-step-by-step-plan-083d003fa839) · `devops`
+- ✍️ [Top 20 Shell/Bash Scripting Interview Questions and Answers for DevOps Engineers (2027–2028)](https://maliwaddevops.medium.com/top-20-shell-bash-scripting-interview-questions-and-answers-for-devops-engineers-2027-2028-16accb107868) · `devops`
+- ✍️ [Agents Are Workloads: Five Days of re:Invent 2026 Through a Security Lens](https://medium.com/@bachlmayr/agents-are-workloads-five-days-of-re-invent-2026-through-a-security-lens-c3a69eda48d5) · `aws` `cloud-security`
+- ✍️ [Server IP Blacklisted by Spamhaus? Check Your Other Servers Too](https://dev.to/pratikmule127/server-ip-blacklisted-by-spamhaus-check-your-other-servers-too-kia) · `dev.to devops`
+- ✍️ [My GitHub Action's size check passed for ten days because the v0 tag never moved](https://dev.to/ratchet-michelin-bot/my-github-actions-size-check-passed-for-ten-days-because-the-v0-tag-never-moved-3ef7) · `dev.to devops`
+- ✍️ [Passkeys and phishing-resistant MFA from scratch: what they are and how a small team rolls them out](https://dev.to/rokkhe/passkeys-and-phishing-resistant-mfa-from-scratch-what-they-are-and-how-a-small-team-rolls-them-out-2dba) · `dev.to devops`
+- ✍️ [2026 Modded Minecraft Server RAM Audit (ATM10, Cobblemon & RLCraft): Why 8 GB Crashes & How to Lock 20 TPS](https://dev.to/saner_yan_8f4c566f7dced53/2026-modded-minecraft-server-ram-audit-atm10-cobblemon-rlcraft-why-8-gb-crashes-how-to-lock-4438) · `dev.to devops`
+- ✍️ [smartctl Exit Code 32: The Code That Skips the Disks You Care About](https://dev.to/hoelee/smartctl-exit-code-32-the-code-that-skips-the-disks-you-care-about-337o) · `dev.to devops`
+- ✍️ [Who checks your Drive?](https://dev.to/tommy2970/who-checks-your-drive-3854) · `dev.to cloud`
+- ✍️ [GitHub Actions jobs in Modal sandboxes, GPUs included](https://dev.to/nedomas/github-actions-jobs-in-modal-sandboxes-gpus-included-22e3) · `dev.to devops`
+- ✍️ [Python for DevOps Engineers: Top 20 Advanced Interview Questions and Answers (81–100)](https://maliwaddevops.medium.com/python-for-devops-engineers-top-20-advanced-interview-questions-and-answers-81-100-b2388b24eafb) · `devops`
+- ✍️ [Why your emails land in spam (and how to check 100 domains in 1 minute)](https://dev.to/souleymzne1293/why-your-emails-land-in-spam-and-how-to-check-100-domains-in-1-minute-1fco) · `dev.to devops`
+- ✍️ [Python for DevOps Engineers: Top 20 Advanced Interview Questions and Answers (61–80)](https://maliwaddevops.medium.com/python-for-devops-engineers-top-20-advanced-interview-questions-and-answers-61-80-6363b9fbc788) · `devops`
+- ✍️ [Shipping a Flutter release checklist as code with flutter_preflight](https://medium.com/@melbinbabu66/shipping-a-flutter-release-checklist-as-code-with-flutter-preflight-eebab4f95167) · `devops`
+- ✍️ [AIOps & AI-Assisted DevOps: Where LLMs Actually Help (and Where They Don't)](https://dev.to/sri2614/aiops-ai-assisted-devops-where-llms-actually-help-and-where-they-dont-2e0i) · `dev.to devops`
+- ✍️ [Python for DevOps Engineers: Top 20 Interview Questions and Answers (41–60)](https://maliwaddevops.medium.com/python-for-devops-engineers-top-20-interview-questions-and-answers-41-60-652dc866357b) · `devops`
+- ✍️ [Human approval for AI agents: what to gate and why](https://dev.to/sontosh_bhandari_ebd47e9d/human-approval-for-ai-agents-what-to-gate-and-why-369b) · `dev.to devops`
+- ✍️ [Python for DevOps Engineers: Top 20 Advanced Interview Questions and Answers (21–40)](https://maliwaddevops.medium.com/python-for-devops-engineers-top-20-advanced-interview-questions-and-answers-21-40-c01670b21bed) · `devops`
+- ✍️ [Are you tired of having your applications break every time you try to deploy them?](https://medium.com/@ayub.shaik/are-you-tired-of-having-your-applications-break-every-time-you-try-to-deploy-them-5104ccea2db4) · `docker`
+- ✍️ [Top 20 Python Interview Questions and Answers for DevOps Engineers (2027–2028)](https://maliwaddevops.medium.com/top-20-python-interview-questions-and-answers-for-devops-engineers-2027-2028-8f07961594ea) · `devops`
+- ✍️ [Building a VPC with AWS CloudFormation: Infrastructure as Code, Part 2](https://medium.com/@marcxjimenez/building-a-vpc-with-aws-cloudformation-infrastructure-as-code-part-2-b0beb30ba9d7) · `aws`
+- ✍️ [10 Lessons From Running Java Services on Kubernetes for 5 Years](https://naveen-metta.medium.com/10-lessons-from-running-java-services-on-kubernetes-for-5-years-cabe7608768b) · `devops` `kubernetes`
+- ✍️ [Enterprise Composite Knowledge Platform — Azure + Hermes Architecture](https://dhirajpatra.medium.com/enterprise-composite-knowledge-platform-azure-hermes-architecture-7bb2f0f0040e) · `azure`
+- ✍️ [Self-Healing Infrastructure and Availability Zone Failure Testing](https://medium.com/@vaikuntaraojagalingi/self-healing-infrastructure-and-availability-zone-failure-testing-5bc8b7bee5ec) · `aws` `sre`
+- ✍️ [Container Image Security Scanning and Policy-as-Code Pipeline](https://medium.com/@vaikuntaraojagalingi/container-image-security-scanning-and-policy-as-code-pipeline-8fbf0c70c585) · `aws` `devsecops`
+- ✍️ [Indie dev credits and free tiers: December 2026 roundup](https://dev.to/catking/indie-dev-credits-and-free-tiers-december-2026-roundup-4bpe) · `dev.to cloud`
+- ✍️ [TryHackMe / New York Flankees / Walkthrough](https://medium.com/@sornphut/tryhackme-new-york-flankees-walkthrough-16a266cbab85) · `docker`
+- ✍️ [Ingesting On-premise Data into GCP with Datastream](https://jayan-menon.medium.com/ingesting-on-premise-data-into-gcp-with-datastream-74dd016624b8) · `gcp` `google-cloud-platform`
+- ✍️ [GPU Spot Instances in December 2026: What the Discount Really Costs](https://dev.to/wayne_lay_957709c8ebac47a/gpu-spot-instances-in-december-2026-what-the-discount-really-costs-5ac8) · `dev.to cloud`
+- ✍️ [The Failure Got a New Name. The Fix Could Not Be Proven.](https://dantorbz.medium.com/the-failure-got-a-new-name-the-fix-could-not-be-proven-599a9772e4f5) · `sre`
+- ✍️ [Graceful Shutdown in Go: The Pattern Every Service Needs](https://medium.com/@erwindev/graceful-shutdown-in-go-the-pattern-every-service-needs-cd01300506b1) · `kubernetes`
+- ✍️ [Day 10/24 — Building Docker Images: Build Context, Tags and Image Creation Explained](https://medium.com/@akulasaikiran/day-10-24-building-docker-images-build-context-tags-and-image-creation-explained-5f7fa2884c00) · `docker`
+- ✍️ [Kubernetes Architecture Explained: Pods, Sidecars, ReplicaSets, Services and the Control Plane](https://medium.com/@faslan2002rizni/kubernetes-architecture-explained-pods-sidecars-replicasets-services-and-the-control-plane-c0d0b303c5d4) · `devsecops` `kubernetes`
+- ✍️ [Mounting docker.sock Can Give a Container the Keys to Your Host](https://medium.com/devsecops-community/mounting-docker-sock-can-give-a-container-the-keys-to-your-host-d3814a027c0c) · `devsecops` `docker`
+- ✍️ [Claude Managed Agents on Amazon Bedrock: What the Preview Means for Developers](https://dev.to/tigersg527/claude-managed-agents-on-amazon-bedrock-what-the-preview-means-for-developers-373h) · `dev.to cloud`
+- ✍️ [Distributed Tracing with AWS X-Ray](https://medium.com/@vaikuntaraojagalingi/distributed-tracing-with-aws-x-ray-9c0a3ecb902d) · `aws`
+- 🛠 [GPT-6.3 Astra in GitHub Copilot](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/) · `GitHub`
+- 🛠 [Improvements to GitHub Copilot usage reporting](https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/) · `GitHub`
+- ✍️ [Free backend hosting: what a $0 PaaS plan can (and can't) run](https://dev.to/unbrokercloud/free-backend-hosting-what-a-0-paas-plan-can-and-cant-run-58g4) · `dev.to cloud`
 - 🚨 [Maintenance: BKK (Bangkok) on 2026-12-14](https://www.cloudflarestatus.com/incidents/l1wkgq6uldux) · `Cloudflare Status`
 - 🚨 [Maintenance: BUD (Budapest) on 2026-12-15](https://www.cloudflarestatus.com/incidents/879a31fnxoe4) · `Cloudflare Status`
 - ✍️ [When a Sleeping Worker Looks Like a Broken Tunnel](https://dev.to/hexisteme/when-a-sleeping-worker-looks-like-a-broken-tunnel-1an5) · `dev.to devops`
@@ -24,7 +74,9 @@ _Last updated: 2026-12-12 00:01 UTC · 3680 posts from the last 30 days_
 - ✍️ [A small-files workload with git clone](https://dev.to/princejwesley/a-small-files-workload-with-git-clone-34ke) · `dev.to devops`
 - ✍️ [A 404 Can Leave a Question Open](https://dev.to/ilya_mozerov_867dbdd91feb/a-404-can-leave-a-question-open-2d8h) · `dev.to devops`
 - ✍️ [Auditing Cursor & Claude Desktop mcp.json in 3 Seconds: 5 Live Leak Patterns (@oriancy/stackguard@0.3.3)](https://dev.to/oriancy/auditing-cursor-claude-desktop-mcpjson-in-3-seconds-5-live-leak-patterns-5edf) · `dev.to devops`
+- ✍️ [Chips, Quantum, Halal Lunch, and re:Play. My Whole re:Invent in One Story](https://medium.com/@syedomershah99/chips-quantum-halal-lunch-and-re-play-my-whole-re-invent-in-one-story-518c02eef2f9) · `aws`
 - ✍️ [An introduction to mountOS volumes](https://dev.to/princejwesley/an-introduction-to-mountos-volumes-446n) · `dev.to devops`
+- ✍️ [I Could Not Afford re:Invent. The All Builders Welcome Grant Got Me There](https://medium.com/@syedomershah99/i-could-not-afford-re-invent-the-all-builders-welcome-grant-got-me-there-18120bb40a45) · `aws`
 - ✍️ [Building and Securing an AI Car-Buying Agent with AWS Strands, Amazon Bedrock AgentCore, and CDK](https://medium.com/@cgtaylor.pe/building-and-securing-an-ai-car-buying-agent-with-aws-strands-amazon-bedrock-agentcore-and-cdk-db5f864aa6d2) · `aws` `devops`
 - ✍️ [We shipped three releases our users never got](https://medium.com/@iganapolsky_62116/we-shipped-three-releases-our-users-never-got-dae091cef5c5) · `devops`
 - ✍️ [Cloud Workload Security: Cloudflare frena las malas configuraciones antes del despliegue](https://dev.to/hlo21/cloud-workload-security-cloudflare-frena-las-malas-configuraciones-antes-del-despliegue-10m0) · `dev.to cloud` `dev.to devops`
