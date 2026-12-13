@@ -1,12 +1,48 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-13 00:01 UTC · 3881 posts from the last 30 days_
+_Last updated: 2026-12-13 03:40 UTC · 3916 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2026-12-13
 
+- ✍️ [Your Code Passes Review and Still Gets OOM-Killed: Catching Production Outages in CI with SastOps](https://dev.to/c_tunmai_4cc3b839b99d/your-code-passes-review-and-still-gets-oom-killed-catching-production-outages-in-ci-with-sastops-22o3) · `dev.to devops`
+- ✍️ [Catch Visual Regressions After Every Deploy: Screenshot Diffs in 70 Lines of Python](https://dev.to/robert_screenshotrender/catch-visual-regressions-after-every-deploy-screenshot-diffs-in-70-lines-of-python-529k) · `dev.to devops`
+- ✍️ [Low-Cost SaaS Stack: Lessons From a $17k Reddit Post](https://dev.to/kawakistudios/low-cost-saas-stack-lessons-from-a-17k-reddit-post-2d7h) · `dev.to cloud`
+- ✍️ [Google amplia o SynthID Detector para ler credenciais C2PA](https://dev.to/guiadeti/google-amplia-o-synthid-detector-para-ler-credenciais-c2pa-1obf) · `dev.to cloud`
+- ✍️ [TOP 20 GO (GOLANG) INTERVIEW QUESTIONS AND ANSWERS (41–60)](https://maliwaddevops.medium.com/top-20-go-golang-interview-questions-and-answers-41-60-ff3095e7253c) · `devops`
+- ✍️ [How to Ship a Protected Commercial Python SDK or Importable Library to Enterprise Customers](https://dev.to/pykevlar/how-to-ship-a-protected-commercial-python-sdk-or-importable-library-to-enterprise-customers-532e) · `dev.to devops`
+- ✍️ [TOP 20 GO (GOLANG) INTERVIEW QUESTIONS AND ANSWERS (21–40)](https://maliwaddevops.medium.com/top-20-go-golang-interview-questions-and-answers-21-40-4c75fa653540) · `devops`
+- ✍️ [Useful question for anyone building booking automations: how do you stop a test run from reaching real calendars and real SMS numbers? The guard-where-the-credentials-live idea in this thread is worth stealing.](https://dev.to/ajirichest/useful-question-for-anyone-building-booking-automations-how-do-you-stop-a-test-run-from-reaching-4iic) · `dev.to devops`
+- ✍️ [TOP 20 GO (GOLANG) INTERVIEW QUESTIONS AND ANSWERS](https://maliwaddevops.medium.com/top-20-go-golang-interview-questions-and-answers-a8c0aaf4d415) · `devops`
+- ✍️ [(2026-12-13) Three Critical Vulnerabilities with CVSS 9.8 Added to CISA KEV](https://dev.to/jeff_shin/2026-12-13-three-critical-vulnerabilities-with-cvss-98-added-to-cisa-kev-3b61) · `dev.to devops`
+- ✍️ [Free tools for students: Azure, VS Code, GitHub and Microsoft Learn](https://dev.to/sodhuumendsanaaoss/free-tools-for-students-azure-vs-code-github-and-microsoft-learn-4d0b) · `dev.to cloud`
+- ✍️ [Evals in the AI-DLC and the Enterprise: Evals for Software Engineers, Part 3](https://medium.com/@adnanmasood/evals-in-the-ai-dlc-and-the-enterprise-evals-for-software-engineers-part-3-6f8e37bd0b18) · `devops`
+- ✍️ [The Infinite Gateway: Deconstructing Wildcard DNS Search Poisoning!](https://dev.to/alirezaai/the-infinite-gateway-deconstructing-wildcard-dns-search-poisoning-14og) · `dev.to devops`
+- ✍️ [Cloudflare will stop offering 1.1.1.1 in Belgium on January 2, 2027, citing a court order](https://dev.to/coldcasetech/cloudflare-will-stop-offering-1111-in-belgium-on-january-2-2027-citing-a-court-order-478a) · `dev.to cloud`
+- ✍️ [Why I kept the LLM out of my Kubernetes security checks](https://medium.com/@durgaprasadsunkara55/why-i-kept-the-llm-out-of-my-kubernetes-security-checks-75d7e48a60ea) · `devops` `devsecops` `kubernetes`
+- ✍️ [I Automated Checking for a Free NatBox VPS Every Hour. Here's What Actually Happens.](https://dev.to/tyngsun23/i-automated-checking-for-a-free-natbox-vps-every-hour-heres-what-actually-happens-1d1l) · `dev.to cloud` `dev.to devops`
+- ✍️ [Building a RAG Assistant for Network Operations Runbooks](https://dev.to/pmpdilshan/building-a-rag-assistant-for-network-operations-runbooks-4lg5) · `dev.to devops`
+- ✍️ [Burn-Rate Alerting: SLO Math That Doesn't Page You for Nothing](https://dev.to/sri2614/burn-rate-alerting-slo-math-that-doesnt-page-you-for-nothing-5gh9) · `dev.to devops`
+- ✍️ [Cron started the process. That is not success.](https://dev.to/ameenusman/cron-started-the-process-that-is-not-success-3i96) · `dev.to devops`
+- ✍️ [Kubernetes: separa timeout y fallo de email](https://dev.to/alexcarteruk/kubernetes-separa-timeout-y-fallo-de-email-2n2g) · `dev.to devops`
+- ✍️ [Cloudflare R2 Is Raising Storage Prices 23% in 2027: 1TB to 50TB TCO vs Bunny, Backblaze B2, Wasabi and S3](https://dev.to/priceory/cloudflare-r2-is-raising-storage-prices-23-in-2027-1tb-to-50tb-tco-vs-bunny-backblaze-b2-wasabi-57gb) · `dev.to cloud`
+- ✍️ [Day 11/24 — Docker Image Layers and Caching: How to Build Images Faster](https://medium.com/@akulasaikiran/day-11-24-docker-image-layers-and-caching-how-to-build-images-faster-3bcfa2b63505) · `devops`
+- ✍️ [AI-Powered Log Analysis: How We Cut Debugging Time by 40%](https://medium.com/@erwindev/ai-powered-log-analysis-how-we-cut-debugging-time-by-40-ffbf6cac088b) · `devops`
+- ✍️ [My Microsoft Azure Learning Journey: Step-by-Step Guide to Creating Users and Implementing RBAC](https://dev.to/oduneye_olawale_2d8365878/my-microsoft-azure-learning-journey-step-by-step-guide-to-creating-users-and-implementing-rbac-56n) · `dev.to cloud`
+- ✍️ [GPU Cloud Pricing Comparison for December 2026: Six Providers, One Table](https://dev.to/wayne_lay_957709c8ebac47a/gpu-cloud-pricing-comparison-for-december-2026-six-providers-one-table-1hg7) · `dev.to cloud`
+- ✍️ [Procesamiento en Tiempo Real con Spark y Kafka](https://medium.com/@alejandrof.davila_9704/procesamiento-en-tiempo-real-con-spark-y-kafka-0aaa66267597) · `docker`
+- ✍️ [Harness Engineering for Beginners — Beyond the Model](https://devopslearning.medium.com/harness-engineering-for-beginners-beyond-the-model-04d37c6d5578) · `devops`
+- ✍️ [Building a Secure Automated Backup and Audit Logging System on AWS](https://medium.com/@olatujaoyinkansola/building-a-secure-automated-backup-and-audit-logging-system-on-aws-c392874de601) · `aws` `devops`
+- ✍️ [Architecting Kubernetes from First Principles: What If We Had to Build It from Scratch?](https://medium.com/@scharantejams/architecting-kubernetes-from-first-principles-what-if-we-had-to-build-it-from-scratch-b7afe37645bf) · `kubernetes`
+- ✍️ [¿Multi-AZ o Read Replica? La pregunta de SAA-C03 que confunde a casi todos](https://medium.com/@thestringskey/multi-az-o-read-replica-la-pregunta-de-saa-c03-que-confunde-a-casi-todos-f97db1beaf86) · `aws`
+- ✍️ [Production Alerting and On-Call Architecture](https://medium.com/@vaikuntaraojagalingi/production-alerting-and-on-call-architecture-cfee98510087) · `aws` `devops` `sre`
+- ✍️ [Building a Real-Time Healthcare Data Pipeline Using Amazon Kinesis Data Streams and Amazon Data…](https://medium.com/@jaweriaaslam1/building-a-real-time-healthcare-data-pipeline-using-amazon-kinesis-data-streams-and-amazon-data-348b40b2e77a) · `aws`
+- ✍️ [Cloud Migration Checklist for Northern Virginia Businesses: 12 Steps to Move Without Downtime](https://dev.to/nova_ascenddynamics_7873/cloud-migration-checklist-for-northern-virginia-businesses-12-steps-to-move-without-downtime-3i42) · `dev.to cloud`
+- ✍️ [AWS Certified Generative AI Developer — Professional: 15 Sample Questions with Answers](https://medium.com/@zaydislam25/aws-certified-generative-ai-developer-professional-15-sample-questions-with-answers-df8211511e79) · `aws`
+- ✍️ [Heroku to AWS Migration: Plan, Cost and Timeline](https://dev.to/kestronai/heroku-to-aws-migration-plan-cost-and-timeline-oe4) · `dev.to cloud`
+- ✍️ [How I Kept Qwen Warm While Teaching My DGX Spark to Sing](https://medium.com/@dorangao/how-i-kept-qwen-warm-while-teaching-my-dgx-spark-to-sing-1bbc45c2c1f8) · `kubernetes`
 - 🚨 [Maintenance: SCL (Santiago) on 2026-12-17](https://www.cloudflarestatus.com/incidents/iewf2xecgane) · `Cloudflare Status`
 
 ## 2026-12-12
@@ -3979,4 +4015,3 @@ Run your ML in Fabric on Snowflake Data](https://blog.infostrux.com/snowflake-op
 - ☁️ [China Unicom and Huawei Build the Industry's First Dual Ten-Gigabit Smart Thermal Power Private Network](https://www.huawei.com/en/news/2026/11/5ga-10gigabit-thermal) · `Huawei` `Huawei News`
 - 🛠 [Introducing Spend Management: Spending limits and alerts for Cloudflare](https://blog.cloudflare.com/spend-management/) · `Cloudflare`
 - ☁️ [Google Cloud: Access Approval Feature Cloud Quotas is generally available ( GA ). Access Transparency Feature Cloud Quotas i](https://docs.cloud.google.com/release-notes#November_13_2026) · `Google Cloud`
-- ☁️ [AWS Graviton support for Java in AWS Transform continuous modernization](https://aws.amazon.com/blogs/devops/aws-graviton-support-for-java-in-aws-transform-continuous-modernization/) · `AWS`
