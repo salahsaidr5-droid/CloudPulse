@@ -1,17 +1,58 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-14 00:01 UTC · 4077 posts from the last 30 days_
+_Last updated: 2026-12-14 03:01 UTC · 4118 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2026-12-14
 
+- ✍️ [Automated TLS Certificate Renewal, SAN Validation & Domain Expiry](https://dev.to/hostingpodium/automated-tls-certificate-renewal-san-validation-domain-expiry-2413) · `dev.to devops`
+- ✍️ [Microsoft restores Azure service after global outage](https://dev.to/hacksgr/microsoft-restores-azure-service-after-global-outage-2mc0) · `dev.to cloud`
+- ✍️ [`sed -i` did not edit my file: 9 things that changed when the inode was replaced](https://dev.to/autocatsol/sed-i-did-not-edit-my-file-9-things-that-changed-when-the-inode-was-replaced-2cc9) · `dev.to devops`
+- ✍️ [azure went down in 58 regions and ppl still said “just go multi-region”](https://levelup.gitconnected.com/azure-went-down-in-58-regions-and-ppl-still-said-just-go-multi-region-19b7818aefa8) · `azure`
+- ✍️ [OpenAI Shut Down gpt-5 and o3: Exact GPT-6 Migration Math + 3 Jan 2027 AI & Cloud Billing Cliffs](https://dev.to/priceory/openai-shut-down-gpt-5-and-o3-exact-gpt-6-migration-math-3-jan-2027-ai-cloud-billing-cliffs-5bk5) · `dev.to cloud`
+- ✍️ [Show DEV: DevsFTP v3.0.0 — Free Dual-Pane SFTP, Multi-Cloud Client & In-Process S3/SSH Terminal](https://dev.to/devsftp/show-dev-devsftp-v300-free-dual-pane-sftp-multi-cloud-client-in-process-s3ssh-terminal-28eg) · `dev.to cloud`
+- ✍️ [vLLM vs Hugging Face TGI: which LLM server should you use?](https://dev.to/viswaretas_kotra/vllm-vs-hugging-face-tgi-which-llm-server-should-you-use-4f3l) · `dev.to devops`
+- ✍️ [Using Temporal AI to Understand How Cyber Threats Develop Over Time](https://mahi-pal-singh.medium.com/using-temporal-ai-to-understand-how-cyber-threats-develop-over-time-9bff7ac335f4) · `cloud-security`
+- ✍️ [IaaS, PaaS o SaaS: la pregunta del AZ-900 que se responde con tacos](https://medium.com/@thestringskey/iaas-paas-o-saas-la-pregunta-del-az-900-que-se-responde-con-tacos-f0a9cb3c2e76) · `azure`
+- ✍️ [¿Azure Policy o RBAC? La pregunta del AZ-900 que se confunde en el examen](https://medium.com/@thestringskey/azure-policy-o-rbac-la-pregunta-del-az-900-que-se-confunde-en-el-examen-cb2fabe05a99) · `azure`
+- ✍️ [Backups You Can Actually See: restic, Backrest, and Your Own VPS](https://dev.to/deployinstant/backups-you-can-actually-see-restic-backrest-and-your-own-vps-2fhp) · `dev.to devops`
+- ✍️ [Every App, One Login: Putting authentik in Front of Your Stack](https://dev.to/deployinstant/every-app-one-login-putting-authentik-in-front-of-your-stack-43cb) · `dev.to devops`
+- ✍️ [Enterprise Multi-Account KMS and Cost Governance Architecture](https://medium.com/@vaikuntaraojagalingi/enterprise-multi-account-kms-and-cost-governance-architecture-1096054f72c0) · `aws` `devops`
+- ✍️ [Google Cloud Cost, Part 3: Pay Less for the Same BigQuery Storage](https://medium.com/google-cloud/google-cloud-cost-part-3-pay-less-for-the-same-bigquery-storage-eb8f57c7b4f5) · `google-cloud-platform`
+- ✍️ [Outbound Webhook Delivery, Retries & Backoff: Preventing Redirect Loops, Silent `2xx` Corruption, and Noisy-Neighbor](https://dev.to/instawebhook/outbound-webhook-delivery-retries-backoff-preventing-redirect-loops-silent-2xx-corruption-1h84) · `dev.to devops`
+- ✍️ [Incident Command: Severity, Roles & Communication](https://dev.to/sri2614/incident-command-severity-roles-communication-gm5) · `dev.to devops`
+- ✍️ [llm-d Deep Dive M03: The journey of one request](https://gyliu513.medium.com/llm-d-deep-dive-m03-the-journey-of-one-request-cf5f403c44a6) · `kubernetes`
+- ✍️ [llm-d Deep Dive T02: Envoy ext_proc](https://gyliu513.medium.com/llm-d-deep-dive-t02-envoy-ext-proc-1ee93a2d231c) · `kubernetes`
+- ✍️ [WebSocket Through a Proxy Fails in Three Places. Your Error Message Names None of Them](https://dev.to/socks5ip/websocket-through-a-proxy-fails-in-three-places-your-error-message-names-none-of-them-1h71) · `dev.to devops`
+- ✍️ [The Cheapest Way to Rent a GPU in December 2026: Four Paths, Ranked by Cost](https://dev.to/wayne_lay_957709c8ebac47a/the-cheapest-way-to-rent-a-gpu-in-december-2026-four-paths-ranked-by-cost-479i) · `dev.to cloud`
+- ✍️ [How to Check Whether a Project Actually Delivered What It Committed (2026): Build a Commitment Ledger, Keep Plans Apart From Proof](https://dev.to/agentworkshop/how-to-check-whether-a-project-actually-delivered-what-it-committed-2026-build-a-commitment-3fdf) · `dev.to devops`
+- ✍️ [MASTER CLOSED TESTER - ANDROID APP TESTING SERVICE](https://medium.com/@jasamasterclosedtester/master-closed-tester-android-app-testing-service-dc9d0ca49d61) · `devops`
+- ✍️ [Solana Pulse is back online: what I rebuilt, and what I'd do differently](https://dev.to/timothymycompc/solana-pulse-is-back-online-what-i-rebuilt-and-what-id-do-differently-3kej) · `dev.to devops`
+- ✍️ [Day 12/24 — Docker Multi-Stage Builds: Create Smaller Production Images](https://medium.com/@akulasaikiran/day-12-24-docker-multi-stage-builds-create-smaller-production-images-d7fd2bec7cde) · `docker`
+- ✍️ [Operating Tool-Using AI Agents: An Incident Runbook, a Decision Log, and a Permission Matrix](https://dev.to/agentopskit_25/operating-tool-using-ai-agents-an-incident-runbook-a-decision-log-and-a-permission-matrix-4l28) · `dev.to devops`
+- ✍️ [Improving the Reliability of Karrot’s Inbound Traffic: Troubleshooting Timeouts Across HAProxy →…](https://medium.com/daangn/improving-the-reliability-of-karrots-inbound-traffic-troubleshooting-timeouts-across-haproxy-31b360e38489) · `aws`
+- ✍️ [Critical CVEs this week: 7 December to 13 December 2026 (9 vulnerabilities)](https://dev.to/beamreachcloud/critical-cves-this-week-7-december-to-13-december-2026-9-vulnerabilities-48l3) · `dev.to devops`
+- ✍️ [Whitelisting IP Addresses To Allow Customers To Access NGINX Server](https://medium.com/@ernestgibbsiii/whitelisting-ip-addresses-to-allow-customers-to-access-nginx-server-ac3578f8587e) · `aws` `docker`
+- ✍️ [Don‘t Lose Your AI Agent: Back Up Hermes Agent to OneDrive with Restic and Rclone](https://medium.com/@md.hasan/don-t-lose-your-ai-agent-back-up-hermes-agent-to-onedrive-with-restic-and-rclone-418ee7161d04) · `devops` `docker`
+- ✍️ [Your Kubernetes Cluster Is Mostly Idle — and You’re Paying for It](https://medium.com/@sasmita016/your-kubernetes-cluster-is-mostly-idle-and-youre-paying-for-it-4e72b910b870) · `kubernetes`
+- ✍️ [Six days watching the natbox drop: an honest field report from mainland China](https://dev.to/youjinpixe/six-days-watching-the-natbox-drop-an-honest-field-report-from-mainland-china-2njo) · `dev.to cloud`
+- ✍️ [AWS price changes this week, with Azure and Google Cloud: 7 December to 13 December 2026 (9 items)](https://dev.to/beamreachcloud/aws-price-changes-this-week-with-azure-and-google-cloud-7-december-to-13-december-2026-9-items-4bhc) · `dev.to cloud`
+- ✍️ [Watch Your CPU Frequency and Governor Live](https://linuxteck.medium.com/watch-your-cpu-frequency-and-governor-live-ec8accec4790) · `devops`
+- ✍️ [Tariffs Don’t Hit Every Trim Equally: Agentic AI for Automotive Trim-Mix Planning on AWS](https://medium.com/@vijay.v.gokarn/tariffs-dont-hit-every-trim-equally-agentic-ai-for-automotive-trim-mix-planning-on-aws-4b31baa74d2c) · `aws`
+- ✍️ [Why Does an Azure Pipelines Stage Run After a Failure?](https://medium.com/@learningpathx/why-does-an-azure-pipelines-stage-run-after-a-failure-e78f422c8b0f) · `devops`
+- ✍️ [Kokodak Winter Mode: Winter Break Crawl, URL Frontier & Batch PageRank Audit](https://dispatch.jsipe.com/kokodak-winter-mode-winter-break-crawl-url-frontier-batch-pagerank-audit-56a1c6358b87) · `devops`
+- ✍️ [My Kubernetes CronJob Sent the Weekly Report Twice. concurrencyPolicy: Forbid Didn’t Stop It](https://arnab-k.medium.com/my-kubernetes-cronjob-sent-the-weekly-report-twice-concurrencypolicy-forbid-didnt-stop-it-18da9f258feb) · `kubernetes`
+- ✍️ [AI-DLC: How to Scope and Split Work So Your Team Ships in Days, Not Sprints](https://medium.com/@squalliahmed/ai-dlc-how-to-scope-and-split-work-so-your-team-ships-in-days-not-sprints-9f3b67e17b1b) · `aws`
+- ✍️ [Your Controls Should Be Testable: What GRC Can Borrow from Software Engineering](https://medium.com/@neviarrawlinson/your-controls-should-be-testable-what-grc-can-borrow-from-software-engineering-88806d4aedbe) · `devops`
+- ✍️ [The Boundary Was the GPU Driver: One Container, a Hypervisor, and Seven Million Records](https://dev.to/dohyeontech/the-boundary-was-the-gpu-driver-one-container-a-hypervisor-and-seven-million-records-560i) · `dev.to cloud`
 - ✍️ [When a File Cleanup Job Should Leave Every Candidate in Place](https://dev.to/hexisteme/when-a-file-cleanup-job-should-leave-every-candidate-in-place-lii) · `dev.to devops`
 
 ## 2026-12-13
 
 - ✍️ [set -e let 17 of 36 failing scripts keep going, and every exemption was documented](https://dev.to/autocatsol/set-e-let-17-of-36-failing-scripts-keep-going-and-every-exemption-was-documented-33df) · `dev.to devops`
+- ✍️ [Confidential AI Penetration Testing in an Intel TDX Enclave: How FlyMy Aegis Works](https://medium.com/flymy-ai/confidential-ai-penetration-testing-in-an-intel-tdx-enclave-how-flymy-aegis-works-6cf816e1d70e) · `devsecops`
 - ✍️ [156 companies hiring platform engineers on Kubernetes: the rest of the stack they ask for](https://dev.to/japan_data/156-companies-hiring-platform-engineers-on-kubernetes-the-rest-of-the-stack-they-ask-for-1727) · `dev.to devops`
 - ✍️ [Claude Code 2.1.346: Three Ways a Nightly Agent Dies Quietly](https://medium.com/@kay504839/claude-code-2-1-346-three-ways-a-nightly-agent-dies-quietly-6a586cd0905a) · `devops`
 - ✍️ [Ditch the Token Bill: Architecting a Sovereign, CLI-First AI Pair Programmer on AWS EC2](https://medium.com/@TheContainerCraftsman/ditch-the-token-bill-architecting-a-sovereign-cli-first-ai-pair-programmer-on-aws-ec2-79f42700bab6) · `aws`
@@ -31,6 +72,7 @@ _Last updated: 2026-12-14 00:01 UTC · 4077 posts from the last 30 days_
 - ✍️ [The First 15 Minutes of a Production Incident: A Senior On-Call Engineer’s Guide](https://devrimozcay.medium.com/the-first-15-minutes-of-a-production-incident-a-senior-on-call-engineers-guide-46973dccde58) · `devops`
 - ✍️ [Docker Compose in Production: Where It Works and Where It Stops Being Enough](https://medium.com/@analytics_84469/docker-compose-in-production-4612b621daf0) · `devops` `docker`
 - ✍️ [Daily Dose of DevOps — Developer portal: across dev, test, and production](https://dev.to/marco13moo/daily-dose-of-devops-developer-portal-across-dev-test-and-production-4kai) · `dev.to devops`
+- ✍️ [HCP Terraform is offline and the data scope is unsaid: keep your state yours](https://medium.com/@galascribe/hcp-terraform-is-offline-and-the-data-scope-is-unsaid-keep-your-state-yours-8cdcff44117e) · `terraform`
 - ✍️ [Kubernetes Production Debugging Interview Questions That Reveal Who Has Been On Call](https://blog.devops.dev/kubernetes-production-debugging-interview-questions-that-reveal-who-has-been-on-call-aee3df6d75cf) · `kubernetes`
 - ✍️ [Could you run your infrastructure if your Terraform host went dark?](https://dev.to/galascribe/could-you-run-your-infrastructure-if-your-terraform-host-went-dark-4bpa) · `dev.to devops`
 - ✍️ [NGINX 502 and 504 Errors: A Field Guide to Upstream Failures](https://dev.to/sovrab/nginx-502-and-504-errors-a-field-guide-to-upstream-failures-2o1p) · `dev.to devops`
@@ -4177,4 +4219,3 @@ Run your ML in Fabric on Snowflake Data](https://blog.infostrux.com/snowflake-op
 ## 2026-11-14
 
 - ☁️ [Google Cloud: Access Approval Feature Service Usage is generally available ( GA ). Access Transparency Feature Service Usage](https://docs.cloud.google.com/release-notes#November_14_2026) · `Google Cloud`
-- 🚨 [Storage Network Maintenance Ongoing in TOR1](https://status.digitalocean.com/incidents/rc8fz6zchslb) · `DigitalOcean Status`
