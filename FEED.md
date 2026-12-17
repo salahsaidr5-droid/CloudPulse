@@ -1,12 +1,119 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-17 04:06 UTC · 5030 posts from the last 30 days_
+_Last updated: 2026-12-17 12:01 UTC · 5137 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2026-12-17
 
+- ✍️ [Gemini Decision 2: The Evolution of Decision Intelligence for Enterprise AI Agents](https://medium.com/@jitu028/gemini-decision-2-the-evolution-of-decision-intelligence-for-enterprise-ai-agents-ae50be766438) · `gcp`
+- 🚨 [Maintenance: MNL (Manila) on 2026-12-17](https://www.cloudflarestatus.com/incidents/3j39t7vna3py) · `Cloudflare Status`
+- 🚨 [Maintenance: LYS (Lyon) on 2026-12-17](https://www.cloudflarestatus.com/incidents/3qs2mpxvnvx3) · `Cloudflare Status`
+- 🚨 [Maintenance: OTP (Bucharest) on 2026-12-18](https://www.cloudflarestatus.com/incidents/tzeoxbi5vmtp) · `Cloudflare Status`
+- 🚨 [Maintenance: ARN (Stockholm) on 2026-12-18](https://www.cloudflarestatus.com/incidents/w3xlis6ze2xj) · `Cloudflare Status`
+- 🚨 [Maintenance: MAA (Chennai) on 2026-12-17](https://www.cloudflarestatus.com/incidents/fm81axy2dtu5) · `Cloudflare Status`
+- 🚨 [Maintenance: DEL (New Delhi) on 2026-12-17](https://www.cloudflarestatus.com/incidents/1x0bb4gv4a5e) · `Cloudflare Status`
+- ✍️ [Checking DigitalOcean's new pricing API against a real Droplet](https://dev.to/alexgeorgiev17/checking-digitaloceans-new-pricing-api-against-a-real-droplet-55fg) · `dev.to cloud` `dev.to devops`
+- ✍️ [Audit Your Site's Security With curl: Headers, DNS and Exposed Files](https://dev.to/noor4tech/audit-your-sites-security-with-curl-headers-dns-and-exposed-files-lbo) · `dev.to devops`
+- ✍️ [Private endpoints bypassing your Azure firewall? Turn on network policies](https://medium.com/@antoine.loizeau/private-endpoints-bypassing-your-azure-firewall-turn-on-network-policies-291bf0f94239) · `azure` `cloud-security`
+- ✍️ [Free message queue tiers: what to check before your first job depends on one](https://dev.to/daymethod/free-message-queue-tiers-what-to-check-before-your-first-job-depends-on-one-38pg) · `dev.to cloud`
+- ✍️ [Finding your Azure App Service hybrid connections, and what to replace them with](https://medium.com/@antoine.loizeau/finding-your-azure-app-service-hybrid-connections-and-what-to-replace-them-with-e308be9dc2f4) · `azure`
+- ✍️ [Google Cloud Platform for Beginners: A Complete Getting Started Guide](https://medium.com/@fastservices166/google-cloud-platform-for-beginners-a-complete-getting-started-guide-1c921138a9a5) · `google-cloud-platform`
+- ✍️ [Letting an AI coding agent near production: 6 questions to ask your deploy tool](https://dev.to/unrenthq/letting-an-ai-coding-agent-near-production-6-questions-to-ask-your-deploy-tool-oi9) · `dev.to devops`
+- ✍️ [Logic Apps: fixing “Access Policies are missing” on API connections](https://medium.com/@antoine.loizeau/logic-apps-fixing-access-policies-are-missing-on-api-connections-6832f1795651) · `azure`
+- ✍️ [How I Upgrade Self-Hosted Supabase Without Losing Data](https://dev.to/taoufiqlotfi/how-i-upgrade-self-hosted-supabase-without-losing-data-c23) · `dev.to devops`
+- ✍️ [I took the long way into engineering management](https://mingteoh.medium.com/i-took-the-long-way-into-engineering-management-e3545e25c385) · `devops`
+- ✍️ [IPv6-only VNet peering: the way out when your IPv4 ranges overlap](https://medium.com/@antoine.loizeau/ipv6-only-vnet-peering-the-way-out-when-your-ipv4-ranges-overlap-0d78b5e03f77) · `azure` `terraform`
+- ✍️ [Terraform Provider.tf — Top 20 Advanced MNC Interview Questions and Answers (21–40)](https://maliwaddevops.medium.com/terraform-provider-tf-top-20-advanced-mnc-interview-questions-and-answers-21-40-7567c93075ac) · `devops` `terraform`
+- ✍️ [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@cumipijakud022/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-0529f917798b) · `devops`
+- ✍️ [Self-Hosting n8n vs. n8n Cloud vs. Make.com + LLM API TCO: The Exact Math](https://dev.to/nguyen_huy_5aede44ac3fdc4/self-hosting-n8n-vs-n8n-cloud-vs-makecom-llm-api-tco-the-exact-math-2cpo) · `dev.to devops`
+- ✍️ [My CI pipeline forgot every outage, so I gave it Hindsight](https://medium.com/@gnithin194/my-ci-pipeline-forgot-every-outage-so-i-gave-it-hindsight-a64d819752a4) · `devops`
+- ✍️ [VMware Tanzu Platform: Kurumsal Uygulama Modernizasyonu ve DevSecOps](https://blog.volthread.com/vmware-tanzu-platform-kurumsal-uygulama-modernizasyonu-ve-devsecops-312b0c6dfcf0) · `devops`
+- ✍️ [Dirty Wrap (CVE-2026-145930): Check And Fix Docker Hosts](https://medium.com/@rahul.fiem/dirty-wrap-cve-2026-145930-check-and-fix-docker-hosts-85d02b830af4) · `devops` `docker`
+- ✍️ [Terraform provider.tf — Top 20 Advanced MNC Interview Questions and Answers](https://maliwaddevops.medium.com/terraform-provider-tf-top-20-advanced-mnc-interview-questions-and-answers-4f4e85bc1667) · `devops` `terraform`
+- ✍️ [Automating Flutter Pre-Release Audits, Build Bumps & Changelogs — Open-Sourcing flutter-ship-cli v1.](https://medium.com/@ishaq.info1/automating-flutter-pre-release-audits-build-bumps-changelogs-open-sourcing-flutter-ship-cli-v1-59070523ee42) · `devops`
+- ✍️ [Sync Is Not Backup: What a Small Business Should Protect First](https://dev.to/ringstackmagazine/sync-is-not-backup-what-a-small-business-should-protect-first-1c5o) · `dev.to cloud`
+- ✍️ [Building PurpleOps: End-to-End Purple Team, Splunk SIEM, Sigma Rules & Mini-SOAR Lab](https://dev.to/anshulsharmaofficial/building-purpleops-end-to-end-purple-team-splunk-siem-sigma-rules-mini-soar-lab-3gja) · `dev.to devops`
+- ✍️ [What Changed? How to Turn a Long Hunt into a Quick Look](https://medium.com/@dksmanimendra0/what-changed-how-to-turn-a-long-hunt-into-a-quick-look-253e61de66ba) · `devops`
+- ✍️ [Your AI agent will run rm -rf one day. Here's where it should be standing when it does.](https://dev.to/ajay_kumar_devops/your-ai-agent-will-run-rm-rf-one-day-heres-where-it-should-be-standing-when-it-does-lb0) · `dev.to devops`
+- ✍️ [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@uyefatura421/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-a8e2df867261) · `devops`
+- ✍️ ["Can you forward me the OTP?" How we stopped sharing one inbox for dev logins](https://dev.to/wallravit/can-you-forward-me-the-otp-how-we-stopped-sharing-one-inbox-for-dev-logins-jfj) · `dev.to devops`
+- ✍️ [Kubernetes CI: A Lease-Safe Email Fixture Registry](https://dev.to/jasonmills94/kubernetes-ci-a-lease-safe-email-fixture-registry-2370) · `dev.to devops`
+- ✍️ [Edit Word Documents using REST API in Node.js](https://dev.to/groupdocs-cloud/edit-word-documents-using-rest-api-in-nodejs-4i7d) · `dev.to cloud`
+- ✍️ [7 ways to install and update APKs across many Android devices](https://dev.to/ashish_mehra_18355b5db141/7-ways-to-install-and-update-apks-across-many-android-devices-2jf3) · `dev.to devops`
+- ✍️ [Terraform variables.tf Part 10 Questions 181–200: Top 20 Advanced MNC Interview Questions & Answers](https://maliwaddevops.medium.com/terraform-variables-tf-part-10-questions-181-200-top-20-advanced-mnc-interview-questions-answers-70641f2c2a3e) · `terraform`
+- ✍️ [One Customer Deleted Their Data. Why Does Your Recovery Plan Punish Everyone Else?](https://aws.plainenglish.io/one-customer-deleted-their-data-why-does-your-recovery-plan-punish-everyone-else-781834cdb4f4) · `aws`
+- ✍️ [Engineering an Automated Container Security Pipeline](https://dev.to/iamenr0s/engineering-an-automated-container-security-pipeline-2jik) · `dev.to devops`
+- ✍️ [Self-hosting our image pipeline and signing our video URLs](https://dev.to/josipcodes/self-hosting-our-image-pipeline-and-signing-our-video-urls-55fm) · `dev.to devops`
+- ✍️ [Terraform variables.tf](https://maliwaddevops.medium.com/terraform-variables-tf-bd92d543c72c) · `terraform`
+- ✍️ [Why Docker Reinstalls Your Dependencies on Every Build, and 5 Ways to Fix It](https://medium.com/@tutorialsmaniatp/why-docker-reinstalls-your-dependencies-on-every-build-and-5-ways-to-fix-it-5f5d85d176ed) · `docker`
+- ✍️ [Ceph Storage for Private Cloud](https://dev.to/shuvo_h/ceph-storage-for-private-cloud-46c2) · `dev.to cloud`
+- ✍️ [Azure AI Gateway: one shared gateway, projects that deploy on their own](https://medium.com/@antoine.loizeau/azure-ai-gateway-one-shared-gateway-projects-that-deploy-on-their-own-cad9fcba4baa) · `azure` `terraform`
+- ✍️ [Benchmarking AWS Glue 6.1: Spark ETL Performance and Cost Optimization](https://medium.com/@omayr.qureshi/benchmarking-aws-glue-6-1-spark-etl-performance-and-cost-optimization-c29de22c27fb) · `aws`
+- ✍️ [The New Azure VM Is Up to 50% Faster and Costs 40% More. Will Your Bill Drop?](https://medium.com/codex/azure-cobalt-200-vs-cobalt-100-cost-performance-936e15aa56ec) · `azure`
+- ✍️ [Copilot, Not Autopilot](https://medium.com/@Sunil_Naga/copilot-not-autopilot-18cde337875a) · `sre`
+- ✍️ [Free IT & Telecom Calculators: Uptime, Bandwidth, RAID, Server Sizing & Cloud Cost (60 Tools)](https://dev.to/bellal_hossain_057bfd620a/free-it-telecom-calculators-uptime-bandwidth-raid-server-sizing-cloud-cost-60-tools-c51) · `dev.to cloud`
+- ✍️ [Terraform variables.tf — Part 8 Top 20 Advanced MNC Interview Questions and Answers (141–160)](https://maliwaddevops.medium.com/terraform-variables-tf-part-8-top-20-advanced-mnc-interview-questions-and-answers-141-160-ae51bfa9be6c) · `terraform`
+- ✍️ [What Are Cloud Reliability Challenges in 2027?](https://medium.com/@rakeshvisualpath01/what-are-cloud-reliability-challenges-in-2027-c56c04ce4ebb) · `sre`
+- ✍️ [Terraform Import Blocks With for_each: Bring Existing Resources Under Code Safely](https://dev.to/tutorialsmania/terraform-import-blocks-with-foreach-bring-existing-resources-under-code-safely-22f5) · `dev.to cloud`
+- ✍️ [Terraform variables.tf — Part 7 Top 20 Advanced MNC Interview Questions and Answers (121–140)](https://maliwaddevops.medium.com/terraform-variables-tf-part-7-top-20-advanced-mnc-interview-questions-and-answers-121-140-90f011991fe9) · `terraform`
+- ✍️ [DevOps to NoOps: Will Your Job Survive the Next Wave?](https://medium.com/@aniketkmr484/devops-to-noops-will-your-job-survive-the-next-wave-dbc385addfaa) · `devsecops`
+- ✍️ [Part 3: Data and Content Delivery — Where Information Lives](https://medium.com/@GibzB/part-3-data-and-content-delivery-where-information-lives-16b1dab3aa67) · `aws`
+- ✍️ [Google Workspace Asset Management Review: Features, Limitations, and Integrations](https://medium.com/@assetloom/google-workspace-asset-management-review-c85befbf8b58) · `google-cloud-platform`
+- ✍️ [Terraform variables.tf — Part 6 Top 20 Advanced MNC Interview Questions and Answers (101–120)](https://maliwaddevops.medium.com/terraform-variables-tf-part-6-top-20-advanced-mnc-interview-questions-and-answers-101-120-9dfe042d3775) · `terraform`
+- ✍️ [10 Docker Commands Every Backend Developer Must Know](https://medium.com/@yornsopheaktra/10-docker-commands-every-backend-developer-must-know-9945914b7287) · `docker`
+- ✍️ [Top 10 VMware vSphere Alternatives in 2027](https://arcfraofficial.medium.com/top-10-vmware-vsphere-alternatives-in-2027-82ed66de7e4f) · `kubernetes`
+- ✍️ [The 20 AWS Cost Fixes We Apply First (and Why the Order Matters)](https://gartdevops.medium.com/the-20-aws-cost-fixes-we-apply-first-and-why-the-order-matters-97b99e3b1efa) · `aws`
+- ✍️ [What Are the Best Cybersecurity Solutions for Australian SMEs?](https://medium.com/@cherriesofficein/what-are-the-best-cybersecurity-solutions-for-australian-smes-6d90c3b8b3f7) · `cloud-security`
+- ✍️ [Stop Using Azure Functions for Everything: 6 Workloads That Need a Different Architecture](https://medium.com/@mohsho10/stop-using-azure-functions-for-everything-6-workloads-that-need-a-different-architecture-f4e6a7069618) · `azure`
+- ✍️ [Key lessons from driving Gemini Enterprise app adoption with customers in 2026](https://medium.com/google-cloud/key-lessons-from-driving-gemini-enterprise-app-adoption-with-customers-in-2026-04d25dc21ac0) · `google-cloud-platform`
+- ✍️ [Cloud security moves every week. Your platforms should move with it.](https://dev.to/pathwaybuild/cloud-security-moves-every-week-your-platforms-should-move-with-it-41nc) · `dev.to cloud`
+- ✍️ [The Invisible Intelligence Behind Modern Medicine: How AI Is Quietly Transforming Healthcare](https://medium.com/@ayneel67/the-invisible-intelligence-behind-modern-medicine-how-ai-is-quietly-transforming-healthcare-a85acf20ff12) · `aws`
+- ✍️ [Supabase Self-Hosted vs Cloud: When to Switch and How](https://dev.to/taoufiqlotfi/supabase-self-hosted-vs-cloud-when-to-switch-and-how-1onb) · `dev.to cloud`
+- ✍️ [DevOps Consulting in Canada: Empowering Businesses with Faster and Smarter Software Delivery](https://medium.com/@canadageekssolutions/devops-consulting-in-canada-empowering-businesses-with-faster-and-smarter-software-delivery-cc47525aa54b) · `devsecops`
+- ✍️ [Coolify vs Dokploy: Running Both in Production](https://medium.com/@taoufiqlotfi/coolify-vs-dokploy-running-both-in-production-ef5d1e644c1c) · `docker`
+- ✍️ [Why Your Container Forgets Everything](https://medium.com/@youssefbassim/why-your-container-forgets-everything-8d3888b385e5) · `docker`
+- ✍️ [Self-Hosting Trigger.dev v4 in Production](https://medium.com/@taoufiqlotfi/self-hosting-trigger-dev-v4-in-production-560ca31d49db) · `docker`
+- ✍️ [MongoDB Cloud: Building a Database Environment That Scales With Your Application](https://dev.to/vikas_thakur_ab8ba72585d5/mongodb-cloud-building-a-database-environment-that-scales-with-your-application-517g) · `dev.to cloud`
+- ✍️ [AWS Data Engineering Certification: Understanding AWS Elastic MapReduce](https://medium.com/@dowaj/aws-data-engineering-certification-understanding-aws-elastic-mapreduce-3d77f2b6e60f) · `aws`
+- ✍️ [Beyond Glue Scripts: Orchestrating Data Pipelines with Kubernetes CRDs and Custom Controllers](https://medium.com/@raghwendrasingh1819/beyond-glue-scripts-orchestrating-data-pipelines-with-kubernetes-crds-and-custom-controllers-212abfc0c9e4) · `kubernetes`
+- ✍️ [Rutinitas Claude Code: Contoh, Pemicu, dan Batasannya](https://dev.to/walse/rutinitas-claude-code-contoh-pemicu-dan-batasannya-15g0) · `dev.to cloud`
+- ✍️ [Christmas is coming (17/24) FinOps on Google Cloud. Which tools do you need ?](https://reuglewiczjeanedouard.medium.com/christmas-is-coming-17-24-finops-on-google-cloud-which-tools-do-you-need-317b728d6e5e) · `google-cloud-platform`
+- ✍️ [Secure Document Sharing: How to Send Files Safely](https://medium.com/@Hippius/secure-document-sharing-how-to-send-files-safely-0532c8937e10) · `cloud-security`
+- ✍️ [The Power of Data Sharing](https://medium.astrafy.io/the-power-of-data-sharing-0ca6ebfeff26) · `google-cloud-platform`
+- ✍️ [Everything New in Kubernetes 1.38 with Examples (Released December 2026)](https://medium.com/@hassanzadeh.sd/everything-new-in-kubernetes-1-38-with-examples-released-december-2026-c0ad4af47da9) · `kubernetes`
+- ✍️ [Agentic Without the LLM: Building Deterministic Kubernetes RCA](https://medium.com/@omerfkoc/agentic-without-the-llm-building-deterministic-kubernetes-rca-1386fbe1f5ad) · `kubernetes` `sre`
+- ✍️ [Stop the Run, Not Just the Invoice: In-Loop Budget Circuit Breakers with the AWS Agent Tokenomics…](https://prabhakaranjm.medium.com/stop-the-run-not-just-the-invoice-in-loop-budget-circuit-breakers-with-the-aws-agent-tokenomics-959fdda51114) · `aws`
+- ✍️ [From Transactions to Analytics: Testing Aurora PostgreSQL to Amazon S3 Tables Zero-ETL for Banking](https://medium.com/@pavankumar.gorpuni/from-transactions-to-analytics-testing-aurora-postgresql-to-amazon-s3-tables-zero-etl-for-banking-d53e800bae0a) · `aws`
+- ✍️ [The DevSecOps Lifecycle and Its Phases](https://futurismcybersecure.medium.com/the-devsecops-lifecycle-and-its-phases-96fb4a4f4610) · `devsecops`
+- ✍️ [Top 10 Microsoft Azure Solutions Driving Digital Transformation in UAE](https://medium.com/@dgrowth989/top-10-microsoft-azure-solutions-driving-digital-transformation-in-uae-c73935c26f33) · `azure`
+- ✍️ [Kubernetes Concepts Explained: Why the 9 Core Objects Exist (and When Docker Is Enough)](https://medium.com/@PlanB./kubernetes-concepts-explained-why-the-9-core-objects-exist-and-when-docker-is-enough-8ee18c3ac72f) · `docker` `kubernetes`
+- ✍️ [Fractional GPU Sharing on Kubernetes with HAMi vGPU](https://sagar-parmar.medium.com/fractional-gpu-sharing-on-kubernetes-with-hami-vgpu-91e9028e3d50) · `kubernetes`
+- ✍️ [Kubernetes ImagePullBackOff: The Fix Starts With the Failed Event](https://medium.com/@naveedkumbhar/kubernetes-imagepullbackoff-the-fix-starts-with-the-failed-event-c186aacd325c) · `kubernetes`
+- ✍️ [Understanding AWS Cloud Architecture: The Six Pillars of the Well-Architected Framework](https://medium.com/@happiness9979/understanding-aws-cloud-architecture-the-six-pillars-of-the-well-architected-framework-001b72fc97a2) · `aws`
+- ✍️ [I read 906 DevOps job posts in one day. One of them named a European cloud.](https://medium.com/@moveinfra/i-read-906-devops-job-posts-in-one-day-one-of-them-named-a-european-cloud-6f058a08cccb) · `kubernetes`
+- ✍️ [A Step-by-Step Guide to Implementing DevSecOps on Azure](https://ryanwilliamsonc.medium.com/a-step-by-step-guide-to-implementing-devsecops-on-azure-e8853f611c31) · `azure` `devsecops`
+- ✍️ [Why Google Built a Frontier AI Cyber Model — and Then Locked It Behind a Gate](https://medium.com/@kt4292/why-google-built-a-frontier-ai-cyber-model-and-then-locked-it-behind-a-gate-f767b218b75c) · `cloud-security`
+- ✍️ [Your pipeline doesn’t need to be Owner: delegating Azure roles without losing control](https://medium.com/@antoine.loizeau/your-pipeline-doesnt-need-to-be-owner-delegating-azure-roles-without-losing-control-000a443b2368) · `azure` `cloud-security` `terraform`
+- ✍️ [Continuous Delivery Is Becoming Concurrent Delivery](https://medium.com/@vetsoftwaredev/continuous-delivery-is-becoming-concurrent-delivery-98fff954a953) · `ci-cd`
+- ✍️ [5 Ways a Cloud Partner Helps With VMware Migration UK](https://medium.com/@lt.marketing.india/5-ways-a-cloud-partner-helps-with-vmware-migration-uk-261196b62e22) · `cloud-security` `google-cloud-platform`
+- ✍️ [curl Works on the VPS. Why Does Nginx Return 502 in Docker Compose?](https://nicenic.medium.com/curl-works-on-the-vps-why-does-nginx-return-502-in-docker-compose-211423f837d3) · `docker`
+- ✍️ [Running Airflow’s Celery workers on SQS instead of Redis](https://itnext.io/running-airflows-celery-workers-on-sqs-instead-of-redis-cf4865ca0845) · `kubernetes`
+- ✍️ [Microsoft Security & Azure Architecture Series #09: Microsoft Defender for Cloud — Securing What…](https://medium.com/@musayusuf1215/microsoft-security-azure-architecture-series-09-microsoft-defender-for-cloud-securing-what-a1dbe7181df9) · `cloud-security`
+- ✍️ [Kubernetes 1.38 Explained: What’s New, What’s Now Stable, and What SRE Teams Must Know](https://medium.com/@shilpa.behani89/kubernetes-1-38-explained-whats-new-what-s-now-stable-and-what-sre-teams-must-know-e875cbc4ccca) · `kubernetes` `sre`
+- ✍️ [Build a shared local memory for Claude Code and Codex with Docker](https://codestax.medium.com/build-a-shared-local-memory-for-claude-code-and-codex-with-docker-46e0b570968b) · `docker`
+- ✍️ [500 Plus Vendor Assessments a Year: What It Really Takes to Scale Third-Party Risk Management](https://medium.com/@kartik_82928/500-plus-vendor-assessments-a-year-what-it-really-takes-to-scale-third-party-risk-management-ccfe959ebebf) · `cloud-security`
+- ✍️ [Designing a cloud network](https://medium.com/@latundeemmanuel/designing-a-cloud-network-8e9ce30b6241) · `cloud-security`
+- ✍️ [Cloud Privilege Escalation: Understanding Misconfigured Permissions](https://medium.com/@reblinecybersec/cloud-privilege-escalation-understanding-misconfigured-permissions-b01194e2c53a) · `aws-security` `cloud-security`
+- ✍️ [Your Application Works. But Is It Really Secure in the Age of AI?](https://alenibric.medium.com/your-application-works-but-is-it-really-secure-in-the-age-of-ai-a91ef1a6b575) · `devsecops`
+- ✍️ [Google Cloud Platform Technology Nuggets — December 1–15, 2026](https://medium.com/google-cloud/google-cloud-platform-technology-nuggets-december-1-15-2026-adafcdc9ac00) · `google-cloud-platform`
+- ✍️ [The Simple Truth: Love the Essence of Life](https://arkaleadership.medium.com/the-simple-truth-love-the-essence-of-life-31aa2df583a5) · `iam`
+- ✍️ [GitHub Actions DoS: The $5,000 Commit Hash Collision](https://masimshahzad.medium.com/github-actions-dos-the-5-000-commit-hash-collision-f62acb176cb1) · `devsecops`
+- ✍️ [Google Cloud Cost, Part 5: In Cloud Logging, the Write Is the Bill](https://medium.com/google-cloud/google-cloud-cost-part-5-in-cloud-logging-the-write-is-the-bill-14d40bc7cbaa) · `google-cloud-platform`
+- ✍️ [Encrypt Without Breaking Joins: Native Format-Preserving Encryption in BigQuery](https://medium.com/google-cloud/encrypt-without-breaking-joins-native-format-preserving-encryption-in-bigquery-3b5beb196b81) · `google-cloud-platform`
+- ✍️ [From Angular 20 to Zoneless Angular 21/22: Building Real-Time Agentic UIs with Signals and A2UI](https://medium.com/google-cloud/from-angular-20-to-zoneless-angular-21-22-building-real-time-agentic-uis-with-signals-and-a2ui-312b680cbaff) · `google-cloud-platform`
+- ✍️ [Why Every SRE Team Needs AI-Assisted Incident Response in 2026](https://shiv-jani.medium.com/why-every-sre-team-needs-ai-assisted-incident-response-in-2026-e60eb354e8ec) · `sre`
 - 🚨 [Maintenance: LIS (Lisbon) on 2026-12-18](https://www.cloudflarestatus.com/incidents/nsbzirdphh93) · `Cloudflare Status`
 - ✍️ [The Plexivo CLI: sign in like a cloud CLI and reach private databases](https://dev.to/arunkumark_plexivo/the-plexivo-cli-sign-in-like-a-cloud-cli-and-reach-private-databases-8ji) · `dev.to cloud`
 - ✍️ [Stop Chasing Machine Speed: Why Sustainable Speed Is the Real Goal for IT Security](https://dev.to/clydecorreya/stop-chasing-machine-speed-why-sustainable-speed-is-the-real-goal-for-it-security-5c68) · `dev.to devops`
@@ -92,6 +199,7 @@ _Last updated: 2026-12-17 04:06 UTC · 5030 posts from the last 30 days_
 - 🛠 [Enterprise teams now support up to 15,000 members](https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/) · `GitHub`
 - ✍️ [DevOps engineer jobs in USA: skills, cloud platforms and hiring routes](https://dev.to/worldcareershub/devops-engineer-jobs-in-usa-skills-cloud-platforms-and-hiring-routes-1hgl) · `dev.to cloud`
 - ✍️ [Let Their AI Talk to Your AI](https://harrissolangi.medium.com/let-their-ai-talk-to-your-ai-f07382e0c876) · `google-cloud-platform`
+- ☁️ [Sovereignty you can verify: How Microsoft and Intel® build trust into every layer](https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/) · `Azure`
 - 🚨 [Maintenance: MAA (Chennai) on 2026-12-16](https://www.cloudflarestatus.com/incidents/94d2g3oppbr9) · `Cloudflare Status`
 - 🚨 [Maintenance: MAA (Chennai) on 2026-12-17](https://www.cloudflarestatus.com/incidents/w0k01jfoym2f) · `Cloudflare Status`
 - 🚨 [Maintenance: DEL (New Delhi) on 2026-12-17](https://www.cloudflarestatus.com/incidents/zj4r6iguayis) · `Cloudflare Status`
@@ -196,6 +304,7 @@ _Last updated: 2026-12-17 04:06 UTC · 5030 posts from the last 30 days_
 - ✍️ [AI-Ready Observability: Why Your AI Is Only as Good as Your Metrics](https://medium.com/@itgix/ai-ready-observability-why-your-ai-is-only-as-good-as-your-metrics-6e444bf67d7c) · `sre`
 - ✍️ [When Azure Says No: Separate Permissions, Policy, and Locks](https://medium.com/@onlinecertpro/when-azure-says-no-separate-permissions-policy-and-locks-c7a45c2f2efd) · `cloud-security`
 - ✍️ [How to Triage a Critical Go CVE in a Container Image with govulncheck, Trivy and NeuVector](https://medium.com/@rk90229/how-to-triage-a-critical-go-cve-in-a-container-image-with-govulncheck-trivy-and-neuvector-fa3fb803f16a) · `devsecops`
+- ✍️ [How to Triage a Critical Go CVE in a Container Image with govulncheck, Trivy and NeuVector](https://systemweakness.com/how-to-triage-a-critical-go-cve-in-a-container-image-with-govulncheck-trivy-and-neuvector-fa3fb803f16a) · `devsecops`
 - ✍️ [Azure Databricks: Data Gap Monitor — Part 1: Setup](https://medium.com/@archana.bonthala86/azure-databricks-data-gap-monitor-part-1-setup-14cbbfb8edf1) · `azure`
 - ✍️ [We Hired Six Difficult Customers, and None of Them Are Real](https://harrissolangi.medium.com/we-hired-six-difficult-customers-and-none-of-them-are-real-a0273f22319f) · `google-cloud-platform`
 - ☁️ [Accelerating research and scientific discovery in the agentic era](https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/) · `Google Cloud`
@@ -5129,5 +5238,3 @@ Run your ML in Fabric on Snowflake Data](https://blog.infostrux.com/snowflake-op
 - ☁️ [Four Continents, Four New AWS Heroes: Closing Out 2026](https://aws.amazon.com/blogs/aws/four-continents-four-new-aws-heroes-closing-out-2026/) · `AWS`
 - ☁️ [China Unicom and Huawei Build a "5G-AxAI" Smart Wind Farm Cluster Benchmark for Inner Mongolia Energy Group](https://www.huawei.com/en/news/2026/11/5ga-wind-farm) · `Huawei` `Huawei News`
 - 🛠 [Is your OpenTelemetry pipeline becoming a performance bottleneck?](https://www.cncf.io/blog/2026/11/17/is-your-opentelemetry-pipeline-becoming-a-performance-bottleneck/) · `CNCF`
-- ☁️ [Google Cloud: Access Context Manager Feature Extended session length for Workforce Identity Federation is generally availabl](https://docs.cloud.google.com/release-notes#November_17_2026) · `Google Cloud`
-- 🛠 [From exposed secrets to managed credentials: Reducing credential risk across the application lifecycle](https://www.hashicorp.com/blog/from-exposed-secrets-to-managed-credentials) · `HashiCorp / Terraform`
