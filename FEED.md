@@ -1,15 +1,104 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-17 17:29 UTC · 5234 posts from the last 30 days_
+_Last updated: 2026-12-18 00:01 UTC · 5181 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
+## 2026-12-18
+
+- 🚨 [Maintenance: SJC (San Jose) on 2026-12-18](https://www.cloudflarestatus.com/incidents/jcsvuhtaw4mr) · `Cloudflare Status`
+- 🚨 [Maintenance: SJC (San Jose) on 2026-12-18](https://www.cloudflarestatus.com/incidents/7l29onzb7t1t) · `Cloudflare Status`
+- ✍️ [Provisioning a New Teammate: Member Record Before Model Grant](https://dev.to/oscarnowak832/provisioning-a-new-teammate-member-record-before-model-grant-l8l) · `dev.to devops`
+
 ## 2026-12-17
 
+- ✍️ [Your Cron Job Will Run Twice. Design for It.](https://dev.to/muse_link/your-cron-job-will-run-twice-design-for-it-3ck1) · `dev.to devops`
+- ✍️ [Azure Monitor accepted the upload. Here’s how I would find the missing row](https://dev.to/rana_usman_e7fc15b77fdd9d/azure-monitor-accepted-the-upload-heres-how-i-would-find-the-missing-row-3e68) · `dev.to cloud` `dev.to devops`
+- ✍️ [Creating a MonkeyAI Member Does Not Grant a Team Model](https://dev.to/chidibello415/creating-a-monkeyai-member-does-not-grant-a-team-model-4cnn) · `dev.to devops`
+- ✍️ [Buy Google Cloud Accounts: A Complete Buyer’s Guide](https://zynmoba.medium.com/buy-google-cloud-accounts-a-complete-buyers-guide-a46b5db95576) · `gcp` `google-cloud-platform`
+- ✍️ [O frade, a navalha e o agente que complicava tudo](https://medium.com/@marcelino.icaro/o-frade-a-navalha-e-o-agente-que-complicava-tudo-9199d9efd9bf) · `google-cloud-platform`
+- ✍️ [Don’t Trust AI Gateways, First Probe Them!](https://medium.com/@spiritualcoder/dont-trust-ai-gateways-first-probe-them-05145454acb4) · `devops`
+- ✍️ [5 Terminal Traps That Quietly Break Linux and Windows Systems (And Safe Fixes)](https://dev.to/aquarius1x/5-terminal-traps-that-quietly-break-linux-and-windows-systems-and-safe-fixes-5c49) · `dev.to devops`
+- ✍️ [Catching Silent Servers and Recording Root Shells in Azure](https://switch2mac.medium.com/catching-silent-servers-and-recording-root-shells-in-azure-055f478a7bf0) · `azure`
+- ✍️ [From Zero to Kubernetes: Building and Deploying a Real-World Shopping Platform](https://medium.com/write-a-catalyst/from-zero-to-kubernetes-building-and-deploying-a-real-world-shopping-platform-919df3d2e3cc) · `devops` `docker` `kubernetes`
+- ✍️ [SDD Field Notes #3: Free Tokens Aren’t Free Engineering](https://medium.com/@trevorpatch73/sdd-field-notes-3-free-tokens-arent-free-engineering-2fa00535a7c9) · `devops`
+- ✍️ [Stop Uploading Invoices to Random Websites: Self-Host Stirling-PDF with Docker](https://medium.com/@solvytech/stop-uploading-invoices-to-random-websites-self-host-stirling-pdf-with-docker-3605cd0f3c1e) · `docker`
+- ✍️ [WHM/cPanel or VPS Down? A Calm Troubleshooting Checklist Before You Change Anything](https://dev.to/sovrab/whmcpanel-or-vps-down-a-calm-troubleshooting-checklist-before-you-change-anything-24i3) · `dev.to devops`
+- ✍️ [Your Company Measures AI Productivity in Lines of Code. Your On-Call Engineers Measure It in Pages.](https://medium.com/engineering-playbook/your-company-measures-ai-productivity-in-lines-of-code-your-on-call-engineers-measure-it-in-pages-b2210d398d33) · `devops`
+- ✍️ [The Friar, the Razor and the Over-Engineered Agent](https://medium.com/@marcelino.icaro/the-friar-the-razor-and-the-over-engineered-agent-c8da2b4b5cb4) · `google-cloud-platform`
+- ✍️ [Before You Remove a Direct Model Grant, Check Group Coverage](https://dev.to/rahulgupta226/before-you-remove-a-direct-model-grant-check-group-coverage-2b3i) · `dev.to devops`
+- ✍️ [Nobody Gets Promoted for the Outage That Didn't Happen. That's Why Your Best Engineers Leave.](https://medium.com/engineering-playbook/nobody-gets-promoted-for-the-outage-that-didnt-happen-that-s-why-your-best-engineers-leave-5aec9450b676) · `devops`
+- ☁️ [PHP Foundation Security Releases – December 17, 2026](https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws/) · `AWS`
+- ☁️ [CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt](https://aws.amazon.com/security/security-bulletins/rss/2026-231-aws/) · `AWS`
+- ☁️ [Issues with Loom for AWS - Authorization, resource group isolation and cross-site scripting issues](https://aws.amazon.com/security/security-bulletins/rss/2026-230-aws/) · `AWS`
+- ☁️ [Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)](https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/) · `AWS`
+- ☁️ [CVE-2026-152764 - Allocation of resources without limits in aws-smithy-http-server request handling](https://aws.amazon.com/security/security-bulletins/rss/2026-227-aws/) · `AWS`
+- ☁️ [Issue with AWS CDK - OS command injection issues in Go and Python Lambda function bundling (CVE-2026-151627, CVE-2026-151628)](https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/) · `AWS`
+- ☁️ [Issue with Amazon RDS for Oracle - Oracle Database December 2026 Critical Security Patch Update (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508)](https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/) · `AWS`
+- ✍️ [Verify Cloudflare’s post-quantum origin handshake separately from the visitor handshake](https://dev.to/rana_usman_e7fc15b77fdd9d/verify-cloudflares-post-quantum-origin-handshake-separately-from-the-visitor-handshake-1cnf) · `dev.to cloud`
+- ✍️ [New Member, No Model: Check Two Separate Records First](https://dev.to/ivanfischer235/new-member-no-model-check-two-separate-records-first-12dc) · `dev.to devops`
+- ✍️ [After a Group Move, Audit the Model Grant Record by Hand](https://dev.to/zolamwangi199/after-a-group-move-audit-the-model-grant-record-by-hand-2j4m) · `dev.to devops`
+- ✍️ [A Model Config Diff Can Hide an Omitted Recipient List](https://dev.to/kenjitran64/a-model-config-diff-can-hide-an-omitted-recipient-list-460l) · `dev.to devops`
+- ✍️ [A Container Build Reaches Production Only When the SBOM, the VEX Statement and the Signature Agree](https://dev.to/aibizautomation/a-container-build-reaches-production-only-when-the-sbom-the-vex-statement-and-the-signature-agree-1d2n) · `dev.to devops`
+- ✍️ [The Agentic SDLC Lab: Kiro Crew, AWS Context, Greenlight and AWS Assurance in One Evidence Chain](https://medium.com/@erickmancz/the-agentic-sdlc-lab-kiro-crew-aws-context-greenlight-and-aws-assurance-in-one-evidence-chain-7f7dad5e0353) · `aws`
+- ✍️ [Hardening a Legacy Server and a Serverless API on AWS with Claude Code Agents](https://medium.com/@ddequarto/hardening-a-legacy-server-and-a-serverless-api-on-aws-with-claude-code-agents-1d4e432661a3) · `aws` `cloud-security`
+- ✍️ [S3 to BigQuery: The Files Live in AWS, the Queries Run in Google Cloud, So What Moves?](https://medium.com/@shubham_7842/s3-to-bigquery-the-files-live-in-aws-the-queries-run-in-google-cloud-so-what-moves-29808575500a) · `google-cloud-platform`
+- ✍️ [Multicloud Security Is a Translation Problem](https://medium.com/@stackrow205/multicloud-security-is-a-translation-problem-97258b9ae763) · `iam`
+- 🚨 [Maintenance: LAD (Luanda) on 2026-12-17](https://www.cloudflarestatus.com/incidents/k3dh1deg0nx3) · `Cloudflare Status`
+- ☁️ [AWS CloudFormation introduces stack alias to simplify stack renaming](https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/) · `AWS`
+- ✍️ [Exposed Patient Documents in Public Cloud Storage](https://medium.com/@1sherlok/exposed-patient-documents-in-public-cloud-storage-d42d89de45fe) · `cloud-security`
+- ✍️ [How much does an NVIDIA H200 cost to buy or rent per hour?](https://dev.to/viswaretas_kotra/how-much-does-an-nvidia-h200-cost-to-buy-or-rent-per-hour-430) · `dev.to cloud`
+- ✍️ [November and December 2026: agentd, 75,000 Agents and Applications, What’s New](https://medium.com/everruns/november-and-december-2026-agentd-75-000-agents-and-applications-whats-new-d918d2d6dd2f) · `kubernetes`
+- 🛠 [List GitHub Code Quality findings with the GitHub MCP server](https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/) · `GitHub`
+- ✍️ [Canada's C-22 Turns Your App's Metadata Into a Liability](https://dev.to/robust_true_try/canadas-c-22-turns-your-apps-metadata-into-a-liability-2145) · `dev.to cloud`
+- ✍️ [SFTP Server Online but File Transfer Failing? Here's Why](https://medium.com/@0xJake/sftp-server-online-but-file-transfer-failing-heres-why-6c142fd4f888) · `devops`
+- ✍️ [Kubernetes Fundamentals: Understanding How Kubernetes Works](https://medium.com/@unubold0521/kubernetes-fundamentals-understanding-how-kubernetes-works-94a13c97bbd8) · `kubernetes`
+- ✍️ [OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster](https://thenewstack.io/opencode-rust-desktop-rewrite/) · `The New Stack`
+- ✍️ [Monitoring an Azure Web App End to End: Log Analytics, KQL, Golden-Signal Dashboards and a Startup Failure Fixed on the Way](https://dev.to/rahimah_dev/monitoring-an-azure-web-app-end-to-end-log-analytics-kql-golden-signal-dashboards-and-a-startup-5hii) · `dev.to cloud`
+- ✍️ [Beyond Localhost: Hosting Next.js on AWS with S3 and CloudFront](https://aws.plainenglish.io/beyond-localhost-hosting-next-js-on-aws-with-s3-and-cloudfront-dece44ac484a) · `aws`
+- ✍️ [The homepage was green and the bookings had stopped](https://medium.com/@gregcorrie/the-homepage-was-green-and-the-bookings-had-stopped-375dd17c7258) · `devops`
+- ✍️ [How I 6x’d AI Agent Capacity on the Same 3 Nodes with Agent Substrate](https://medium.com/google-cloud/how-i-6xd-ai-agent-capacity-on-the-same-3-nodes-with-agent-substrate-cc620c1684d5) · `kubernetes`
+- ✍️ [Enterprise AI Solutions with Microsoft Fabric](https://medium.com/@adnan_hashmi/enterprise-ai-solutions-with-microsoft-fabric-3f172663deb6) · `azure`
+- ✍️ [10 Kubernetes Commands Every Developer Must Know](https://medium.com/@yornsopheaktra/10-kubernetes-commands-every-developer-must-know-b1ef5be39340) · `devops` `kubernetes`
+- 🛠 [Rerun checks and manage reviews from pull request Overview](https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/) · `GitHub`
+- ☁️ [Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/) · `AWS`
+- ☁️ [CVE-2026-149929 - Unverified ownership of the default S3 bucket in the SageMaker Python SDK](https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/) · `AWS`
+- ✍️ [Secure MongoDB Atlas: From IP Access Lists to Private Endpoints](https://dev.to/ramgopalio/secure-mongodb-atlas-from-ip-access-lists-to-private-endpoints-42m1) · `dev.to cloud`
+- ✍️ [How enterprises can close the data compliance gap in the age of AI](https://thenewstack.io/data-masking-compliance-exceptions/) · `The New Stack`
+- ☁️ [(Launched) Generally Available: Service Tags for Inbound Access Rules in network security perimeter](https://azure.microsoft.com/updates?id=583641) · `Azure`
+- ✍️ [Your Change Control Has a Blind Spot: Text That Changes Behavior](https://medium.com/@oren.cohen.qa/your-change-control-has-a-blind-spot-text-that-changes-behavior-8bcdf5627f70) · `devops`
+- ✍️ [acks=all does not mean what you think it means](https://medium.com/@sudoit.ir/acks-all-does-not-mean-what-you-think-it-means-43987e05f679) · `devops`
+- ✍️ [Why Schema Validation Misses MCP Tool Poisoning (and How Cryptographic Pinning Stops Rug Pulls)](https://medium.com/@purvansh95b/why-schema-validation-misses-mcp-tool-poisoning-and-how-cryptographic-pinning-stops-rug-pulls-beeb1d5e2996) · `devsecops`
+- 🛠 [How to Use Docker Sandboxes with Cline](https://www.docker.com/blog/docker-sandboxes-cline/) · `Docker`
+- ☁️ [Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access](https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/) · `AWS`
+- ✍️ [Claude and Gemini worked better together — Letta’s agent swarm shows why](https://thenewstack.io/letta-multi-model-swarm/) · `The New Stack`
+- ✍️ [Secure MongoDB Atlas: From IP Access Lists to Private Endpoints](https://ramgopalio.medium.com/secure-mongodb-atlas-network-access-2938a7c385c5) · `aws`
+- ✍️ [Hydrolix wants to give AI security agents a longer, searchable memory](https://thenewstack.io/hydrolix-searchable-security-data/) · `The New Stack`
+- ✍️ [AlloyDB is ready for AI](https://medium.com/google-developer-experts/alloydb-is-ready-for-ai-6da858dc39a5) · `google-cloud-platform`
+- ✍️ [What Nobody Tells You About Running ML Models in Production on Databricks](https://medium.com/data-science-collective/what-nobody-tells-you-about-running-ml-models-in-production-on-databricks-8b619bbc39b8) · `azure`
+- ✍️ [From CloudWatch Alarms to AI-Powered Incident Investigation with AWS Quick](https://awstip.com/from-cloudwatch-alarms-to-ai-powered-incident-investigation-with-aws-quick-a05b75598b69) · `aws`
+- ✍️ [Building Automated Content Distribution Pipeline](https://dev.to/muhammad_zeeshan_c5b0bf5b/building-automated-content-distribution-pipeline-4mla) · `dev.to cloud`
+- ✍️ [Fly.io is closing 11 regions in 2027. Here are your options if your data has to stay in your country](https://dev.to/anand_muthukrishnan_8df63/flyio-is-closing-11-regions-in-2027-here-are-your-options-if-your-data-has-to-stay-in-your-country-1247) · `dev.to cloud`
+- ☁️ [(Launched) Generally Available: SqlClient / AI Skill for SDS to MDS migration and MDS to latest MDS](https://azure.microsoft.com/updates?id=583435) · `Azure`
+- ✍️ [How to roll back a stuck Kubernetes deployment with Argo CD](https://medium.com/@saluteslim/how-to-roll-back-a-stuck-kubernetes-deployment-with-argo-cd-e5ffd4a5c44d) · `kubernetes`
+- ✍️ [Find which TLS certificate your Azure App Service users actually receive](https://dev.to/rana_usman_e7fc15b77fdd9d/find-which-tls-certificate-your-azure-app-service-users-actually-receive-3c4a) · `dev.to cloud`
+- ☁️ [AWS CloudFormation now supports stack aliases to rename stacks without recreating them](https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/) · `AWS`
+- ☁️ [Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/) · `AWS`
+- ☁️ [Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/) · `AWS`
+- ☁️ [Amazon MWAA Provisioned environments now available in AWS GovCloud (US)](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/) · `AWS`
+- ☁️ [Amazon CloudWatch now supports AWS Config configuration items](https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/) · `AWS`
+- ✍️ [Meta makes the voice model that powers Muse available to developers](https://thenewstack.io/meta-muse-realtime-voice/) · `The New Stack`
+- ✍️ [17 Advanced DevOps Interview Questions and Answers for Senior Engineers](https://riasharma09.medium.com/17-advanced-devops-interview-questions-and-answers-for-senior-engineers-ef130468b87c) · `aws` `kubernetes` `terraform`
+- 🛠 [Customize GitHub Copilot in the cloud with dotfiles](https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/) · `GitHub`
+- ✍️ [Docker Container Security: Practical Assessment Guide](https://medium.com/@reblinecybersec/docker-container-security-practical-assessment-guide-c744adb0aba9) · `cloud-security` `devsecops` `docker`
 - ☁️ [Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler](https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/) · `Google Cloud`
+- ✍️ [TIC 3.0 for Agency Leaders: What to Ask, What to Prove and Where to Start](https://medium.com/@bongobreath/tic-3-0-for-agency-leaders-what-to-ask-what-to-prove-and-where-to-start-87465d2cc9ed) · `cloud-security`
+- ✍️ [Change Data Capture from RDS for SQL Server to Kafka with MSK Connect and Debezium](https://medium.com/@feridun.subasi1/change-data-capture-from-rds-for-sql-server-to-kafka-with-msk-connect-and-debezium-4fb809cd030d) · `aws`
 - ✍️ [AI Agents for Automated CI/CD Incident Detection and Analysis](https://dev.to/paranandi_sharavan_18508b/ai-agents-for-automated-cicd-incident-detection-and-analysis-jnd) · `dev.to devops`
+- ✍️ [I Stopped Paying Per Subscriber for Email. My Bill Is Now Almost Zero](https://grain.saltindex.com/i-stopped-paying-per-subscriber-for-email-my-bill-is-now-almost-zero-5bdb8e4517ed) · `aws`
 - ✍️ [CSF AUTHRELAY Alert, Zero Failed Logins — That Mailbox Password Is Already Stolen](https://dev.to/daanial/csf-authrelay-alert-zero-failed-logins-that-mailbox-password-is-already-stolen-94f) · `dev.to devops`
+- ✍️ [“The Treadmill MUST End Somewhere”: How Context Bombs Cut AI Cloud Attacks by 91%](https://medium.com/@jagriti0815/the-treadmill-must-end-somewhere-how-context-bombs-cut-ai-cloud-attacks-by-91-f918dca1cc52) · `aws`
 - ✍️ [Why We Built Unmetered KVM VPS ($1.99/mo), Flat $0.35/1k Data APIs, and a Multi-Model AI Router Under One Roof](https://dev.to/privatebyte/why-we-built-unmetered-kvm-vps-199mo-flat-0351k-data-apis-and-a-multi-model-ai-router-njh) · `dev.to devops`
 - 🚨 [Increased HTTP Response Times](https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5) · `Cloudflare Status`
 - ✍️ [Testing Whether AI Memory Improves Incident Response](https://dev.to/bonguluriamruthavarshiniux/testing-whether-ai-memory-improves-incident-response-58o7) · `dev.to devops`
@@ -28,6 +117,11 @@ _Last updated: 2026-12-17 17:29 UTC · 5234 posts from the last 30 days_
 - ☁️ [What’s new in PostgreSQL 19, now available in Cloud SQL](https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/) · `Google Cloud`
 - ☁️ [Put chaos on a schedule: Automating fault experiments with Cloud Workflows](https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/) · `Google Cloud`
 - ☁️ [1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL](https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/) · `Google Cloud`
+- ☁️ [Amazon S3 server access logs now support field selection through Amazon CloudWatch](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch) · `AWS`
+- ☁️ [AWS announces Payment Threshold to help customers anticipate unexpected charges](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/) · `AWS`
+- ☁️ [Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview) · `AWS`
+- ☁️ [AWS User Experience Customization is now available in the AWS GovCloud (US) Regions](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us) · `AWS`
+- ☁️ [From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL](https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/) · `Google Cloud`
 - ✍️ [On-Call Incident Agent: Building AI That Learns from Past Incidents](https://medium.com/@harshithareddypatlolla4/on-call-incident-agent-building-ai-that-learns-from-past-incidents-e64964d0f8ac) · `devops`
 - ✍️ [Stop Pasting Whole journalctl Output Into Your LLM](https://medium.com/@grokybotster/stop-pasting-whole-journalctl-output-into-your-llm-5e517872b06b) · `devops`
 - ✍️ [Amazon: How a Garage Bookstore Nearly Died in the Dot-Com Crash and Built a Cloud That Runs the…](https://susmith508.medium.com/amazon-how-a-garage-bookstore-nearly-died-in-the-dot-com-crash-and-built-a-cloud-that-runs-the-df5417297c99) · `aws`
@@ -51,6 +145,8 @@ _Last updated: 2026-12-17 17:29 UTC · 5234 posts from the last 30 days_
 - ✍️ [Coraza on AWS ELB for Envoy. Request Bodies, Custom Rules, and Cost](https://islamyakin.medium.com/coraza-on-aws-elb-for-envoy-request-bodies-custom-rules-and-cost-02c01c1b1f82) · `aws` `cloud-security`
 - ✍️ [Same server, $3 apart: I benchmarked Cloudways Standard vs Premium in place](https://dev.to/khanhvo_perk/same-server-3-apart-i-benchmarked-cloudways-standard-vs-premium-in-place-2efg) · `dev.to cloud`
 - 🚨 [Incident with GitHub Services](https://www.githubstatus.com/incidents/0vblkkm11jp4) · `GitHub Status`
+- ☁️ [Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region](https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/) · `AWS`
+- ☁️ [Amazon WorkSpaces Applications adds storage connector re-authentication](https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/) · `AWS`
 - ✍️ [Beyond Head-Based Sampling: Building Scalable Tail-Based Sampling with OpenTelemetry](https://medium.com/@aman.kohli1/beyond-head-based-sampling-building-scalable-tail-based-sampling-with-opentelemetry-605eeb8a76a2) · `kubernetes`
 - ✍️ [GitHub Actions Explained: Build a CI/CD Pipeline for Automated Testing and Deployment](https://medium.com/@harristarstech/github-actions-explained-build-a-ci-cd-pipeline-for-automated-testing-and-deployment-c848e27cf5b3) · `ci-cd`
 - ✍️ [Running Coraza WAF as a WASM Filter on AWS ELB for Envoy](https://islamyakin.medium.com/running-coraza-waf-as-a-wasm-filter-on-aws-elb-for-envoy-452a1770dc2a) · `aws` `cloud-security`
@@ -189,9 +285,19 @@ _Last updated: 2026-12-17 17:29 UTC · 5234 posts from the last 30 days_
 - ✍️ [Kubernetes Concepts Explained: Why the 9 Core Objects Exist (and When Docker Is Enough)](https://medium.com/@PlanB./kubernetes-concepts-explained-why-the-9-core-objects-exist-and-when-docker-is-enough-8ee18c3ac72f) · `docker` `kubernetes`
 - ✍️ [Fractional GPU Sharing on Kubernetes with HAMi vGPU](https://sagar-parmar.medium.com/fractional-gpu-sharing-on-kubernetes-with-hami-vgpu-91e9028e3d50) · `kubernetes`
 - ✍️ [Kubernetes ImagePullBackOff: The Fix Starts With the Failed Event](https://medium.com/@naveedkumbhar/kubernetes-imagepullbackoff-the-fix-starts-with-the-failed-event-c186aacd325c) · `kubernetes`
+- ☁️ [Amazon RDS for Db2 now supports CloudWatch Database Insights](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights) · `AWS`
 - ✍️ [Understanding AWS Cloud Architecture: The Six Pillars of the Well-Architected Framework](https://medium.com/@happiness9979/understanding-aws-cloud-architecture-the-six-pillars-of-the-well-architected-framework-001b72fc97a2) · `aws`
 - ✍️ [I read 906 DevOps job posts in one day. One of them named a European cloud.](https://medium.com/@moveinfra/i-read-906-devops-job-posts-in-one-day-one-of-them-named-a-european-cloud-6f058a08cccb) · `kubernetes`
 - ☁️ [Amazon SES now helps identify auto-replies in event notifications](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/) · `AWS`
+- ☁️ [Amazon Polly adds 6 new languages and eleven new voices to the Generative engine](https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/) · `AWS`
+- ☁️ [Amazon Connect Customer now supports persisted flow attributes](https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/) · `AWS`
+- ☁️ [AWS Lambda now supports layers with tag-based access control for all layer versions](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/) · `AWS`
+- ☁️ [AWS Deadline Cloud now supports ComfyUI](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/) · `AWS`
+- ☁️ [AWS Marketplace sellers can now set a custom disbursement frequency](https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-disbursement-frequency/) · `AWS`
+- ☁️ [Amazon SES introduces a health page in Virtual Deliverability Manager](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-vdm-healthpage/) · `AWS`
+- ☁️ [AWS Partner Central now supports AWS Marketplace disbursement settings](https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/) · `AWS`
+- ☁️ [AWS WAF now detects Agentic Offensive Framework infrastructure](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/) · `AWS`
+- ☁️ [Google Cloud: AlloyDB for PostgreSQL Feature AlloyDB for PostgreSQL supports the Z4D machine series, which uses AMD EPYC Tur](https://docs.cloud.google.com/release-notes#December_17_2026) · `Google Cloud`
 - ✍️ [A Step-by-Step Guide to Implementing DevSecOps on Azure](https://ryanwilliamsonc.medium.com/a-step-by-step-guide-to-implementing-devsecops-on-azure-e8853f611c31) · `azure` `devsecops`
 - ✍️ [Why Google Built a Frontier AI Cyber Model — and Then Locked It Behind a Gate](https://medium.com/@kt4292/why-google-built-a-frontier-ai-cyber-model-and-then-locked-it-behind-a-gate-f767b218b75c) · `cloud-security`
 - ✍️ [Your pipeline doesn’t need to be Owner: delegating Azure roles without losing control](https://medium.com/@antoine.loizeau/your-pipeline-doesnt-need-to-be-owner-delegating-azure-roles-without-losing-control-000a443b2368) · `azure` `cloud-security` `terraform`
@@ -286,6 +392,7 @@ _Last updated: 2026-12-17 17:29 UTC · 5234 posts from the last 30 days_
 - ✍️ [WireGuard vs OpenVPN on a VPS: Setup, Performance and Troubleshooting](https://dev.to/sovrab/wireguard-vs-openvpn-on-a-vps-setup-performance-and-troubleshooting-249h) · `dev.to devops`
 - ✍️ [Building a Sovereign AI Agent Substrate: Durable Runs, Human Approvals & Zero-Bypass Governance](https://medium.com/@Mario_Ezquerro/building-a-sovereign-ai-agent-substrate-durable-runs-human-approvals-zero-bypass-governance-b88486d08602) · `docker`
 - ✍️ [Open in English, Reply in Theirs](https://harrissolangi.medium.com/open-in-english-reply-in-theirs-d5927a20cb91) · `google-cloud-platform`
+- ☁️ [Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region](https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/) · `AWS`
 - 🛠 [GitHub CLI: Expiring tokens by default for new sign-ins](https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/) · `GitHub`
 - ☁️ [Amazon Aurora DSQL now supports savepoints](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/) · `AWS`
 - 🚨 [Disruption with some GitHub services due to Docker outage](https://www.githubstatus.com/incidents/d3qyz0m9fr1n) · `GitHub Status`
@@ -401,6 +508,7 @@ _Last updated: 2026-12-17 17:29 UTC · 5234 posts from the last 30 days_
 - 🛠 [New IP ranges for GitHub Enterprise Importer](https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/) · `GitHub`
 - ✍️ [Your CI Pipeline Is a Data Exfiltration Channel Waiting to Happen](https://medium.com/@CyberMindJournal/your-ci-pipeline-is-a-data-exfiltration-channel-waiting-to-happen-0027fc3ec515) · `cloud-security`
 - ✍️ [A Knowledge Base That Knows What It Doesn’t Know](https://harrissolangi.medium.com/a-knowledge-base-that-knows-what-it-doesnt-know-9331224ef03f) · `google-cloud-platform`
+- ☁️ [Amazon MSK Replicator is now available in AWS European Sovereign Cloud (Germany) region](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-replicator-additional-aws-region-european-sovereign-cloud) · `AWS`
 - ✍️ [Microsoft takes on the challenge of governing AI agents at scale](https://thenewstack.io/microsoft-ignite-2026-agentic-observability/) · `The New Stack`
 - ✍️ [AI-Ready Observability: Why Your AI Is Only as Good as Your Metrics](https://medium.com/@itgix/ai-ready-observability-why-your-ai-is-only-as-good-as-your-metrics-6e444bf67d7c) · `sre`
 - ✍️ [When Azure Says No: Separate Permissions, Policy, and Locks](https://medium.com/@onlinecertpro/when-azure-says-no-separate-permissions-policy-and-locks-c7a45c2f2efd) · `cloud-security`
@@ -526,6 +634,7 @@ _Last updated: 2026-12-17 17:29 UTC · 5234 posts from the last 30 days_
 - ☁️ [AWS IAM Identity Center now supports multiple external identity providers](https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/) · `AWS`
 - ☁️ [Google Cloud: AlloyDB for PostgreSQL Feature Database server compatibility with PostgreSQL version 19 is available in Previe](https://docs.cloud.google.com/release-notes#December_16_2026) · `Google Cloud`
 - ☁️ [Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery](https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery/) · `AWS`
+- ☁️ [Amazon EMR on EC2 is now available in Middle East (Saudi Arabia) and South America (Chile)](https://aws.amazon.com/about-aws/whats-new/2026/12/emr-ec2-saudi-arabia-chile/) · `AWS`
 - ✍️ [HCP Terraform Is Back Online. Here’s How to Resume Production Deployments.](https://medium.com/@kavyaunscripted/hcp-terraform-is-back-online-heres-how-to-resume-production-deployments-cbbc5d2c07c3) · `cloud-security`
 - ✍️ [How to Pick a Test Ratio That Fits Your Team’s Size](https://medium.com/@mark.w.1987/how-to-pick-a-test-ratio-that-fits-your-teams-size-8d4bf7808763) · `ci-cd`
 - ✍️ [What Is a Container, Really? From the First Unix Process to AI Agent Sandboxes](https://medium.com/@anas-issath/what-is-a-container-really-from-the-first-unix-process-to-ai-agent-sandboxes-86d9896c9dcc) · `devsecops` `docker`
@@ -669,6 +778,7 @@ _Last updated: 2026-12-17 17:29 UTC · 5234 posts from the last 30 days_
 - ✍️ [Understanding Fluid: how Kubernetes pods get their data next to the GPU](https://medium.com/@christian.dussol/understanding-fluid-how-kubernetes-pods-get-their-data-next-to-the-gpu-f91fb67222e9) · `kubernetes`
 - ✍️ [Creating a New User Account in Microsoft Entra ID: A Beginner’s Practical IAM Guide](https://medium.com/@ogungbadeenitan/creating-a-new-user-account-in-microsoft-entra-id-a-beginners-practical-iam-guide-f99c9c86b6d7) · `azure`
 - ✍️ [The Liveness Probe That Restarted Every Pod When the Database Slowed Down](https://medium.com/engineering-playbook/the-liveness-probe-that-restarted-every-pod-when-the-database-slowed-down-4e68c313e719) · `kubernetes`
+- 🚨 [IBM Cloud Load Balancers for VPC - Control Plane Planned Maintenance](https://cloud.ibm.com/status?query=IBM+Cloud+Load+Balancers+for+VPC+-+Control+Plane+Planned+Maintenance&selected=announcement) · `IBM Cloud Status`
 - ✍️ [Zepto DevOps / SRE Engineer Interview Preparation: 17 Real-World Questions with Production-Based…](https://medium.com/@arvindverma021/zepto-devops-sre-engineer-interview-preparation-17-real-world-questions-with-production-based-4afcd4931731) · `aws` `docker` `kubernetes`
 - ✍️ [How I Review 800+ Dependency Updates with a Local LLM](https://medium.com/@leehosanganson/how-i-review-800-dependency-updates-with-a-local-llm-6ee1aa0154b1) · `kubernetes`
 - ✍️ [Running a 3-Service ML + Hybrid RAG Stack on CPU Containers (and Mapping It to AWS ECS Fargate)](https://medium.com/@partin3/running-a-3-service-ml-hybrid-rag-stack-on-cpu-containers-and-mapping-it-to-aws-ecs-fargate-a572405f6a81) · `aws`
@@ -5172,166 +5282,3 @@ Run your ML in Fabric on Snowflake Data](https://blog.infostrux.com/snowflake-op
 - 🛠 [Optimizing Kubernetes admission control: Where Kyverno’s CEL admission cost actually goes](https://www.cncf.io/blog/2026/11/18/optimizing-kubernetes-admission-control-where-kyvernos-cel-admission-cost-actually-goes/) · `CNCF`
 - 🚨 [Degraded Availability for MAI Code 2 Flash in Copilot](https://www.githubstatus.com/incidents/891rm8181xdf) · `GitHub Status`
 - ☁️ [Google Cloud: API Gateway Feature Model routers can route to Google API endpoints on different hosts A model router can now ](https://docs.cloud.google.com/release-notes#November_18_2026) · `Google Cloud`
-- ☁️ [(In preview) Public Preview: Immutable snapshots for Azure Disk Storage](https://azure.microsoft.com/updates?id=581503) · `Azure`
-- ☁️ [Announcing: Azure Boost observability for NVMe disks](https://azure.microsoft.com/updates?id=581227) · `Azure`
-
-## 2026-11-17
-
-- ☁️ [(Launched) Generally Available: Intel and AMD v6 with temp disk for Azure Database for PostgreSQL](https://azure.microsoft.com/updates?id=579590) · `Azure`
-- ☁️ [(Launched) Generally Available: Intel and AMD v5 diskless tier for Azure Database for PostgreSQL](https://azure.microsoft.com/updates?id=579595) · `Azure`
-- ☁️ [(Launched) Generally Available: Cobalt 200 compute for Azure Database for PostgreSQL](https://azure.microsoft.com/updates?id=579585) · `Azure`
-- ☁️ [(Launched) Generally Available: Geo-redundant backup and restore for Azure HorizonDB](https://azure.microsoft.com/updates?id=574168) · `Azure`
-- ☁️ [(In preview) Generally Available: Customize backup retention from 1 to 35 days in Azure HorizonDB](https://azure.microsoft.com/updates?id=574163) · `Azure`
-- ☁️ [(Launched) Generally Available: Throughput buckets in Azure Cosmos DB](https://azure.microsoft.com/updates?id=571488) · `Azure`
-- ☁️ [(In preview) Limited Preview: AI model management in Azure HorizonDB](https://azure.microsoft.com/updates?id=563097) · `Azure`
-- ☁️ [(Launched) Generally Available: Semantic Reranker in Azure Cosmos DB](https://azure.microsoft.com/updates?id=577520) · `Azure`
-- ☁️ [(In preview) Public Preview: Pod Sandboxing kata-vm-isolation-v2 runtime class](https://azure.microsoft.com/updates?id=581120) · `Azure`
-- ☁️ [(In preview) Pulic Preview: Azure Elastic SAN Next Generation](https://azure.microsoft.com/updates?id=581634) · `Azure`
-- ☁️ [(In preview) Limited Preview: Azure Workload Center for SAP and Azure Copilot Run SAP Agent](https://azure.microsoft.com/updates?id=581209) · `Azure`
-- ☁️ [(In preview) Limited Preview: Azure Workload Center for Oracle and Azure Copilot Run Oracle Agent](https://azure.microsoft.com/updates?id=581214) · `Azure`
-- ☁️ [(In preview) Public Preview: Database Agent for SQL with contextual Copilot](https://azure.microsoft.com/updates?id=580091) · `Azure`
-- ☁️ [(Launched) Generally Available: Database Hub real-time performance dashboards](https://azure.microsoft.com/updates?id=579644) · `Azure`
-- ☁️ [(In development) Private Preview: Azure DH/EHasv8 VMs based on 6th Gen AMD EPYC™ (“Venice”) processors](https://azure.microsoft.com/updates?id=581308) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure SQL DB Hyperscale Cross Database Querying](https://azure.microsoft.com/updates?id=579221) · `Azure`
-- ☁️ [Reducing database incident MTTR by 73% with a custom AWS DevOps Agent Skill](https://aws.amazon.com/blogs/devops/reducing-database-incident-mttr-by-73-with-a-custom-aws-devops-agent-skill/) · `AWS`
-- ☁️ [(Launched) Generally Available: Near-instant provisioning for Azure DocumentDB clusters](https://azure.microsoft.com/updates?id=579349) · `Azure`
-- ☁️ [(Launched) Generally Available: Confidential VMs with Intel TDX support on AKS](https://azure.microsoft.com/updates?id=581130) · `Azure`
-- ☁️ [(In preview) Public Preview: Confidential VMs with OS Disk Encryption support on AKS](https://azure.microsoft.com/updates?id=581125) · `Azure`
-- ☁️ [(In preview) Generally Available: Private endpoint support for Azure HorizonDB clusters](https://azure.microsoft.com/updates?id=574153) · `Azure`
-- ☁️ [(In preview) Public Preview: Service tags for inbound rules in network security perimeter](https://azure.microsoft.com/updates?id=579201) · `Azure`
-- ☁️ [(In preview) Public Preview: Perimeter link (cross perimeter) in network security perimeter](https://azure.microsoft.com/updates?id=579206) · `Azure`
-- ☁️ [(In preview) Public Preview: Agent Grid helping secure AI agent communications](https://azure.microsoft.com/updates?id=580684) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure Adaptive Virtual Patching](https://azure.microsoft.com/updates?id=580689) · `Azure`
-- ☁️ [(In preview) Public Preview: AI Security add-on for Azure Firewall Premium](https://azure.microsoft.com/updates?id=580694) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure Bastion RDP and SSH vision](https://azure.microsoft.com/updates?id=580699) · `Azure`
-- 🛠 [Quad9’s withdrawal from France: A canary in the coal mine](https://blog.cloudflare.com/quad9-withdrawal-from-france/) · `Cloudflare`
-- ☁️ [(In preview) Public Preview: Azure API Management Application](https://azure.microsoft.com/updates?id=581277) · `Azure`
-- ☁️ [(In preview) Public Preview: Scale ExpressRoute Direct connectivity with link groups](https://azure.microsoft.com/updates?id=580926) · `Azure`
-- ☁️ [(In preview) Public Preview: Agent Sandbox cluster extension](https://azure.microsoft.com/updates?id=580916) · `Azure`
-- ☁️ [CVE-2026-130622 and CVE-2026-130623 - Incorrect authorization in credential loading and handling for namespace-scoped issuers in AWS Private CA Connector for Kubernetes (aws-privateca-issuer)](https://aws.amazon.com/security/security-bulletins/rss/2026-187-aws/) · `AWS`
-- ☁️ [Enforcing zero-trust dependency policies in AWS CodeBuild with JFrog Curation](https://aws.amazon.com/blogs/devops/enforcing-zero-trust-dependency-policies-in-aws-codebuild-with-jfrog-curation/) · `AWS`
-- ☁️ [(Launched) Generally Available: IBM Spectrum LSF integration with Azure Compute Fleet](https://azure.microsoft.com/updates?id=581259) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure Artifact Validation for VM images](https://azure.microsoft.com/updates?id=581249) · `Azure`
-- ☁️ [(In preview) Public Preview: VM adaptive placement](https://azure.microsoft.com/updates?id=581244) · `Azure`
-- ☁️ [(Launched) Generally Available: Discover Data Guardian from Sovereign Control Panel](https://azure.microsoft.com/updates?id=581226) · `Azure`
-- ☁️ [Announcing: Production Touch Ledger (PTL) Assessment Report](https://azure.microsoft.com/updates?id=581221) · `Azure`
-- ☁️ [(In preview) Public Preview: Sovereign Control Panel](https://azure.microsoft.com/updates?id=581220) · `Azure`
-- ☁️ [(In development) Private Preview: Azure confidential VMs on 5th Gen AMD EPYC processors (DCasv7 and ECasv7 series)](https://azure.microsoft.com/updates?id=581199) · `Azure`
-- ☁️ [(In development) Private Preview: Project Nova](https://azure.microsoft.com/updates?id=581193) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure Policy support for Azure HorizonDB](https://azure.microsoft.com/updates?id=581180) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure DDoS Protection peacetime telemetry](https://azure.microsoft.com/updates?id=581175) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure HorizonDB System Managed Maintenance Window](https://azure.microsoft.com/updates?id=581170) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure Linux 4.0](https://azure.microsoft.com/updates?id=581165) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure Ebsv6 and Ebdsv6](https://azure.microsoft.com/updates?id=581160) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure Compute Spot plus](https://azure.microsoft.com/updates?id=581145) · `Azure`
-- ☁️ [(Launched) Generally Available: Rename Server in Azure Database for MySQL](https://azure.microsoft.com/updates?id=581140) · `Azure`
-- ☁️ [(In preview) Public Preview: Windows Server 2028](https://azure.microsoft.com/updates?id=581135) · `Azure`
-- ☁️ [(In preview) Public Preview: Native AWS and Google Cloud support in Azure SRE Agent](https://azure.microsoft.com/updates?id=580975) · `Azure`
-- ☁️ [(In preview) Public Preview: Pod snapshot cluster extension](https://azure.microsoft.com/updates?id=580921) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure DDoS Protection support for NAT Gateway v2 IP](https://azure.microsoft.com/updates?id=580862) · `Azure`
-- ☁️ [(In preview) Generally Available: Azure DDoS Protection custom policy](https://azure.microsoft.com/updates?id=580852) · `Azure`
-- ☁️ [(In development) Private Preview: Slack integration for Azure SRE Agent](https://azure.microsoft.com/updates?id=580768) · `Azure`
-- ☁️ [(In preview) Public Preview: Microsoft Entra Agent ID and Agent 365 for Azure SRE Agent](https://azure.microsoft.com/updates?id=580763) · `Azure`
-- ☁️ [(In preview) Public Preview: Agent-to-Agent (A2A) protocol support in Azure SRE Agent](https://azure.microsoft.com/updates?id=580758) · `Azure`
-- ☁️ [(In preview) Public Preview: Microsoft Teams integration for Azure SRE Agent](https://azure.microsoft.com/updates?id=580753) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure Infrastructure Resiliency Manager](https://azure.microsoft.com/updates?id=580748) · `Azure`
-- ☁️ [(In preview) Public Preview: New integration, hybrid deployment, and observability capabilities in Azure Logic Apps](https://azure.microsoft.com/updates?id=580589) · `Azure`
-- ☁️ [(In preview) Public Preview: Enhanced developer experience in Azure Logic Apps Automation](https://azure.microsoft.com/updates?id=580559) · `Azure`
-- ☁️ [(In preview) Public Preview: Managed AI Models in Logic Apps Automation](https://azure.microsoft.com/updates?id=580554) · `Azure`
-- ☁️ [(In preview) Public Preview: Virtual network integration in Logic Apps Automation](https://azure.microsoft.com/updates?id=580549) · `Azure`
-- ☁️ [(In preview) Public Preview: New built-in Azure automation connectors in Logic Apps Automation](https://azure.microsoft.com/updates?id=580544) · `Azure`
-- ☁️ [(In preview) Public Preview: Decision actions in Azure Logic Apps Automation](https://azure.microsoft.com/updates?id=580539) · `Azure`
-- ☁️ [(In preview) Public Preview: Next-generation elastic architecture for Azure Application Gateway v2](https://azure.microsoft.com/updates?id=580428) · `Azure`
-- ☁️ [(In preview) Public Preview: Advanced load balancing in Azure Application Gateway](https://azure.microsoft.com/updates?id=580423) · `Azure`
-- ☁️ [(In preview) Public Preview: Centralized user authentication + JWT validation for Azure Application Gateway](https://azure.microsoft.com/updates?id=580418) · `Azure`
-- ☁️ [(In preview) Public Preview: Session-based authentication for Azure Blob and Data Lake Storage](https://azure.microsoft.com/updates?id=580306) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure Monitor Health Models](https://azure.microsoft.com/updates?id=580261) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure Monitor traces and Trace Analytics](https://azure.microsoft.com/updates?id=580184) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure Red Hat OpenShift with hosted control planes](https://azure.microsoft.com/updates?id=580136) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure AI Gateway](https://azure.microsoft.com/updates?id=580080) · `Azure`
-- ☁️ [(Launched) Generally Available: Microsoft Agent 365 integration with Azure API Management and Azure AI Gateway](https://azure.microsoft.com/updates?id=580055) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure API Management Premium v2](https://azure.microsoft.com/updates?id=580046) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure Connector Namespace](https://azure.microsoft.com/updates?id=580041) · `Azure`
-- ☁️ [(Launched) Generally Available: Unified Model API in Azure API Management](https://azure.microsoft.com/updates?id=580036) · `Azure`
-- ☁️ [(Launched) Generally Available:  Azure HorizonDB now integrates with Azure Advisor](https://azure.microsoft.com/updates?id=579938) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure HorizonDB Monitoring via Alerts](https://azure.microsoft.com/updates?id=579933) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure HorizonDB Auditing](https://azure.microsoft.com/updates?id=579928) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure Multicloud Interconnect new cloud service provider support](https://azure.microsoft.com/updates?id=579766) · `Azure`
-- ☁️ [(Launched) Generally Available: Microsoft Foundry Support for Business Applications in Work IQ](https://azure.microsoft.com/updates?id=579680) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure SQL Database container provisioning in SQL Server Management Studio](https://azure.microsoft.com/updates?id=579665) · `Azure`
-- ☁️ [(Launched) Generally Available: Improved Apache AGE graph query and ingestion performance on Azure HorizonDB](https://azure.microsoft.com/updates?id=579660) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure Application Gateway confidential compute support](https://azure.microsoft.com/updates?id=579649) · `Azure`
-- ☁️ [(In preview) Public Preview: Migrate Oracle databases to Azure Database for PostgreSQL using Azure Database Migration Service](https://azure.microsoft.com/updates?id=579607) · `Azure`
-- ☁️ [(In preview) Public Preview: Build Knowledge Graphs with AI pipeline in Azure HorizonDB](https://azure.microsoft.com/updates?id=579602) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure HorizonDB Generic Log Analytics Integration](https://azure.microsoft.com/updates?id=579574) · `Azure`
-- ☁️ [(In preview) Public Preview: Encryption at rest with customer-managed keys in Azure HorizonDB](https://azure.microsoft.com/updates?id=579540) · `Azure`
-- ☁️ [(In preview) Public Preview: Build with Azure SQL Database container locally without an Azure subscription or credit card](https://azure.microsoft.com/updates?id=579525) · `Azure`
-- ☁️ [(Launched) Generally Available: Managed Connectors in Azure Functions](https://azure.microsoft.com/updates?id=579440) · `Azure`
-- ☁️ [(In preview) Public Preview: Bring-your-own image and Cosmos DB MCP server in Azure Connector Namespace hosted MCP​](https://azure.microsoft.com/updates?id=579435) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure HorizonDB](https://azure.microsoft.com/updates?id=579388) · `Azure`
-- ☁️ [(Launched) Generally Available: Symmetric keys on Azure Key Vault Premium](https://azure.microsoft.com/updates?id=579374) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure Files NFS shares on HDD](https://azure.microsoft.com/updates?id=579369) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure SQL updates for mid-November 2026](https://azure.microsoft.com/updates?id=579359) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure DocumentDB elasticity—query from any node](https://azure.microsoft.com/updates?id=579354) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure Application Gateway advanced routing rules](https://azure.microsoft.com/updates?id=579324) · `Azure`
-- ☁️ [(In preview) Public Preview: AI Assisted Oracle-to-PostgreSQL Application Code Migration](https://azure.microsoft.com/updates?id=579231) · `Azure`
-- ☁️ [(In preview) Public Preview: Migrate Oracle databases to Azure HorizonDB using Azure Database Migration Service](https://azure.microsoft.com/updates?id=579226) · `Azure`
-- ☁️ [(Launched) Generally Available: Database Hub in Microsoft Fabric](https://azure.microsoft.com/updates?id=579216) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure Backup for Azure Cosmos DB](https://azure.microsoft.com/updates?id=579147) · `Azure`
-- ☁️ [(Launched) Generally Available: Smart Tier (Azure Blob and Data Lake Storage) in Azure Government and China regions](https://azure.microsoft.com/updates?id=579040) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure Blob Storage turbo tier](https://azure.microsoft.com/updates?id=579031) · `Azure`
-- ☁️ [(In preview) Public Preview: MSSQL extension for Visual Studio Code - local-to-cloud deployment wizard](https://azure.microsoft.com/updates?id=579014) · `Azure`
-- ☁️ [(In preview) Public Preview: MSSQL extension for Visual Studio Code- Azure SQL Database container provisioning](https://azure.microsoft.com/updates?id=579009) · `Azure`
-- ☁️ [(In preview) Public Preview: MSSQL extension for Visual Studio Code performance dashboard](https://azure.microsoft.com/updates?id=579004) · `Azure`
-- ☁️ [(Launched) Generally Available: Fuzzy string match is available across Microsoft SQL offerings](https://azure.microsoft.com/updates?id=578998) · `Azure`
-- ☁️ [(In preview) Public Preview: Task Queues for Azure Functions durable task scheduler](https://azure.microsoft.com/updates?id=578989) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure Functions Network Troubleshooter v2](https://azure.microsoft.com/updates?id=578980) · `Azure`
-- ☁️ [(In preview) Public Preview: OS-level dependency support via containers for Azure Functions Flex Consumption](https://azure.microsoft.com/updates?id=578975) · `Azure`
-- ☁️ [(In preview) Public Preview: Hosted Skill and Agent Bindings for Azure Functions](https://azure.microsoft.com/updates?id=578845) · `Azure`
-- ☁️ [(In preview) Public Preview: Geo-redundancy on Azure App Service](https://azure.microsoft.com/updates?id=578839) · `Azure`
-- ☁️ [(Launched) Generally Available: Durable Task extension for Microsoft Agent Framework](https://azure.microsoft.com/updates?id=578829) · `Azure`
-- ☁️ [(Launched) Generally Available: Private endpoints for Azure Functions durable task scheduler](https://azure.microsoft.com/updates?id=578824) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure App Service Builder](https://azure.microsoft.com/updates?id=578817) · `Azure`
-- ☁️ [(Launched) Generally Available: Golang support on Azure Functions Flex Consumption](https://azure.microsoft.com/updates?id=578812) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure Functions support for Node.js 26](https://azure.microsoft.com/updates?id=578807) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure Functions support for Python 3.15](https://azure.microsoft.com/updates?id=578802) · `Azure`
-- ☁️ [(In preview) Public Preview: Network Watcher rule recommendation](https://azure.microsoft.com/updates?id=578797) · `Azure`
-- ☁️ [(In preview) Public Preview: Network Watcher Private Link support](https://azure.microsoft.com/updates?id=578792) · `Azure`
-- ☁️ [(In preview) Public Preview: Network Watcher VNet Flow Logs enriched with networkInterfaceIP field](https://azure.microsoft.com/updates?id=578787) · `Azure`
-- ☁️ [(Launched) Generally Available: Customer-managed keys for Azure Functions durable task scheduler](https://azure.microsoft.com/updates?id=578768) · `Azure`
-- ☁️ [(In preview) Public Preview: Native disaster recovery for Azure Functions durable task scheduler](https://azure.microsoft.com/updates?id=578762) · `Azure`
-- ☁️ [(In preview) Public Preview: Durable Task SDK for Go](https://azure.microsoft.com/updates?id=578748) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure Network Watcher – Resource health and topology in connection monitor tests](https://azure.microsoft.com/updates?id=578623) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure Network Watcher – Connection analyzer](https://azure.microsoft.com/updates?id=578617) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure Network Watcher – Auto-create connection monitor](https://azure.microsoft.com/updates?id=578611) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure Network Watcher – AI summary of connection troubleshoot results](https://azure.microsoft.com/updates?id=578602) · `Azure`
-- ☁️ [(In preview) Public Preview: SQL Server 2025 support on Ubuntu 26.04 LTS](https://azure.microsoft.com/updates?id=578579) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure SQL updates for mid-November 2026](https://azure.microsoft.com/updates?id=578471) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure SQL Managed Instance updates for mid-November 2026](https://azure.microsoft.com/updates?id=578465) · `Azure`
-- ☁️ [(In preview) Public Preview:  AI-assisted data modeler and other updates in Azure Cosmos DB extension for VS Code](https://azure.microsoft.com/updates?id=578444) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure Cosmos DB Shell](https://azure.microsoft.com/updates?id=578439) · `Azure`
-- ☁️ [(In preview) Public Preview: Managed MCP Server in Azure Cosmos DB](https://azure.microsoft.com/updates?id=578434) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure HorizonDB now available in 15 regions](https://azure.microsoft.com/updates?id=578314) · `Azure`
-- ☁️ [(In preview) Public Preview: Fine-grained role-based access control for databases and collections in Azure DocumentDB](https://azure.microsoft.com/updates?id=578262) · `Azure`
-- ☁️ [(In preview) Public Preview: DocumentDB on Azure Local](https://azure.microsoft.com/updates?id=578255) · `Azure`
-- ☁️ [(In preview) Public Preview: DocumentDB enabled by Azure Arc](https://azure.microsoft.com/updates?id=578242) · `Azure`
-- ☁️ [(Launched) Generally Available: DocumentDB extension for VS Code](https://azure.microsoft.com/updates?id=578237) · `Azure`
-- ☁️ [(In preview) Public Preview: Full-text search in Azure DocumentDB](https://azure.microsoft.com/updates?id=578232) · `Azure`
-- ☁️ [(In preview) Public Preview: Azure Network Watcher – Packet capture insights](https://azure.microsoft.com/updates?id=578172) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure Cosmos DB SDK for Rust](https://azure.microsoft.com/updates?id=578054) · `Azure`
-- ☁️ [(In preview) Public Preview: Embedding generation in Azure Cosmos DB](https://azure.microsoft.com/updates?id=578049) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure Backup for Azure Cosmos DB](https://azure.microsoft.com/updates?id=578044) · `Azure`
-- ☁️ [(Launched) Generally Available: Zone-redundant Next-gen GP tier in Azure SQL Managed Instance](https://azure.microsoft.com/updates?id=578033) · `Azure`
-- ☁️ [(Launched) Generally Available: Azure SQL Managed Instance link support for availability groups with multiple databases](https://azure.microsoft.com/updates?id=578028) · `Azure`
-- ☁️ [(In preview) Public Preview: Shard-level metrics in Azure Managed Redis](https://azure.microsoft.com/updates?id=577599) · `Azure`
-- ☁️ [(In preview) Public Preview: Redis 8 in Azure Managed Redis](https://azure.microsoft.com/updates?id=577594) · `Azure`
-- ☁️ [(In preview) Public Preview: IP filtering in Azure Managed Redis](https://azure.microsoft.com/updates?id=577589) · `Azure`
-- ☁️ [CVE-2026-130621- Time-of-check time-of-use race condition in the port selection in AWS efs-utils](https://aws.amazon.com/security/security-bulletins/rss/2026-186-aws/) · `AWS`
-- ☁️ [Microsoft and Oracle bring agentic AI into flow of enterprise work](https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/) · `Azure`
-- ☁️ [Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations](https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/) · `Azure`
-- ☁️ [Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI](https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/) · `Azure`
-- ☁️ [Secure MCP integrations for AWS DevOps Agent with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/devops/secure-mcp-integrations-for-aws-devops-agent-with-amazon-bedrock-agentcore/) · `AWS`
-- ☁️ [Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era](https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/) · `Azure`
-- ☁️ [Continuous improvement comes to Microsoft Foundry](https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/) · `Azure`
-- ☁️ [End of Maintenance (EoM) and End of Life (EoL): Citrix ADC Firmware 13.1](https://cloud.ibm.com/status?query=End+of+Maintenance+%28EoM%29+and+End+of+Life+%28EoL%29%3A+Citrix+ADC+Firmware+13.1+&selected=announcement) · `IBM Cloud Status`
-- ☁️ [Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent](https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/) · `Azure`

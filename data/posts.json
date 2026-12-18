@@ -2092,46 +2092,6 @@
   ],
   "cat": "official"
  },
- "https://aws.amazon.com/blogs/devops/reducing-database-incident-mttr-by-73-with-a-custom-aws-devops-agent-skill/": {
-  "title": "Reducing database incident MTTR by 73% with a custom AWS DevOps Agent Skill",
-  "date": "2026-11-17T22:27:48+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/blogs/devops/enforcing-zero-trust-dependency-policies-in-aws-codebuild-with-jfrog-curation/": {
-  "title": "Enforcing zero-trust dependency policies in AWS CodeBuild with JFrog Curation",
-  "date": "2026-11-17T20:08:18+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/blogs/devops/secure-mcp-integrations-for-aws-devops-agent-with-amazon-bedrock-agentcore/": {
-  "title": "Secure MCP integrations for AWS DevOps Agent with Amazon Bedrock AgentCore",
-  "date": "2026-11-17T18:24:37+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/security/security-bulletins/rss/2026-186-aws/": {
-  "title": "CVE-2026-130621- Time-of-check time-of-use race condition in the port selection in AWS efs-utils",
-  "date": "2026-11-17T19:18:32+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/security/security-bulletins/rss/2026-187-aws/": {
-  "title": "CVE-2026-130622 and CVE-2026-130623 - Incorrect authorization in credential loading and handling for namespace-scoped issuers in AWS Private CA Connector for Kubernetes (aws-privateca-issuer)",
-  "date": "2026-11-17T20:11:26+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
  "https://aws.amazon.com/security/security-bulletins/rss/2026-188-aws/": {
   "title": "CVE-2026-130638 - Path traversal in the object detection dataset preparation tool in AutoGluon MultiModal",
   "date": "2026-11-18T18:18:11+00:00",
@@ -2900,1230 +2860,6 @@
   ],
   "cat": "official"
  },
- "https://azure.microsoft.com/updates?id=581503": {
-  "title": "[In preview] Public Preview: Immutable snapshots for Azure Disk Storage",
-  "date": "2026-11-18T00:00:09+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581227": {
-  "title": "Announcing: Azure Boost observability for NVMe disks",
-  "date": "2026-11-18T00:00:09+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579590": {
-  "title": "[Launched] Generally Available: Intel and AMD v6 with temp disk for Azure Database for PostgreSQL",
-  "date": "2026-11-17T23:52:49+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579595": {
-  "title": "[Launched] Generally Available: Intel and AMD v5 diskless tier for Azure Database for PostgreSQL",
-  "date": "2026-11-17T23:51:44+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579585": {
-  "title": "[Launched] Generally Available: Cobalt 200 compute for Azure Database for PostgreSQL",
-  "date": "2026-11-17T23:50:40+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=574168": {
-  "title": "[Launched] Generally Available: Geo-redundant backup and restore for Azure HorizonDB",
-  "date": "2026-11-17T23:47:55+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=574163": {
-  "title": "[In preview] Generally Available: Customize backup retention from 1 to 35 days in Azure HorizonDB",
-  "date": "2026-11-17T23:46:26+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=571488": {
-  "title": "[Launched] Generally Available: Throughput buckets in Azure Cosmos DB",
-  "date": "2026-11-17T23:44:26+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=563097": {
-  "title": "[In preview] Limited Preview: AI model management in Azure HorizonDB",
-  "date": "2026-11-17T23:42:10+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=577520": {
-  "title": "[Launched] Generally Available: Semantic Reranker in Azure Cosmos DB",
-  "date": "2026-11-17T23:07:42+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581120": {
-  "title": "[In preview] Public Preview: Pod Sandboxing kata-vm-isolation-v2 runtime class",
-  "date": "2026-11-17T23:00:02+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581634": {
-  "title": "[In preview] Pulic Preview: Azure Elastic SAN Next Generation",
-  "date": "2026-11-17T22:54:18+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581209": {
-  "title": "[In preview] Limited Preview: Azure Workload Center for SAP and Azure Copilot Run SAP Agent",
-  "date": "2026-11-17T22:48:10+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581214": {
-  "title": "[In preview] Limited Preview: Azure Workload Center for Oracle and Azure Copilot Run Oracle Agent",
-  "date": "2026-11-17T22:46:30+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580091": {
-  "title": "[In preview] Public Preview: Database Agent for SQL with contextual Copilot",
-  "date": "2026-11-17T22:43:01+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579644": {
-  "title": "[Launched] Generally Available: Database Hub real-time performance dashboards",
-  "date": "2026-11-17T22:42:06+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581308": {
-  "title": "[In development] Private Preview: Azure DH/EHasv8 VMs based on 6th Gen AMD EPYC™ (“Venice”) processors",
-  "date": "2026-11-17T22:40:50+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579221": {
-  "title": "[In preview] Public Preview: Azure SQL DB Hyperscale Cross Database Querying",
-  "date": "2026-11-17T22:35:29+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579349": {
-  "title": "[Launched] Generally Available: Near-instant provisioning for Azure DocumentDB clusters",
-  "date": "2026-11-17T21:57:41+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581130": {
-  "title": "[Launched] Generally Available: Confidential VMs with Intel TDX support on AKS",
-  "date": "2026-11-17T21:00:05+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581125": {
-  "title": "[In preview] Public Preview: Confidential VMs with OS Disk Encryption support on AKS",
-  "date": "2026-11-17T21:00:05+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=574153": {
-  "title": "[In preview] Generally Available: Private endpoint support for Azure HorizonDB clusters",
-  "date": "2026-11-17T20:56:06+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579201": {
-  "title": "[In preview] Public Preview: Service tags for inbound rules in network security perimeter",
-  "date": "2026-11-17T20:52:28+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579206": {
-  "title": "[In preview] Public Preview: Perimeter link (cross perimeter) in network security perimeter",
-  "date": "2026-11-17T20:51:13+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580684": {
-  "title": "[In preview] Public Preview: Agent Grid helping secure AI agent communications",
-  "date": "2026-11-17T20:47:31+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580689": {
-  "title": "[In preview] Public Preview: Azure Adaptive Virtual Patching",
-  "date": "2026-11-17T20:29:13+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580694": {
-  "title": "[In preview] Public Preview: AI Security add-on for Azure Firewall Premium",
-  "date": "2026-11-17T20:27:29+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580699": {
-  "title": "[In preview] Public Preview: Azure Bastion RDP and SSH vision",
-  "date": "2026-11-17T20:25:18+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581277": {
-  "title": "[In preview] Public Preview: Azure API Management Application",
-  "date": "2026-11-17T20:15:03+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580926": {
-  "title": "[In preview] Public Preview: Scale ExpressRoute Direct connectivity with link groups",
-  "date": "2026-11-17T20:15:03+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580916": {
-  "title": "[In preview] Public Preview: Agent Sandbox cluster extension",
-  "date": "2026-11-17T20:15:03+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581259": {
-  "title": "[Launched] Generally Available: IBM Spectrum LSF integration with Azure Compute Fleet",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581249": {
-  "title": "[In preview] Public Preview: Azure Artifact Validation for VM images",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581244": {
-  "title": "[In preview] Public Preview: VM adaptive placement",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581226": {
-  "title": "[Launched] Generally Available: Discover Data Guardian from Sovereign Control Panel",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581221": {
-  "title": "Announcing: Production Touch Ledger (PTL) Assessment Report",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581220": {
-  "title": "[In preview] Public Preview: Sovereign Control Panel",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581199": {
-  "title": "[In development] Private Preview: Azure confidential VMs on 5th Gen AMD EPYC processors (DCasv7 and ECasv7 series)",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581193": {
-  "title": "[In development] Private Preview: Project Nova",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581180": {
-  "title": "[Launched] Generally Available: Azure Policy support for Azure HorizonDB",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581175": {
-  "title": "[In preview] Public Preview: Azure DDoS Protection peacetime telemetry",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581170": {
-  "title": "[Launched] Generally Available: Azure HorizonDB System Managed Maintenance Window",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581165": {
-  "title": "[Launched] Generally Available: Azure Linux 4.0",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581160": {
-  "title": "[Launched] Generally Available: Azure Ebsv6 and Ebdsv6",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581145": {
-  "title": "[In preview] Public Preview: Azure Compute Spot plus",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581140": {
-  "title": "[Launched] Generally Available: Rename Server in Azure Database for MySQL",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=581135": {
-  "title": "[In preview] Public Preview: Windows Server 2028",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580975": {
-  "title": "[In preview] Public Preview: Native AWS and Google Cloud support in Azure SRE Agent",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580921": {
-  "title": "[In preview] Public Preview: Pod snapshot cluster extension",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580862": {
-  "title": "[In preview] Public Preview: Azure DDoS Protection support for NAT Gateway v2 IP",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580852": {
-  "title": "[In preview] Generally Available: Azure DDoS Protection custom policy",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580768": {
-  "title": "[In development] Private Preview: Slack integration for Azure SRE Agent",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580763": {
-  "title": "[In preview] Public Preview: Microsoft Entra Agent ID and Agent 365 for Azure SRE Agent",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580758": {
-  "title": "[In preview] Public Preview: Agent-to-Agent (A2A) protocol support in Azure SRE Agent",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580753": {
-  "title": "[In preview] Public Preview: Microsoft Teams integration for Azure SRE Agent",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580748": {
-  "title": "[Launched] Generally Available: Azure Infrastructure Resiliency Manager",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580589": {
-  "title": "[In preview] Public Preview: New integration, hybrid deployment, and observability capabilities in Azure Logic Apps",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580559": {
-  "title": "[In preview] Public Preview: Enhanced developer experience in Azure Logic Apps Automation",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580554": {
-  "title": "[In preview] Public Preview: Managed AI Models in Logic Apps Automation",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580549": {
-  "title": "[In preview] Public Preview: Virtual network integration in Logic Apps Automation",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580544": {
-  "title": "[In preview] Public Preview: New built-in Azure automation connectors in Logic Apps Automation",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580539": {
-  "title": "[In preview] Public Preview: Decision actions in Azure Logic Apps Automation",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580428": {
-  "title": "[In preview] Public Preview: Next-generation elastic architecture for Azure Application Gateway v2",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580423": {
-  "title": "[In preview] Public Preview: Advanced load balancing in Azure Application Gateway",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580418": {
-  "title": "[In preview] Public Preview: Centralized user authentication + JWT validation for Azure Application Gateway",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580306": {
-  "title": "[In preview] Public Preview: Session-based authentication for Azure Blob and Data Lake Storage",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580261": {
-  "title": "[Launched] Generally Available: Azure Monitor Health Models",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580184": {
-  "title": "[In preview] Public Preview: Azure Monitor traces and Trace Analytics",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580136": {
-  "title": "[Launched] Generally Available: Azure Red Hat OpenShift with hosted control planes",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580080": {
-  "title": "[Launched] Generally Available: Azure AI Gateway",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580055": {
-  "title": "[Launched] Generally Available: Microsoft Agent 365 integration with Azure API Management and Azure AI Gateway",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580046": {
-  "title": "[Launched] Generally Available: Azure API Management Premium v2",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580041": {
-  "title": "[Launched] Generally Available: Azure Connector Namespace",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=580036": {
-  "title": "[Launched] Generally Available: Unified Model API in Azure API Management",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579938": {
-  "title": "[Launched] Generally Available:  Azure HorizonDB now integrates with Azure Advisor",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579933": {
-  "title": "[Launched] Generally Available: Azure HorizonDB Monitoring via Alerts",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579928": {
-  "title": "[Launched] Generally Available: Azure HorizonDB Auditing",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579766": {
-  "title": "[Launched] Generally Available: Azure Multicloud Interconnect new cloud service provider support",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579680": {
-  "title": "[Launched] Generally Available: Microsoft Foundry Support for Business Applications in Work IQ",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579665": {
-  "title": "[In preview] Public Preview: Azure SQL Database container provisioning in SQL Server Management Studio",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579660": {
-  "title": "[Launched] Generally Available: Improved Apache AGE graph query and ingestion performance on Azure HorizonDB",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579649": {
-  "title": "[In preview] Public Preview: Azure Application Gateway confidential compute support",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579607": {
-  "title": "[In preview] Public Preview: Migrate Oracle databases to Azure Database for PostgreSQL using Azure Database Migration Service",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579602": {
-  "title": "[In preview] Public Preview: Build Knowledge Graphs with AI pipeline in Azure HorizonDB",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579574": {
-  "title": "[Launched] Generally Available: Azure HorizonDB Generic Log Analytics Integration",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579540": {
-  "title": "[In preview] Public Preview: Encryption at rest with customer-managed keys in Azure HorizonDB",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579525": {
-  "title": "[In preview] Public Preview: Build with Azure SQL Database container locally without an Azure subscription or credit card",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579440": {
-  "title": "[Launched] Generally Available: Managed Connectors in Azure Functions",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579435": {
-  "title": "[In preview] Public Preview: Bring-your-own image and Cosmos DB MCP server in Azure Connector Namespace hosted MCP​",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579388": {
-  "title": "[Launched] Generally Available: Azure HorizonDB",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579374": {
-  "title": "[Launched] Generally Available: Symmetric keys on Azure Key Vault Premium",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579369": {
-  "title": "[In preview] Public Preview: Azure Files NFS shares on HDD",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579359": {
-  "title": "[In preview] Public Preview: Azure SQL updates for mid-November 2026",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579354": {
-  "title": "[Launched] Generally Available: Azure DocumentDB elasticity—query from any node",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579324": {
-  "title": "[In preview] Public Preview: Azure Application Gateway advanced routing rules",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579231": {
-  "title": "[In preview] Public Preview: AI Assisted Oracle-to-PostgreSQL Application Code Migration",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579226": {
-  "title": "[In preview] Public Preview: Migrate Oracle databases to Azure HorizonDB using Azure Database Migration Service",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579216": {
-  "title": "[Launched] Generally Available: Database Hub in Microsoft Fabric",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579147": {
-  "title": "[Launched] Generally Available: Azure Backup for Azure Cosmos DB",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579040": {
-  "title": "[Launched] Generally Available: Smart Tier (Azure Blob and Data Lake Storage) in Azure Government and China regions",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579031": {
-  "title": "[In preview] Public Preview: Azure Blob Storage turbo tier",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579014": {
-  "title": "[In preview] Public Preview: MSSQL extension for Visual Studio Code - local-to-cloud deployment wizard",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579009": {
-  "title": "[In preview] Public Preview: MSSQL extension for Visual Studio Code- Azure SQL Database container provisioning",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=579004": {
-  "title": "[In preview] Public Preview: MSSQL extension for Visual Studio Code performance dashboard",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578998": {
-  "title": "[Launched] Generally Available: Fuzzy string match is available across Microsoft SQL offerings",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578989": {
-  "title": "[In preview] Public Preview: Task Queues for Azure Functions durable task scheduler",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578980": {
-  "title": "[In preview] Public Preview: Azure Functions Network Troubleshooter v2",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578975": {
-  "title": "[In preview] Public Preview: OS-level dependency support via containers for Azure Functions Flex Consumption",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578845": {
-  "title": "[In preview] Public Preview: Hosted Skill and Agent Bindings for Azure Functions",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578839": {
-  "title": "[In preview] Public Preview: Geo-redundancy on Azure App Service",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578829": {
-  "title": "[Launched] Generally Available: Durable Task extension for Microsoft Agent Framework",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578824": {
-  "title": "[Launched] Generally Available: Private endpoints for Azure Functions durable task scheduler",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578817": {
-  "title": "[In preview] Public Preview: Azure App Service Builder",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578812": {
-  "title": "[Launched] Generally Available: Golang support on Azure Functions Flex Consumption",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578807": {
-  "title": "[In preview] Public Preview: Azure Functions support for Node.js 26",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578802": {
-  "title": "[In preview] Public Preview: Azure Functions support for Python 3.15",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578797": {
-  "title": "[In preview] Public Preview: Network Watcher rule recommendation",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578792": {
-  "title": "[In preview] Public Preview: Network Watcher Private Link support",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578787": {
-  "title": "[In preview] Public Preview: Network Watcher VNet Flow Logs enriched with networkInterfaceIP field",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578768": {
-  "title": "[Launched] Generally Available: Customer-managed keys for Azure Functions durable task scheduler",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578762": {
-  "title": "[In preview] Public Preview: Native disaster recovery for Azure Functions durable task scheduler",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578748": {
-  "title": "[In preview] Public Preview: Durable Task SDK for Go",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578623": {
-  "title": "[In preview] Public Preview: Azure Network Watcher – Resource health and topology in connection monitor tests",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578617": {
-  "title": "[In preview] Public Preview: Azure Network Watcher – Connection analyzer",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578611": {
-  "title": "[In preview] Public Preview: Azure Network Watcher – Auto-create connection monitor",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578602": {
-  "title": "[In preview] Public Preview: Azure Network Watcher – AI summary of connection troubleshoot results",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578579": {
-  "title": "[In preview] Public Preview: SQL Server 2025 support on Ubuntu 26.04 LTS",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578471": {
-  "title": "[Launched] Generally Available: Azure SQL updates for mid-November 2026",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578465": {
-  "title": "[Launched] Generally Available: Azure SQL Managed Instance updates for mid-November 2026",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578444": {
-  "title": "[In preview] Public Preview:  AI-assisted data modeler and other updates in Azure Cosmos DB extension for VS Code",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578439": {
-  "title": "[Launched] Generally Available: Azure Cosmos DB Shell",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578434": {
-  "title": "[In preview] Public Preview: Managed MCP Server in Azure Cosmos DB",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578314": {
-  "title": "[Launched] Generally Available: Azure HorizonDB now available in 15 regions",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578262": {
-  "title": "[In preview] Public Preview: Fine-grained role-based access control for databases and collections in Azure DocumentDB",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578255": {
-  "title": "[In preview] Public Preview: DocumentDB on Azure Local",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578242": {
-  "title": "[In preview] Public Preview: DocumentDB enabled by Azure Arc",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578237": {
-  "title": "[Launched] Generally Available: DocumentDB extension for VS Code",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578232": {
-  "title": "[In preview] Public Preview: Full-text search in Azure DocumentDB",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578172": {
-  "title": "[In preview] Public Preview: Azure Network Watcher – Packet capture insights",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578054": {
-  "title": "[Launched] Generally Available: Azure Cosmos DB SDK for Rust",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578049": {
-  "title": "[In preview] Public Preview: Embedding generation in Azure Cosmos DB",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578044": {
-  "title": "[Launched] Generally Available: Azure Backup for Azure Cosmos DB",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578033": {
-  "title": "[Launched] Generally Available: Zone-redundant Next-gen GP tier in Azure SQL Managed Instance",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=578028": {
-  "title": "[Launched] Generally Available: Azure SQL Managed Instance link support for availability groups with multiple databases",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=577599": {
-  "title": "[In preview] Public Preview: Shard-level metrics in Azure Managed Redis",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=577594": {
-  "title": "[In preview] Public Preview: Redis 8 in Azure Managed Redis",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/updates?id=577589": {
-  "title": "[In preview] Public Preview: IP filtering in Azure Managed Redis",
-  "date": "2026-11-17T20:00:32+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/": {
-  "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
-  "date": "2026-11-17T18:35:00+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/": {
-  "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
-  "date": "2026-11-17T18:35:00+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/": {
-  "title": "Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI",
-  "date": "2026-11-17T18:35:00+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/": {
-  "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
-  "date": "2026-11-17T18:20:00+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/": {
-  "title": "Continuous improvement comes to Microsoft Foundry",
-  "date": "2026-11-17T18:15:00+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
- "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/": {
-  "title": "Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent",
-  "date": "2026-11-17T18:05:00+00:00",
-  "tags": [
-   "Azure"
-  ],
-  "cat": "official"
- },
  "https://www.digitalocean.com/blog/now-generally-available-insights": {
   "title": "DigitalOcean Insights is now generally available: Unified observability across every layer of your stack",
   "date": "2026-11-24T14:30:00.047000+00:00",
@@ -4183,14 +2919,6 @@
  "https://cloud.ibm.com/status?query=Upcoming+Public+TLS+Certificate+Lifetime+Changes+for+IBM+Cloud+Secrets+Manager+Customers&selected=announcement": {
   "title": "Upcoming Public TLS Certificate Lifetime Changes for IBM Cloud Secrets Manager Customers",
   "date": "2026-11-18T15:04:35+00:00",
-  "tags": [
-   "IBM Cloud Status"
-  ],
-  "cat": "official"
- },
- "https://cloud.ibm.com/status?query=End+of+Maintenance+%28EoM%29+and+End+of+Life+%28EoL%29%3A+Citrix+ADC+Firmware+13.1+&selected=announcement": {
-  "title": "End of Maintenance (EoM) and End of Life (EoL): Citrix ADC Firmware 13.1",
-  "date": "2026-11-17T18:12:20+00:00",
   "tags": [
    "IBM Cloud Status"
   ],
@@ -4606,14 +3334,6 @@
  "https://blog.cloudflare.com/java4shell-waf-protection/": {
   "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
   "date": "2026-11-18T14:52:10+00:00",
-  "tags": [
-   "Cloudflare"
-  ],
-  "cat": "tools"
- },
- "https://blog.cloudflare.com/quad9-withdrawal-from-france/": {
-  "title": "Quad9’s withdrawal from France: A canary in the coal mine",
-  "date": "2026-11-17T20:24:27+00:00",
   "tags": [
    "Cloudflare"
   ],
@@ -57062,8 +55782,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/daanial/csf-authrelay-alert-zero-failed-logins-that-mailbox-password-is-already-stolen-94f": {
   "title": "CSF AUTHRELAY Alert, Zero Failed Logins — That Mailbox Password Is Already Stolen",
@@ -57072,8 +55791,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/privatebyte/why-we-built-unmetered-kvm-vps-199mo-flat-0351k-data-apis-and-a-multi-model-ai-router-njh": {
   "title": "Why We Built Unmetered KVM VPS ($1.99/mo), Flat $0.35/1k Data APIs, and a Multi-Model AI Router Under One Roof",
@@ -57082,8 +55800,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/bonguluriamruthavarshiniux/testing-whether-ai-memory-improves-incident-response-58o7": {
   "title": "Testing Whether AI Memory Improves Incident Response",
@@ -57092,8 +55809,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/avalakunta_dalini_98f800b/sentinelops-ai-3hbd": {
   "title": "SentinelOps AI",
@@ -57102,8 +55818,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/akshaya_devata_5185f97ac0/stop-re-solving-the-same-outage-ai-agents-with-hindsight-memory-5hfa": {
   "title": "Stop Re-solving the Same Outage: AI Agents with Hindsight Memory",
@@ -57112,8 +55827,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/devopsjobupdates/linux-tar-command-tutorial-for-devops-back-up-list-and-restore-safely-3aik": {
   "title": "Linux tar Command Tutorial for DevOps: Back Up, List and Restore Safely",
@@ -57192,8 +55906,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/devopsjobupdates/docker-system-prune-tutorial-reclaim-disk-space-without-deleting-data-14jk": {
   "title": "Docker System Prune Tutorial: Reclaim Disk Space Without Deleting Data",
@@ -57237,8 +55950,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/devopsjobupdates/docker-compose-profiles-tutorial-optional-services-in-one-file-42d7": {
   "title": "Docker Compose Profiles Tutorial: Optional Services in One File",
@@ -57317,8 +56029,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/rana_usman_e7fc15b77fdd9d/find-why-a-user-is-missing-from-a-microsoft-entra-dynamic-group-4k77": {
   "title": "Find why a user is missing from a Microsoft Entra dynamic group",
@@ -57327,8 +56038,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/khanhvo_perk/same-server-3-apart-i-benchmarked-cloudways-standard-vs-premium-in-place-2efg": {
   "title": "Same server, $3 apart: I benchmarked Cloudways Standard vs Premium in place",
@@ -57337,8 +56047,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/meteorops/docker-swarm-vs-kubernetes-is-swarm-dead-and-how-to-pick-3ab8": {
   "title": "Docker Swarm vs Kubernetes: Is Swarm Dead, and How to Pick",
@@ -57382,8 +56091,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/jon_at_backboardio/are-you-dumb-bro-theres-a-580-billion-queue-18ko": {
   "title": "Are You Dumb, Bro? There's a $580 Billion Queue",
@@ -57392,8 +56100,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/brywritescode/hiring-engineers-in-japan-eor-contractor-or-local-entity-for-a-foreign-tech-company-1fi1": {
   "title": "Hiring Engineers in Japan: EOR, Contractor, or Local Entity for a Foreign Tech Company",
@@ -57402,8 +56109,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/dmr4ik/lets-get-started-with-aws-practical-guide-2g84": {
   "title": "Let’s get started with AWS: Practical Guide",
@@ -57447,8 +56153,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/fancyapps/a-one-replica-rolling-update-deadlocked-on-its-own-disk-i-took-the-multi-attach-error-apart-138m": {
   "title": "A one-replica rolling update deadlocked on its own disk. I took the Multi-Attach error apart",
@@ -57457,8 +56162,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://thenewstack.io/elastic-ai-sre-alerts/": {
   "title": "Why Elastic gives its AI a self-learning map before it investigates an alert",
@@ -57467,8 +56171,7 @@
    "The New Stack"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://thenewstack.io/elastic-metrics-cloud-outages/": {
   "title": "When you can see everything, why is an outage so hard to explain?",
@@ -57477,8 +56180,7 @@
    "The New Stack"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@demostenesbr/forward-deployed-engineer-the-bridge-between-theory-and-practice-04de2576f6e5": {
   "title": "Forward Deployed Engineer: the bridge between theory and practice.",
@@ -57487,8 +56189,7 @@
    "aws"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://susmith508.medium.com/amazon-how-a-garage-bookstore-nearly-died-in-the-dot-com-crash-and-built-a-cloud-that-runs-the-df5417297c99": {
   "title": "Amazon: How a Garage Bookstore Nearly Died in the Dot-Com Crash and Built a Cloud That Runs the…",
@@ -57497,8 +56198,7 @@
    "aws"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@minseungkim1017/3-aws-vpc-questions-every-developer-should-be-able-to-answer-82fd1cdb990a": {
   "title": "3 AWS VPC Questions Every Developer Should Be Able to Answer",
@@ -57719,8 +56419,7 @@
    "gcp"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@me.shubho/why-does-google-cloud-build-require-an-underscore-for-custom-variables-ab77ce6a9a33": {
   "title": "Why Does Google Cloud Build Require an Underscore for Custom Variables?",
@@ -57729,8 +56428,7 @@
    "google-cloud-platform"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@mahrab.khan/bad-data-costs-more-than-no-data-choosing-the-right-data-collection-method-in-2027-28e9f2e6b588": {
   "title": "Bad Data Costs More Than No Data: Choosing the Right Data Collection Method in 2027",
@@ -57739,8 +56437,7 @@
    "google-cloud-platform"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://timhuttonco.medium.com/bigquerys-recommendation-hub-for-data-agents-is-generally-available-91cb4e1ed28a": {
   "title": "BigQuery’s Recommendation Hub for Data Agents Is Generally Available",
@@ -57749,8 +56446,7 @@
    "google-cloud-platform"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/ai-simplified-in-plain-english/running-unmodified-gguf-models-directly-on-a-single-tpu-v5e-1-4a25ea736b21": {
   "title": "Running Unmodified GGUF Models Directly on a Single TPU v5e-1",
@@ -57759,8 +56455,7 @@
    "google-cloud-platform"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@anamul.hqaue/introducing-qooal-simplifying-the-digital-tech-7f46d86d7192": {
   "title": "Introducing Qooal: Simplifying the Digital Tech Stack for Entrepreneurs and Startups",
@@ -57769,8 +56464,7 @@
    "google-cloud-platform"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@seoxthetechio/aws-vs-azure-vs-gcp-the-5-factor-framework-we-use-before-any-client-commits-aeafd4c701cb": {
   "title": "AWS vs Azure vs GCP: The 5-Factor Framework We Use Before Any Client Commits",
@@ -57922,8 +56616,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@antoine.loizeau/azure-sre-agent-for-aks-let-the-agent-diagnose-keep-the-approval-48126215803b": {
   "title": "Azure SRE Agent for AKS: let the agent diagnose, keep the approval",
@@ -58188,8 +56881,7 @@
    "cloud-security"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@Rohan.Kolte/ai-assisted-local-aws-security-audit-console-built-with-prowler-scoutsuite-and-boto3-952f9e0c3b0c": {
   "title": "AI-Assisted Local AWS Security Audit Console: Built with Prowler, ScoutSuite, and Boto3",
@@ -58233,8 +56925,7 @@
    "cloud-security"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@ilan_mintz/between-vulnerability-assessment-vulnerability-management-e31f99c320cb": {
   "title": "Between Vulnerability Assessment & Vulnerability Management",
@@ -58243,8 +56934,7 @@
    "devsecops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@blessikolathuru04/how-i-built-an-ai-incident-response-agent-using-hindsight-64e06feb5d54": {
   "title": "How I Built an AI Incident Response Agent Using Hindsight",
@@ -58253,8 +56943,7 @@
    "devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://mehgungoren.medium.com/secrets-management-at-scale-vault-438531871633": {
   "title": "Secrets Management at Scale: Vault",
@@ -58264,8 +56953,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@harshithareddypatlolla4/on-call-incident-agent-building-ai-that-learns-from-past-incidents-e64964d0f8ac": {
   "title": "On-Call Incident Agent: Building AI That Learns from Past Incidents",
@@ -58274,8 +56962,7 @@
    "devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@grokybotster/stop-pasting-whole-journalctl-output-into-your-llm-5e517872b06b": {
   "title": "Stop Pasting Whole journalctl Output Into Your LLM",
@@ -58284,8 +56971,7 @@
    "devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://soumiyajit.medium.com/kubernetes-v1-38-the-lotus-of-the-heart-5df8b090e5a2": {
   "title": "Kubernetes v1.38: The Lotus of the Heart",
@@ -58330,8 +57016,7 @@
    "devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@mokkapatijayadeep8/why-your-incident-assistant-should-separate-ticket-state-from-operational-memory-d9359c09998f": {
   "title": "Why I Built Persistent Incident Memory with Hindsight AI Instead of Another Stateless Chatbot",
@@ -58340,8 +57025,7 @@
    "devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@sreelekha200605/deploywise-ai-an-ai-powered-devops-pipeline-agent-7b78ae97cb79": {
   "title": "DeployWise-AI: An AI-Powered DevOps Pipeline Agent",
@@ -58385,8 +57069,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@abdullahbinaminmeo/the-config-change-was-small-the-pods-never-came-back-e9f9a256f593": {
   "title": "The Config Change Was Small. The Pods Never Came Back.",
@@ -58396,8 +57079,7 @@
    "sre"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/engineering-playbook/30-kubernetes-interview-questions-that-expose-engineers-who-have-never-been-paged-312d7318fbb8": {
   "title": "30 Kubernetes Interview Questions That Expose Engineers Who Have Never Been Paged",
@@ -58546,8 +57228,7 @@
    "terraform"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://maliwaddevops.medium.com/terraform-provider-configuration-provider-tf-7c75b304fccf": {
   "title": "Terraform Provider Configuration (provider.tf):",
@@ -58661,8 +57342,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://seanbk.medium.com/claude-code-unattended-docker-sandboxes-c166ff6486b0": {
   "title": "How to run Claude Code unattended in Docker Sandboxes",
@@ -58741,8 +57421,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@calebackom/aws-emulator-how-to-build-and-test-aws-applications-locally-without-an-aws-account-7d839bb2b450": {
   "title": "AWS Emulator: How to Build and Test AWS Applications Locally Without an AWS Account",
@@ -58821,8 +57500,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@arvindverma021/applied-to-20-devops-jobs-got-zero-replies-your-skills-may-not-be-the-problem-ddf2c7984491": {
   "title": "Applied to 20+ DevOps Jobs. Got Zero Replies? Your Skills May Not Be the Problem.",
@@ -58866,8 +57544,7 @@
    "ci-cd"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@rk90229/why-uefi-vm-live-migration-fails-reproducing-size-mismatch-system-flash0-in-plain-qemu-22e5d6f0125e": {
   "title": "Why UEFI VM Live Migration Fails Reproducing “Size mismatch: system.flash0” in Plain QEMU",
@@ -58876,8 +57553,7 @@
    "sre"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://poojabolla.medium.com/how-dns-works-inside-kubernetes-and-why-one-lookup-can-become-8-queries-0592931be409": {
   "title": "How DNS Works Inside Kubernetes, and Why One Lookup Can Become 8 Queries",
@@ -58921,7 +57597,2566 @@
    "sre"
   ],
   "cat": "community",
+  "sent": true
+ },
+ "https://cloud.ibm.com/status?query=IBM+Cloud+Load+Balancers+for+VPC+-+Control+Plane+Planned+Maintenance&selected=announcement": {
+  "title": "IBM Cloud Load Balancers for VPC - Control Plane Planned Maintenance",
+  "date": "2026-12-15T20:31:25+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "status",
   "sent": true,
   "sent_to": []
+ },
+ "https://www.cloudflarestatus.com/incidents/7l29onzb7t1t": {
+  "title": "Maintenance: SJC (San Jose) on 2026-12-18",
+  "date": "2026-12-18T00:00:38.170073+00:00",
+  "tags": [
+   "Cloudflare Status"
+  ],
+  "cat": "status",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://www.cloudflarestatus.com/incidents/jcsvuhtaw4mr": {
+  "title": "Maintenance: SJC (San Jose) on 2026-12-18",
+  "date": "2026-12-18T00:00:38.170100+00:00",
+  "tags": [
+   "Cloudflare Status"
+  ],
+  "cat": "status",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://www.cloudflarestatus.com/incidents/k3dh1deg0nx3": {
+  "title": "Maintenance: LAD (Luanda) on 2026-12-17",
+  "date": "2026-12-17T22:00:22+00:00",
+  "tags": [
+   "Cloudflare Status"
+  ],
+  "cat": "status",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/": {
+  "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
+  "date": "2026-12-17T22:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/": {
+  "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
+  "date": "2026-12-17T18:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/": {
+  "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+  "date": "2026-12-17T18:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/": {
+  "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
+  "date": "2026-12-17T18:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/": {
+  "title": "Amazon CloudWatch now supports AWS Config configuration items",
+  "date": "2026-12-17T18:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch": {
+  "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
+  "date": "2026-12-17T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/": {
+  "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
+  "date": "2026-12-17T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview": {
+  "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
+  "date": "2026-12-17T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us": {
+  "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
+  "date": "2026-12-17T17:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/": {
+  "title": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
+  "date": "2026-12-17T16:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/": {
+  "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
+  "date": "2026-12-17T16:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights": {
+  "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
+  "date": "2026-12-17T08:09:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/": {
+  "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
+  "date": "2026-12-17T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/": {
+  "title": "Amazon Connect Customer now supports persisted flow attributes",
+  "date": "2026-12-17T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/": {
+  "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+  "date": "2026-12-17T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/": {
+  "title": "AWS Deadline Cloud now supports ComfyUI",
+  "date": "2026-12-17T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-disbursement-frequency/": {
+  "title": "AWS Marketplace sellers can now set a custom disbursement frequency",
+  "date": "2026-12-17T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-vdm-healthpage/": {
+  "title": "Amazon SES introduces a health page in Virtual Deliverability Manager",
+  "date": "2026-12-17T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/": {
+  "title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
+  "date": "2026-12-17T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/": {
+  "title": "AWS WAF now detects Agentic Offensive Framework infrastructure",
+  "date": "2026-12-17T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/": {
+  "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
+  "date": "2026-12-16T22:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-replicator-additional-aws-region-european-sovereign-cloud": {
+  "title": "Amazon MSK Replicator is now available in AWS European Sovereign Cloud (Germany) region",
+  "date": "2026-12-16T16:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/emr-ec2-saudi-arabia-chile/": {
+  "title": "Amazon EMR on EC2 is now available in Middle East (Saudi Arabia) and South America (Chile)",
+  "date": "2026-12-16T08:00:00+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/": {
+  "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+  "date": "2026-12-17T20:05:31+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/": {
+  "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
+  "date": "2026-12-17T19:29:22+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/": {
+  "title": "AWS CloudFormation now supports stack aliases to rename stacks without recreating them",
+  "date": "2026-12-17T18:06:35+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/": {
+  "title": "Issue with Amazon RDS for Oracle - Oracle Database December 2026 Critical Security Patch Update (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508)",
+  "date": "2026-12-17T22:41:44+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/": {
+  "title": "Issue with AWS CDK - OS command injection issues in Go and Python Lambda function bundling (CVE-2026-151627, CVE-2026-151628)",
+  "date": "2026-12-17T22:41:55+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-227-aws/": {
+  "title": "CVE-2026-152764 - Allocation of resources without limits in aws-smithy-http-server request handling",
+  "date": "2026-12-17T22:42:06+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/": {
+  "title": "CVE-2026-149929 - Unverified ownership of the default S3 bucket in the SageMaker Python SDK",
+  "date": "2026-12-17T19:55:24+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/": {
+  "title": "Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)",
+  "date": "2026-12-17T22:42:23+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-230-aws/": {
+  "title": "Issues with Loom for AWS - Authorization, resource group isolation and cross-site scripting issues",
+  "date": "2026-12-17T22:42:32+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-231-aws/": {
+  "title": "CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt",
+  "date": "2026-12-17T22:42:42+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws/": {
+  "title": "PHP Foundation Security Releases – December 17, 2026",
+  "date": "2026-12-17T22:42:51+00:00",
+  "tags": [
+   "AWS"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://docs.cloud.google.com/release-notes#December_17_2026": {
+  "title": "Google Cloud: AlloyDB for PostgreSQL Feature AlloyDB for PostgreSQL supports the Z4D machine series, which uses AMD EPYC Tur",
+  "date": "2026-12-17T08:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/": {
+  "title": "From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL",
+  "date": "2026-12-17T17:00:00+00:00",
+  "tags": [
+   "Google Cloud"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://azure.microsoft.com/updates?id=583641": {
+  "title": "[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
+  "date": "2026-12-17T19:46:21+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://azure.microsoft.com/updates?id=583435": {
+  "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
+  "date": "2026-12-17T18:17:28+00:00",
+  "tags": [
+   "Azure"
+  ],
+  "cat": "official",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://www.docker.com/blog/docker-sandboxes-cline/": {
+  "title": "How to Use Docker Sandboxes with Cline",
+  "date": "2026-12-17T19:30:00+00:00",
+  "tags": [
+   "Docker"
+  ],
+  "cat": "tools",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/": {
+  "title": "List GitHub Code Quality findings with the GitHub MCP server",
+  "date": "2026-12-17T21:38:38+00:00",
+  "tags": [
+   "GitHub"
+  ],
+  "cat": "tools",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/": {
+  "title": "Rerun checks and manage reviews from pull request Overview",
+  "date": "2026-12-17T20:17:50+00:00",
+  "tags": [
+   "GitHub"
+  ],
+  "cat": "tools",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/": {
+  "title": "Customize GitHub Copilot in the cloud with dotfiles",
+  "date": "2026-12-17T17:45:23+00:00",
+  "tags": [
+   "GitHub"
+  ],
+  "cat": "tools",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://dev.to/oscarnowak832/provisioning-a-new-teammate-member-record-before-model-grant-l8l": {
+  "title": "Provisioning a New Teammate: Member Record Before Model Grant",
+  "date": "2026-12-18T00:00:08+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/muse_link/your-cron-job-will-run-twice-design-for-it-3ck1": {
+  "title": "Your Cron Job Will Run Twice. Design for It.",
+  "date": "2026-12-17T23:48:40+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/rana_usman_e7fc15b77fdd9d/azure-monitor-accepted-the-upload-heres-how-i-would-find-the-missing-row-3e68": {
+  "title": "Azure Monitor accepted the upload. Here’s how I would find the missing row",
+  "date": "2026-12-17T23:39:50+00:00",
+  "tags": [
+   "dev.to devops",
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://dev.to/chidibello415/creating-a-monkeyai-member-does-not-grant-a-team-model-4cnn": {
+  "title": "Creating a MonkeyAI Member Does Not Grant a Team Model",
+  "date": "2026-12-17T23:30:41+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/aquarius1x/5-terminal-traps-that-quietly-break-linux-and-windows-systems-and-safe-fixes-5c49": {
+  "title": "5 Terminal Traps That Quietly Break Linux and Windows Systems (And Safe Fixes)",
+  "date": "2026-12-17T23:08:57+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/sovrab/whmcpanel-or-vps-down-a-calm-troubleshooting-checklist-before-you-change-anything-24i3": {
+  "title": "WHM/cPanel or VPS Down? A Calm Troubleshooting Checklist Before You Change Anything",
+  "date": "2026-12-17T22:56:02+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/rahulgupta226/before-you-remove-a-direct-model-grant-check-group-coverage-2b3i": {
+  "title": "Before You Remove a Direct Model Grant, Check Group Coverage",
+  "date": "2026-12-17T22:47:12+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/ivanfischer235/new-member-no-model-check-two-separate-records-first-12dc": {
+  "title": "New Member, No Model: Check Two Separate Records First",
+  "date": "2026-12-17T22:40:00+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/zolamwangi199/after-a-group-move-audit-the-model-grant-record-by-hand-2j4m": {
+  "title": "After a Group Move, Audit the Model Grant Record by Hand",
+  "date": "2026-12-17T22:36:09+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/kenjitran64/a-model-config-diff-can-hide-an-omitted-recipient-list-460l": {
+  "title": "A Model Config Diff Can Hide an Omitted Recipient List",
+  "date": "2026-12-17T22:29:44+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/aibizautomation/a-container-build-reaches-production-only-when-the-sbom-the-vex-statement-and-the-signature-agree-1d2n": {
+  "title": "A Container Build Reaches Production Only When the SBOM, the VEX Statement and the Signature Agree",
+  "date": "2026-12-17T22:26:41+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/rana_usman_e7fc15b77fdd9d/verify-cloudflares-post-quantum-origin-handshake-separately-from-the-visitor-handshake-1cnf": {
+  "title": "Verify Cloudflare’s post-quantum origin handshake separately from the visitor handshake",
+  "date": "2026-12-17T22:40:25+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/viswaretas_kotra/how-much-does-an-nvidia-h200-cost-to-buy-or-rent-per-hour-430": {
+  "title": "How much does an NVIDIA H200 cost to buy or rent per hour?",
+  "date": "2026-12-17T21:55:10+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/robust_true_try/canadas-c-22-turns-your-apps-metadata-into-a-liability-2145": {
+  "title": "Canada's C-22 Turns Your App's Metadata Into a Liability",
+  "date": "2026-12-17T21:16:41+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/rahimah_dev/monitoring-an-azure-web-app-end-to-end-log-analytics-kql-golden-signal-dashboards-and-a-startup-5hii": {
+  "title": "Monitoring an Azure Web App End to End: Log Analytics, KQL, Golden-Signal Dashboards and a Startup Failure Fixed on the Way",
+  "date": "2026-12-17T20:57:52+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://dev.to/ramgopalio/secure-mongodb-atlas-from-ip-access-lists-to-private-endpoints-42m1": {
+  "title": "Secure MongoDB Atlas: From IP Access Lists to Private Endpoints",
+  "date": "2026-12-17T19:55:16+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/muhammad_zeeshan_c5b0bf5b/building-automated-content-distribution-pipeline-4mla": {
+  "title": "Building Automated Content Distribution Pipeline",
+  "date": "2026-12-17T18:40:17+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/anand_muthukrishnan_8df63/flyio-is-closing-11-regions-in-2027-here-are-your-options-if-your-data-has-to-stay-in-your-country-1247": {
+  "title": "Fly.io is closing 11 regions in 2027. Here are your options if your data has to stay in your country",
+  "date": "2026-12-17T18:36:47+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/rana_usman_e7fc15b77fdd9d/find-which-tls-certificate-your-azure-app-service-users-actually-receive-3c4a": {
+  "title": "Find which TLS certificate your Azure App Service users actually receive",
+  "date": "2026-12-17T18:09:48+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://thenewstack.io/opencode-rust-desktop-rewrite/": {
+  "title": "OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster",
+  "date": "2026-12-17T21:07:15+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://thenewstack.io/data-masking-compliance-exceptions/": {
+  "title": "How enterprises can close the data compliance gap in the age of AI",
+  "date": "2026-12-17T19:50:04+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://thenewstack.io/letta-multi-model-swarm/": {
+  "title": "Claude and Gemini worked better together — Letta’s agent swarm shows why",
+  "date": "2026-12-17T19:27:54+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://thenewstack.io/hydrolix-searchable-security-data/": {
+  "title": "Hydrolix wants to give AI security agents a longer, searchable memory",
+  "date": "2026-12-17T19:25:40+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://thenewstack.io/meta-muse-realtime-voice/": {
+  "title": "Meta makes the voice model that powers Muse available to developers",
+  "date": "2026-12-17T18:00:00+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@erickmancz/the-agentic-sdlc-lab-kiro-crew-aws-context-greenlight-and-aws-assurance-in-one-evidence-chain-7f7dad5e0353": {
+  "title": "The Agentic SDLC Lab: Kiro Crew, AWS Context, Greenlight and AWS Assurance in One Evidence Chain",
+  "date": "2026-12-17T22:20:03+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@ddequarto/hardening-a-legacy-server-and-a-serverless-api-on-aws-with-claude-code-agents-1d4e432661a3": {
+  "title": "Hardening a Legacy Server and a Serverless API on AWS with Claude Code Agents",
+  "date": "2026-12-17T22:11:52+00:00",
+  "tags": [
+   "aws",
+   "cloud-security"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://aws.plainenglish.io/beyond-localhost-hosting-next-js-on-aws-with-s3-and-cloudfront-dece44ac484a": {
+  "title": "Beyond Localhost: Hosting Next.js on AWS with S3 and CloudFront",
+  "date": "2026-12-17T20:49:23+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://ramgopalio.medium.com/secure-mongodb-atlas-network-access-2938a7c385c5": {
+  "title": "Secure MongoDB Atlas: From IP Access Lists to Private Endpoints",
+  "date": "2026-12-17T19:26:41+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://awstip.com/from-cloudwatch-alarms-to-ai-powered-incident-investigation-with-aws-quick-a05b75598b69": {
+  "title": "From CloudWatch Alarms to AI-Powered Incident Investigation with AWS Quick",
+  "date": "2026-12-17T18:40:55+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://riasharma09.medium.com/17-advanced-devops-interview-questions-and-answers-for-senior-engineers-ef130468b87c": {
+  "title": "17 Advanced DevOps Interview Questions and Answers for Senior Engineers",
+  "date": "2026-12-17T17:58:10+00:00",
+  "tags": [
+   "aws",
+   "kubernetes",
+   "terraform"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@feridun.subasi1/change-data-capture-from-rds-for-sql-server-to-kafka-with-msk-connect-and-debezium-4fb809cd030d": {
+  "title": "Change Data Capture from RDS for SQL Server to Kafka with MSK Connect and Debezium",
+  "date": "2026-12-17T17:22:04+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://grain.saltindex.com/i-stopped-paying-per-subscriber-for-email-my-bill-is-now-almost-zero-5bdb8e4517ed": {
+  "title": "I Stopped Paying Per Subscriber for Email. My Bill Is Now Almost Zero",
+  "date": "2026-12-17T17:19:30+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@jagriti0815/the-treadmill-must-end-somewhere-how-context-bombs-cut-ai-cloud-attacks-by-91-f918dca1cc52": {
+  "title": "“The Treadmill MUST End Somewhere”: How Context Bombs Cut AI Cloud Attacks by 91%",
+  "date": "2026-12-17T17:17:43+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://zynmoba.medium.com/buy-google-cloud-accounts-a-complete-buyers-guide-a46b5db95576": {
+  "title": "Buy Google Cloud Accounts: A Complete Buyer’s Guide",
+  "date": "2026-12-17T23:20:42+00:00",
+  "tags": [
+   "gcp",
+   "google-cloud-platform"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@marcelino.icaro/o-frade-a-navalha-e-o-agente-que-complicava-tudo-9199d9efd9bf": {
+  "title": "O frade, a navalha e o agente que complicava tudo",
+  "date": "2026-12-17T23:14:10+00:00",
+  "tags": [
+   "google-cloud-platform"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@marcelino.icaro/the-friar-the-razor-and-the-over-engineered-agent-c8da2b4b5cb4": {
+  "title": "The Friar, the Razor and the Over-Engineered Agent",
+  "date": "2026-12-17T22:52:37+00:00",
+  "tags": [
+   "google-cloud-platform"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@shubham_7842/s3-to-bigquery-the-files-live-in-aws-the-queries-run-in-google-cloud-so-what-moves-29808575500a": {
+  "title": "S3 to BigQuery: The Files Live in AWS, the Queries Run in Google Cloud, So What Moves?",
+  "date": "2026-12-17T22:09:04+00:00",
+  "tags": [
+   "google-cloud-platform"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/google-developer-experts/alloydb-is-ready-for-ai-6da858dc39a5": {
+  "title": "AlloyDB is ready for AI",
+  "date": "2026-12-17T19:05:04+00:00",
+  "tags": [
+   "google-cloud-platform"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://switch2mac.medium.com/catching-silent-servers-and-recording-root-shells-in-azure-055f478a7bf0": {
+  "title": "Catching Silent Servers and Recording Root Shells in Azure",
+  "date": "2026-12-17T23:08:08+00:00",
+  "tags": [
+   "azure"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@adnan_hashmi/enterprise-ai-solutions-with-microsoft-fabric-3f172663deb6": {
+  "title": "Enterprise AI Solutions with Microsoft Fabric",
+  "date": "2026-12-17T20:31:19+00:00",
+  "tags": [
+   "azure"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/data-science-collective/what-nobody-tells-you-about-running-ml-models-in-production-on-databricks-8b619bbc39b8": {
+  "title": "What Nobody Tells You About Running ML Models in Production on Databricks",
+  "date": "2026-12-17T18:44:11+00:00",
+  "tags": [
+   "azure"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@1sherlok/exposed-patient-documents-in-public-cloud-storage-d42d89de45fe": {
+  "title": "Exposed Patient Documents in Public Cloud Storage",
+  "date": "2026-12-17T21:58:58+00:00",
+  "tags": [
+   "cloud-security"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@reblinecybersec/docker-container-security-practical-assessment-guide-c744adb0aba9": {
+  "title": "Docker Container Security: Practical Assessment Guide",
+  "date": "2026-12-17T17:44:59+00:00",
+  "tags": [
+   "cloud-security",
+   "devsecops",
+   "docker"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@bongobreath/tic-3-0-for-agency-leaders-what-to-ask-what-to-prove-and-where-to-start-87465d2cc9ed": {
+  "title": "TIC 3.0 for Agency Leaders: What to Ask, What to Prove and Where to Start",
+  "date": "2026-12-17T17:22:34+00:00",
+  "tags": [
+   "cloud-security"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@purvansh95b/why-schema-validation-misses-mcp-tool-poisoning-and-how-cryptographic-pinning-stops-rug-pulls-beeb1d5e2996": {
+  "title": "Why Schema Validation Misses MCP Tool Poisoning (and How Cryptographic Pinning Stops Rug Pulls)",
+  "date": "2026-12-17T19:32:40+00:00",
+  "tags": [
+   "devsecops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@stackrow205/multicloud-security-is-a-translation-problem-97258b9ae763": {
+  "title": "Multicloud Security Is a Translation Problem",
+  "date": "2026-12-17T22:01:01+00:00",
+  "tags": [
+   "iam"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@spiritualcoder/dont-trust-ai-gateways-first-probe-them-05145454acb4": {
+  "title": "Don’t Trust AI Gateways, First Probe Them!",
+  "date": "2026-12-17T23:10:37+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/write-a-catalyst/from-zero-to-kubernetes-building-and-deploying-a-real-world-shopping-platform-919df3d2e3cc": {
+  "title": "From Zero to Kubernetes: Building and Deploying a Real-World Shopping Platform",
+  "date": "2026-12-17T23:02:20+00:00",
+  "tags": [
+   "devops",
+   "kubernetes",
+   "docker"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@trevorpatch73/sdd-field-notes-3-free-tokens-arent-free-engineering-2fa00535a7c9": {
+  "title": "SDD Field Notes #3: Free Tokens Aren’t Free Engineering",
+  "date": "2026-12-17T23:01:02+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/engineering-playbook/your-company-measures-ai-productivity-in-lines-of-code-your-on-call-engineers-measure-it-in-pages-b2210d398d33": {
+  "title": "Your Company Measures AI Productivity in Lines of Code. Your On-Call Engineers Measure It in Pages.",
+  "date": "2026-12-17T22:53:39+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/engineering-playbook/nobody-gets-promoted-for-the-outage-that-didnt-happen-that-s-why-your-best-engineers-leave-5aec9450b676": {
+  "title": "Nobody Gets Promoted for the Outage That Didn't Happen. That's Why Your Best Engineers Leave.",
+  "date": "2026-12-17T22:44:42+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@0xJake/sftp-server-online-but-file-transfer-failing-heres-why-6c142fd4f888": {
+  "title": "SFTP Server Online but File Transfer Failing? Here's Why",
+  "date": "2026-12-17T21:16:15+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@gregcorrie/the-homepage-was-green-and-the-bookings-had-stopped-375dd17c7258": {
+  "title": "The homepage was green and the bookings had stopped",
+  "date": "2026-12-17T20:43:18+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@yornsopheaktra/10-kubernetes-commands-every-developer-must-know-b1ef5be39340": {
+  "title": "10 Kubernetes Commands Every Developer Must Know",
+  "date": "2026-12-17T20:31:01+00:00",
+  "tags": [
+   "devops",
+   "kubernetes"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@oren.cohen.qa/your-change-control-has-a-blind-spot-text-that-changes-behavior-8bcdf5627f70": {
+  "title": "Your Change Control Has a Blind Spot: Text That Changes Behavior",
+  "date": "2026-12-17T19:37:31+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@sudoit.ir/acks-all-does-not-mean-what-you-think-it-means-43987e05f679": {
+  "title": "acks=all does not mean what you think it means",
+  "date": "2026-12-17T19:37:13+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/everruns/november-and-december-2026-agentd-75-000-agents-and-applications-whats-new-d918d2d6dd2f": {
+  "title": "November and December 2026: agentd, 75,000 Agents and Applications, What’s New",
+  "date": "2026-12-17T21:48:58+00:00",
+  "tags": [
+   "kubernetes"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@unubold0521/kubernetes-fundamentals-understanding-how-kubernetes-works-94a13c97bbd8": {
+  "title": "Kubernetes Fundamentals: Understanding How Kubernetes Works",
+  "date": "2026-12-17T21:13:26+00:00",
+  "tags": [
+   "kubernetes"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/google-cloud/how-i-6xd-ai-agent-capacity-on-the-same-3-nodes-with-agent-substrate-cc620c1684d5": {
+  "title": "How I 6x’d AI Agent Capacity on the Same 3 Nodes with Agent Substrate",
+  "date": "2026-12-17T20:32:24+00:00",
+  "tags": [
+   "kubernetes"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@saluteslim/how-to-roll-back-a-stuck-kubernetes-deployment-with-argo-cd-e5ffd4a5c44d": {
+  "title": "How to roll back a stuck Kubernetes deployment with Argo CD",
+  "date": "2026-12-17T18:15:44+00:00",
+  "tags": [
+   "kubernetes"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@solvytech/stop-uploading-invoices-to-random-websites-self-host-stirling-pdf-with-docker-3605cd0f3c1e": {
+  "title": "Stop Uploading Invoices to Random Websites: Self-Host Stirling-PDF with Docker",
+  "date": "2026-12-17T23:01:02+00:00",
+  "tags": [
+   "docker"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "513bfed0f2f6da8f",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "8ea2e7f775493638",
+   "03476a901640bc10",
+   "fe7ae3b29e289257",
+   "930b6c3a9cbe3be6"
+  ]
  }
 }
