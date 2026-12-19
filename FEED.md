@@ -1,12 +1,46 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-19 00:01 UTC · 5495 posts from the last 30 days_
+_Last updated: 2026-12-19 03:23 UTC · 5529 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2026-12-19
 
+- ✍️ [Before Diffing MonkeyAI Model Editor Snapshots, Normalize Empty Lists](https://dev.to/rachelmurphy314/before-diffing-monkeyai-model-editor-snapshots-normalize-empty-lists-34cm) · `dev.to devops`
+- ✍️ [Stop SSH-ing Into Boxes to Read Logs: Dozzle Streams Your Containers Live](https://dev.to/deployinstant/stop-ssh-ing-into-boxes-to-read-logs-dozzle-streams-your-containers-live-2cpd) · `dev.to devops`
+- ✍️ [Before Removing a MonkeyAI Group Member, Trace Model Access](https://dev.to/hiroshiliu252/before-removing-a-monkeyai-group-member-trace-model-access-8ja) · `dev.to devops`
+- ✍️ [Securing Proprietary LangGraph Workflows, System Prompts & Python MCP Servers in Production](https://dev.to/pykevlar/securing-proprietary-langgraph-workflows-system-prompts-python-mcp-servers-in-production-n5i) · `dev.to devops`
+- ✍️ [AI Helped Hack a Government. The Canada Breach Proves It](https://dev.to/nexvolu/ai-helped-hack-a-government-the-canada-breach-proves-it-1gen) · `dev.to devops`
+- ✍️ [(2026-12-19) Critical Vulnerabilities in Mitel and Fortinet Products Added to CISA KEV with Active Exploitation Confirm…](https://dev.to/jeff_shin/2026-12-19-critical-vulnerabilities-in-mitel-and-fortinet-products-added-to-cisa-kev-with-active-4222) · `dev.to devops`
+- ✍️ [My AWS Agent Scored the Repo. Could I Trust the Code?](https://ntrongtin11702.medium.com/my-aws-agent-scored-the-repo-could-i-trust-the-code-55a18bfa2fab) · `aws`
+- ✍️ [Cloud free tiers tighten identity and abuse controls · What automation on free quotas can trigger](https://dev.to/rqyzohplndbt/cloud-free-tiers-tighten-identity-and-abuse-controls-what-automation-on-free-quotas-can-trigger-2n9p) · `dev.to cloud` `dev.to devops`
+- ✍️ [Flutter CI/CD With GitHub Actions](https://dev.to/uzairxdev/flutter-cicd-with-github-actions-314c) · `dev.to devops`
+- ✍️ [Find the missing virtual machines in a paginated Azure Resource Graph export](https://dev.to/rana_usman_e7fc15b77fdd9d/find-the-missing-virtual-machines-in-a-paginated-azure-resource-graph-export-2j0a) · `dev.to cloud` `dev.to devops`
+- ✍️ [GitHub Apps Can Now Trust Actions Workflows as Credentials, No Private Key Secret Needed](https://dev.to/keng_qi_c56f8950968a7de78/github-apps-can-now-trust-actions-workflows-as-credentials-no-private-key-secret-needed-lb9) · `dev.to devops`
+- ✍️ [How I Got $100 in Free Azure Credits as a College Student (No Credit Card Required!)](https://dev.to/t-priyanshu/how-i-got-100-in-free-azure-credits-as-a-college-student-no-credit-card-required-24lj) · `dev.to cloud`
+- ✍️ [How to Go From Restarting Servers to Running AI in Production](https://python.plainenglish.io/how-to-go-from-restarting-servers-to-running-ai-in-production-c3e672d5d23d) · `devops` `kubernetes`
+- ✍️ [The New Shadow AI Blind Spot: Auditing Unapproved MCP Servers Offline](https://medium.com/@sharmin18april/the-new-shadow-ai-blind-spot-auditing-unapproved-mcp-servers-offline-d2abbeaef45d) · `cloud-security`
+- ✍️ [Before Deleting a MonkeyAI Group: Audit Model-Access Orphans](https://dev.to/yukipham89/before-deleting-a-monkeyai-group-audit-model-access-orphans-24d8) · `dev.to devops`
+- ✍️ [MonkeyAI New-Member Checklist: Two Records Before a Model Appears](https://dev.to/kenjichen103/monkeyai-new-member-checklist-two-records-before-a-model-appears-1e8o) · `dev.to devops`
+- ✍️ [A good reminder that successful migrations are about more than moving code and databases. It's often the overlooked details that cause the biggest production issues.](https://dev.to/brenda_lambertlamazares_/a-good-reminder-that-successful-migrations-are-about-more-than-moving-code-and-databases-its-d6k) · `dev.to cloud`
+- ✍️ [Perang Harga Cloud: AWS, Azure, GCP Banting Harga, Nasib Startup DevOps Terancam](https://dev.to/ibramedia/perang-harga-cloud-aws-azure-gcp-banting-harga-nasib-startup-devops-terancam-pn8) · `dev.to cloud`
+- ✍️ [Day 17/24 — Docker Registry: Push and Pull Images Using Docker Hub](https://medium.com/@akulasaikiran/day-17-24-docker-registry-push-and-pull-images-using-docker-hub-47abfa1e3416) · `devops` `docker`
+- ✍️ [Why We Moved from Jenkins to GitHub Actions (And What We Miss)](https://medium.com/@erwindev/why-we-moved-from-jenkins-to-github-actions-and-what-we-miss-9e799537b64e) · `devops`
+- ✍️ [How to Learn DevOps Hands-On: A Practical Beginner’s Guide](https://medium.com/beyond-localhost/how-to-learn-devops-hands-on-a-practical-beginners-guide-ac49f6738e17) · `devops` `docker` `kubernetes`
+- ✍️ [How to Host a Website on Amazon Web Services (AWS) Without Overpaying](https://medium.com/@slc168/how-to-host-a-website-on-amazon-web-services-aws-without-overpaying-135adc06c96d) · `aws`
+- ✍️ [5-Year SMB NAS TCO Math: Why Synology's HCL Rules Add $747 Over TerraMaster (and When TrueNAS SCALE Makes Sense)](https://dev.to/teraritz/5-year-smb-nas-tco-math-why-synologys-hcl-rules-add-747-over-terramaster-and-when-truenas-scale-52hj) · `dev.to cloud`
+- ✍️ [Indirect Prompt Injection Through Your CI/CD Pipeline](https://medium.com/@sabhadiyaparth85/indirect-prompt-injection-through-your-ci-cd-pipeline-01acc2e1784d) · `devsecops`
+- ✍️ [SC-500 practice, week 9: 5 questions (who can see the data)](https://dev.to/cdsecuritylab/sc-500-practice-week-9-5-questions-who-can-see-the-data-13ii) · `dev.to cloud`
+- ✍️ [I Tried OCI Always Free for a Small Arm VM That Triages OSS Issues Every Morning](https://dev.to/moruku36/i-tried-oci-always-free-for-a-small-arm-vm-that-triages-oss-issues-every-morning-3go6) · `dev.to cloud`
+- ☁️ [How to detect and defend against ARTEX AI agent activity in your AWS environment](https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/) · `AWS`
+- ☁️ [Managing vulnerabilities across the software lifecycle on AWS](https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/) · `AWS`
+- ✍️ [Deterministic MCP Servers on Cloud Run and Vertex AI for Financial Agents](https://medium.com/google-cloud/deterministic-mcp-servers-on-cloud-run-and-vertex-ai-for-financial-agents-f03aecd76b27) · `google-cloud-platform`
+- ✍️ [The AI Cleared the Warning and Kept the Bug. CI Accepted 85.8% of Those Fixes.](https://medium.com/@lghaske/the-ai-cleared-the-warning-and-kept-the-bug-ci-accepted-85-8-of-those-fixes-03f49e5640d6) · `devops`
+- ✍️ [10 miles a day and a lot of agents](https://medium.com/@liams_o/10-miles-a-day-and-a-lot-of-agents-9c051f85b1e9) · `aws`
+- ✍️ [.      ?](https://medium.com/@ambicakesanakurthy3014/-ba75239a3c6d) · `kubernetes`
+- ✍️ [The Hidden Catch of Pulling ECR Public Images in GitHub Actions](https://medium.com/@u.mair/the-hidden-catch-of-pulling-ecr-public-images-in-github-actions-561eef5fbfb9) · `aws` `devops` `docker`
+- ✍️ [My private Kubernetes ingress was open to the internet (k3s/Cilium/NeuVector)](https://medium.com/@genesta.sebastien/my-private-kubernetes-ingress-was-open-to-the-internet-k3s-cilium-neuvector-909911f6b99c) · `kubernetes`
 - ☁️ [Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox](https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/) · `Google Cloud`
 - ☁️ [Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud](https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/) · `Google Cloud`
 - 🚨 [Maintenance: KBP (Kyiv) on 2026-12-22](https://www.cloudflarestatus.com/incidents/sstcjw28byuk) · `Cloudflare Status`
@@ -69,6 +103,7 @@ _Last updated: 2026-12-19 00:01 UTC · 5495 posts from the last 30 days_
 - ✍️ [EC2 uchun security group yozish](https://thesayfulla.medium.com/ec2-uchun-security-group-yozish-0ff56461a061) · `aws`
 - ✍️ [Getting Started with Linux: Essential Commands, Process Management and User Permissions](https://medium.com/@roheemahadebisi/getting-started-with-linux-essential-commands-process-management-and-user-permissions-13fa42a77194) · `devops`
 - ✍️ [LLM on EKS: Switching Models with Argo CD](https://danielpepuho.medium.com/llm-on-eks-switching-models-with-argo-cd-53a3391fa931) · `kubernetes`
+- 🛠 [Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files](https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/) · `Kubernetes`
 - ✍️ [Zero Trust Between Services: mTLS and Policy Requirements (2026)](https://dev.to/noahcontrolplane/zero-trust-between-services-mtls-and-policy-requirements-2026-461) · `dev.to cloud`
 - ✍️ [Safe Deployment and Progressive Rollout Requirements (2026)](https://dev.to/noahcontrolplane/safe-deployment-and-progressive-rollout-requirements-2026-4ema) · `dev.to cloud`
 - ✍️ [Cloud Portability and Exit Plan Requirements (2026)](https://dev.to/noahcontrolplane/cloud-portability-and-exit-plan-requirements-2026-4l6d) · `dev.to cloud`
@@ -5595,4 +5630,3 @@ Run your ML in Fabric on Snowflake Data](https://blog.infostrux.com/snowflake-op
 - ☁️ [Real 5G Cross-Gen Experience Lights Up Africa's Digital Economy](https://www.huawei.com/en/news/2026/11/real5g-elaa-easyseries) · `Huawei` `Huawei News`
 - 🛠 [How to support your app on Kubernetes environments you don’t control](https://www.cncf.io/blog/2026/11/19/how-to-support-your-app-on-kubernetes-environments-you-dont-control/) · `CNCF`
 - ☁️ [Google Cloud: Agent Registry Feature Agent Registry supports Model Context Protocol (MCP) tool protocol-level metadata, incl](https://docs.cloud.google.com/release-notes#November_19_2026) · `Google Cloud`
-- ☁️ [CVE-2026-114938 - OpenJDK Base64 Decoder Intrinsic Out-of-Bounds Write Issue](https://aws.amazon.com/security/security-bulletins/rss/2026-189-aws/) · `AWS`
