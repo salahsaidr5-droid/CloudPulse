@@ -1,9 +1,32 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-20 00:01 UTC · 5700 posts from the last 30 days_
+_Last updated: 2026-12-20 03:02 UTC · 5717 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
+
+## 2026-12-20
+
+- ✍️ [Stopping Bad Deploys With Hindsight Deployment Memory](https://dev.to/matte_lathika/stopping-bad-deploys-with-hindsight-deployment-memory-ljk) · `dev.to devops`
+- ✍️ [Kube-proxy IPVS Is Going Away: iptables vs IPVS vs nftables, and Migrating Before Kubernetes 1.40](https://medium.com/@ravinnpawar/kube-proxy-ipvs-is-going-away-iptables-vs-ipvs-vs-nftables-and-migrating-before-kubernetes-1-40-b73c33092fd9) · `devops` `kubernetes`
+- ✍️ [n8n Discord Webhook Error (2026 Fix): 400, 429 & 50035 JSON Limits](https://dev.to/so_mo_912916eaad5389ead0a/n8n-discord-webhook-error-2026-fix-400-429-50035-json-limits-5fd1) · `dev.to devops`
+- ✍️ [Four months running an autonomous AI agent on a VPS: what worked and what broke](https://dev.to/elastic-dev/four-months-running-an-autonomous-ai-agent-on-a-vps-what-worked-and-what-broke-2j9d) · `dev.to devops`
+- ✍️ [Your Infrastructure Now Includes a Model: What Grafana’s O11y-1 Flash Changes for Cloud Engineers](https://medium.com/@anuid08/your-infrastructure-now-includes-a-model-what-grafanas-o11y-1-flash-changes-for-cloud-engineers-1edd054903b5) · `devops`
+- ✍️ [Kernel Linux 6.10-rc1: Fase Awal Pengembangan dengan Fokus Peningkatan Kritis](https://dev.to/ibramedia/kernel-linux-610-rc1-fase-awal-pengembangan-dengan-fokus-peningkatan-kritis-57b6) · `dev.to devops`
+- ✍️ [Day 18/24 — Docker Security: Secure Containers with Real-World Best Practices](https://medium.com/@akulasaikiran/day-18-24-docker-security-secure-containers-with-real-world-best-practices-c4eedb97e862) · `docker`
+- ✍️ [AI-Assisted Incident Response: Our ChatOps Bot That Suggests Fixes](https://medium.com/@erwindev/ai-assisted-incident-response-our-chatops-bot-that-suggests-fixes-91ffcd4b01a6) · `devops`
+- ✍️ [GitHub Actions OIDC to AWS: Deploy Without Access Keys](https://dev.to/pavan_yn/github-actions-oidc-to-aws-deploy-without-access-keys-cam) · `dev.to devops`
+- ✍️ [Why curl -4 Shows Your Proxy IP While Node.js and Chrome Still Leak Over IPv6 (Happy Eyeballs + Audit CLI)](https://dev.to/elena_zitha_anbo/why-curl-4-shows-your-proxy-ip-while-nodejs-and-chrome-still-leak-over-ipv6-happy-eyeballs--3ah0) · `dev.to devops`
+- ✍️ [Propina Viva y el plugin «Propina CoDi»: propinas directas con CoDi para WordPress y AWS](https://medium.com/@JAZZMIN.IA/propina-viva-y-el-plugin-propina-codi-propinas-directas-con-codi-para-wordpress-y-aws-4d72327769c8) · `aws`
+- ✍️ [Sentry Seer Webhook Changes on January 12, 2027: The Silent Failure That Will Hang Your AI Agent Workflow](https://dev.to/instatunnel/sentry-seer-webhook-changes-on-january-12-2027-the-silent-failure-that-will-hang-your-ai-agent-5ekm) · `dev.to devops`
+- ✍️ [Compute Contracts, Not Chip Orders, Now Decide Gulf AI Capacity](https://dev.to/gcceconomictimes/compute-contracts-not-chip-orders-now-decide-gulf-ai-capacity-4p1n) · `dev.to cloud`
+- ✍️ [Running a Small IRC Community in 2026: UnrealIRCd, The Lounge, and a Native Android Client](https://dev.to/fokhrul_islam/running-a-small-irc-community-in-2026-unrealircd-the-lounge-and-a-native-android-client-300f) · `dev.to devops`
+- ✍️ [Year-End LLM Deprecations & Silent Price Hikes (Dec 2026): 9 Sunsets Before Dec 31 and +178% Cost Spikes](https://dev.to/marketbrief247pixel/year-end-llm-deprecations-silent-price-hikes-dec-2026-9-sunsets-before-dec-31-and-178-cost-3lg9) · `dev.to devops`
+- ✍️ [Watch a bot from outside: uptime, restarts, alerts](https://dev.to/mamalubitlal/watch-a-bot-from-outside-uptime-restarts-alerts-3i4p) · `dev.to devops`
+- ✍️ [Databricks and Snowflake Have a New Problem: DuckDB](https://cloudwithazeem.medium.com/databricks-and-snowflake-have-a-new-problem-duckdb-147727008bca) · `aws`
+- ✍️ [How to Set Up Elasticsearch and Kibana with Docker: A Step-by-Step Guide](https://medium.com/@sunil17bbmp/how-to-set-up-elasticsearch-and-kibana-with-docker-a-step-by-step-guide-60ff7a224d84) · `docker`
+- ✍️ [How much does an NVIDIA L40S cost to buy or rent per hour?](https://dev.to/viswaretas_kotra/how-much-does-an-nvidia-l40s-cost-to-buy-or-rent-per-hour-4el6) · `dev.to cloud`
+- ✍️ [Basalt Inference Engine in a Podman Container: 300 Tokens a Second at Home](https://medium.com/@ksparavec/basalt-inference-engine-in-a-podman-container-300-tokens-a-second-at-home-22f3fd0b708c) · `devops`
 
 ## 2026-12-19
 
@@ -5795,6 +5818,3 @@ Run your ML in Fabric on Snowflake Data](https://blog.infostrux.com/snowflake-op
 - 🛠 [When a sync window closes: How Argo CD self-heal skipped the migration hook](https://www.cncf.io/blog/2026/11/20/when-a-sync-window-closes-how-argo-cd-self-heal-skipped-the-migration-hook/) · `CNCF`
 - ☁️ [Google Cloud: Apigee hybrid Announcement v1.17.5 On November 20, 2026 we released an updated version of the Apigee hybrid so](https://docs.cloud.google.com/release-notes#November_20_2026) · `Google Cloud`
 - 🛠 [HCP Packer adds trusted deployments for stronger image governance](https://www.hashicorp.com/blog/hcp-packer-adds-trusted-deployments-for-stronger-image-governance) · `HashiCorp / Terraform`
-- 🛠 [nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them](https://blog.cloudflare.com/nginx2root/) · `Cloudflare`
-- ☁️ [Announcing custom execution roles for AWS CloudFormation StackSets](https://aws.amazon.com/blogs/devops/announcing-custom-execution-roles-for-aws-cloudformation-stacksets/) · `AWS`
-- ☁️ [Track AWS CloudFormation StackSets deployments with progress visibility](https://aws.amazon.com/blogs/devops/track-aws-cloudformation-stacksets-deployments-with-progress-visibility/) · `AWS`
