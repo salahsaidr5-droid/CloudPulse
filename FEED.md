@@ -1,12 +1,42 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-21 00:01 UTC · 5887 posts from the last 30 days_
+_Last updated: 2026-12-21 03:25 UTC · 5915 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2026-12-21
 
+- ✍️ [Trivy vs. Grype vs. Docker Scout — One Scanner or More?](https://dev.to/javafueleddad/trivy-vs-grype-vs-docker-scout-one-scanner-or-more-4nk3) · `dev.to devops`
+- ✍️ [Bad Owner or Permissions on .ssh/config: Fixes (2026)](https://dev.to/masitings/bad-owner-or-permissions-on-sshconfig-fixes-2026-4olg) · `dev.to devops`
+- ✍️ [Switching a GBase 8a Cluster from IPv4 to IPv6 With the IP Replacement Tool](https://dev.to/michaelfv/switching-a-gbase-8a-cluster-from-ipv4-to-ipv6-with-the-ip-replacement-tool-2fe8) · `dev.to devops`
+- ✍️ [AI Transformation Is a Problem of Governance: A Developer's Cheat Sheet With an AI Register Linter](https://dev.to/polyscribe/ai-transformation-is-a-problem-of-governance-a-developers-cheat-sheet-with-an-ai-register-linter-57bh) · `dev.to devops`
+- ✍️ [Protecting Proprietary PyTorch & Scikit-Learn Preprocessing Pipelines in Edge Deployments](https://dev.to/pykevlar/protecting-proprietary-pytorch-scikit-learn-preprocessing-pipelines-in-edge-deployments-ohd) · `dev.to devops`
+- ✍️ [AWS Ops Agent: Secure AI-Assisted Troubleshooting](https://medium.com/@mario_shenal/aws-ops-agent-secure-ai-assisted-troubleshooting-b60a75816f94) · `aws` `cloud-security`
+- ✍️ [When I first heard “serverless”, I thought it meant there were no servers.](https://medium.com/@bikash9cmd/when-i-first-heard-serverless-i-thought-it-meant-there-were-no-servers-4901a68814ae) · `aws`
+- ✍️ [Git With a Cup of Tea: Run the Whole Code Host, CI and Registry You Own](https://dev.to/deployinstant/git-with-a-cup-of-tea-run-the-whole-code-host-ci-and-registry-you-own-3m59) · `dev.to devops`
+- ✍️ [Who Owns a Private Access Change in AWS Client VPN?](https://medium.com/@anjaliraj7354/who-owns-a-private-access-change-in-aws-client-vpn-a7866b82b3e5) · `devops`
+- ✍️ [The Spring Boot config value you reviewed is not always the one that runs](https://dev.to/danderionon/the-spring-boot-config-value-you-reviewed-is-not-always-the-one-that-runs-86h) · `dev.to devops`
+- ✍️ [(2026-12-21) Bilingual Daily CVE Briefing: High-Severity Vulnerabilities in VMware, Vite, and Drupal](https://dev.to/jeff_shin/2026-12-21-bilingual-daily-cve-briefing-high-severity-vulnerabilities-in-vmware-vite-and-drupal-487f) · `dev.to devops`
+- ✍️ [AI Agent Sandboxes & Code Execution Compared (2026): E2B vs Modal vs Cloudflare Agents vs Browserbase](https://dev.to/aiboss88/ai-agent-sandboxes-code-execution-compared-2026-e2b-vs-modal-vs-cloudflare-agents-vs-4059) · `dev.to cloud`
+- ✍️ [A public AI demo on Azure for $0: every limit stops instead of billing](https://medium.com/@simon.ximeng.zhao/a-public-ai-demo-on-azure-for-0-every-limit-stops-instead-of-billing-15a96bd8f57d) · `azure`
+- ✍️ [Edge CDN & DNS Diagnostics: Anycast, PTR, and Origin Exposure](https://dev.to/hostingpodium/edge-cdn-dns-diagnostics-anycast-ptr-and-origin-exposure-3olg) · `dev.to cloud` `dev.to devops`
+- ✍️ [Enterprise Multi-Cloud Workload Identity Federation Using GitHub Actions and OpenID Connect (OIDC)](https://medium.com/@akupheaws/enterprise-multi-cloud-workload-identity-federation-using-github-actions-and-openid-connect-oidc-b5e869af4d3b) · `aws` `cloud-security` `devsecops` `terraform`
+- ✍️ [AI Made Writing Code Easy. Why Is Delivering Software Still Hard?](https://medium.com/@ys.yogendra22/ai-made-writing-code-easy-why-is-delivering-software-still-hard-3a1f95e864fd) · `devops`
+- ✍️ [Building a Software Inventory for a Multi-Partner Super App](https://dev.to/ai_superapp/building-a-software-inventory-for-a-multi-partner-super-app-2obh) · `dev.to devops`
+- ✍️ [How We Built an Incident Management System for AI-Assisted Response](https://medium.com/@phanindraviswanadula709/how-we-built-an-incident-management-system-for-ai-assisted-response-405f4a03c867) · `devops`
+- ✍️ [Using AI Agents for Production Incident Analysis: It’s About Evidence Chains, Not Prompts](https://addozhang.medium.com/using-ai-agents-for-production-incident-analysis-its-about-evidence-chains-not-prompts-eb02759b209d) · `devops`
+- ✍️ [Why your required check is stuck on 'Expected': path filters and the always-running gate job](https://dev.to/baistiac/why-your-required-check-is-stuck-on-expected-path-filters-and-the-always-running-gate-job-kfe) · `dev.to devops`
+- ✍️ [Stop Guessing Why GitHub Actions Is Slow: Measure First with gh + jq, Then Fix in Order](https://dev.to/baistiac/stop-guessing-why-github-actions-is-slow-measure-first-with-gh-jq-then-fix-in-order-3h7i) · `dev.to devops`
+- ✍️ [The AI Hacking Tool the FBI Warned About Walked In Through an Old Door](https://medium.com/@saikumaresh/the-ai-hacking-tool-the-fbi-warned-about-walked-in-through-an-old-door-8ac819019ccb) · `cloud-security`
+- ✍️ [Three ways to grow 10×, with prices: designing with AI agents from a one-page brief](https://lucianobuhler.medium.com/three-ways-to-grow-10-with-prices-designing-with-ai-agents-from-a-one-page-brief-1b37efd7d728) · `aws`
+- ✍️ [From Data Preparation to Model Deployment: Exploring Amazon SageMaker](https://medium.com/@rp99452/from-data-preparation-to-model-deployment-exploring-amazon-sagemaker-befed8ceb236) · `aws`
+- ✍️ [AWS IAM Agent Identity (Preview): The Mental Model for Giving Every AI Agent Its Own Identity](https://medium.com/@ravinnpawar/aws-iam-agent-identity-preview-the-mental-model-for-giving-every-ai-agent-its-own-identity-e3d02558351f) · `aws` `cloud-security` `kubernetes`
+- ✍️ [Terraform, OpenTofu and IaC release notes this week: 14 December to 20 December 2026 (4 items)](https://dev.to/beamreachcloud/terraform-opentofu-and-iac-release-notes-this-week-14-december-to-20-december-2026-4-items-204a) · `dev.to cloud`
+- ✍️ [The upload failed. Did any data leave?](https://dev.to/grant_halden_398aae012e8e/the-upload-failed-did-any-data-leave-5ghp) · `dev.to cloud`
+- ✍️ [Ever wondered what happens behind the scenes when you execute docker run?](https://medium.com/@ambicakesanakurthy3014/ever-wondered-what-happens-behind-the-scenes-when-you-execute-docker-run-1affc5e95e3e) · `docker`
+- ✍️ [Google Cloud IAM Explained — Who Can Do What on Which Resource?](https://dotnetfullstackdev.medium.com/google-cloud-iam-explained-who-can-do-what-on-which-resource-cef8fd227886) · `google-cloud-platform`
+- ✍️ [runtimeClassName is just a string](https://medium.com/@mella7/runtimeclassname-is-just-a-string-b7c0a5eb2ee1) · `devops` `kubernetes`
 - 🚨 [Maintenance: SJC (San Jose) on 2026-12-23](https://www.cloudflarestatus.com/incidents/dd356gsf08do) · `Cloudflare Status`
 
 ## 2026-12-20
@@ -5986,5 +6016,3 @@ Run your ML in Fabric on Snowflake Data](https://blog.infostrux.com/snowflake-op
 ## 2026-11-21
 
 - ☁️ [Google Cloud: App Engine flexible environment PHP Security The following runtime language contains important security update](https://docs.cloud.google.com/release-notes#November_21_2026) · `Google Cloud`
-- ☁️ [(Launched) Generally Available: Governance policy guidance in Foundry Canvas and VS Code](https://azure.microsoft.com/updates?id=581463) · `Azure`
-- ☁️ [(In preview) Public Preview: Microsoft Copilot harness support in Foundry Toolkit for VS Code](https://azure.microsoft.com/updates?id=581468) · `Azure`
