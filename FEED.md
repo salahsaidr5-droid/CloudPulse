@@ -1,17 +1,61 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-24 00:01 UTC · 6740 posts from the last 30 days_
+_Last updated: 2026-12-24 04:23 UTC · 6791 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2026-12-24
 
+- ✍️ [After the HashiCorp security incident, can you answer "where do we run this provider?"](https://dev.to/yashn3yx/after-the-hashicorp-security-incident-can-you-answer-where-do-we-run-this-provider-3fij) · `dev.to devops`
+- ✍️ [Your E2B, Daytona, Vercel and Modal sandbox code runs unchanged on a $15 always-on VM](https://dev.to/pcplace/your-e2b-daytona-vercel-and-modal-sandbox-code-runs-unchanged-on-a-15-always-on-vm-5g36) · `dev.to devops`
+- ✍️ [My planned 6-hour agent run died silently 30 minutes in. Now OpenClaw resumes it from checkpoint.](https://dev.to/pintu_kumar_7850bd0665818/my-planned-6-hour-agent-run-died-silently-30-minutes-in-now-openclaw-resumes-it-from-checkpoint-44bk) · `dev.to devops`
+- ✍️ [Base64 vs Encryption: Why Base64 Does Not Protect Your Data](https://dev.to/devutilitykits/base64-vs-encryption-why-base64-does-not-protect-your-data-1mmp) · `dev.to devops`
+- ✍️ [AWS Just Open-Sourced AI-DLC: A Complete Software Development Workflow for AI Coding Agents](https://medium.com/coding-nexus/aws-just-open-sourced-ai-dlc-a-complete-software-development-workflow-for-ai-coding-agents-38b78e5cd89c) · `aws`
+- ✍️ [Why Your GKE Nodes Won’t Scale: Understanding the Hidden Causes of Kubernetes Autoscaling Failures](https://medium.com/@nekelash45/why-your-gke-nodes-wont-scale-understanding-the-hidden-causes-of-kubernetes-autoscaling-failures-e49e5f312d91) · `devops` `kubernetes`
+- ✍️ [Auditing time.nplindia.org ahead of India's "One Nation, One Time" Mandate (G.S.R. 761(E)) — Live NTP, NTS & Asymmetry Findings](https://dev.to/xavier_moorkattil_533d659/auditing-timenplindiaorg-ahead-of-indias-one-nation-one-time-mandate-gsr-761e-live-1bdo) · `dev.to devops`
+- ✍️ [A Practical Internet Exposure Check for Your Own Server](https://dev.to/devyjones/a-practical-internet-exposure-check-for-your-own-server-17b7) · `dev.to devops`
+- ✍️ [Build the locked-down SSM tunnel to RDS in Terraform: private bastion, three endpoints, one pinned…](https://medium.com/@iam-abdulmoiz/build-the-locked-down-ssm-tunnel-to-rds-in-terraform-private-bastion-three-endpoints-one-pinned-061c47e1a8a5) · `aws` `cloud-security` `devops` `terraform`
+- ✍️ [Laravel Scheduler Not Running in Production: schedule:run Fix](https://dev.to/try_relia/laravel-scheduler-not-running-in-production-schedulerun-fix-25in) · `dev.to devops`
+- ✍️ [Three AI Agents, Zero Accountability. Handoffs Are Where Multi Agent Systems Die.](https://dev.to/faraz_farhan_83ed23a154a2/three-ai-agents-zero-accountability-handoffs-are-where-multi-agent-systems-die-l6e) · `dev.to devops`
+- ✍️ [Dead letter queues in Kafka, RabbitMQ and Artemis](https://dev.to/sudoitir/dead-letter-queues-in-kafka-rabbitmq-and-artemis-1off) · `dev.to devops`
+- ✍️ [78.7% of 75 major brands enforce DMARC p=reject — yet only 13.3% publish MTA-STS](https://dev.to/karimdjermoun/787-of-75-major-brands-enforce-dmarc-preject-yet-only-133-publish-mta-sts-37kb) · `dev.to devops`
+- ✍️ [Monorepo Build Caches & Distributed Task Execution: 14 Primary Specs for Bazel, Turborepo, Nx & CI Time Budgets](https://dev.to/kanta13jp1/monorepo-build-caches-distributed-task-execution-14-primary-specs-for-bazel-turborepo-nx-ci-ope) · `dev.to devops`
+- ✍️ [Sovereign AI in Practice: Why Countries Are Building Their Own Models and Compute](https://dev.to/samwolowitz27/sovereign-ai-in-practice-why-countries-are-building-their-own-models-and-compute-3od2) · `dev.to cloud`
+- ✍️ [New Addition to the AI Engineering Master Bundle: AWS Certified AI Practitioner Practice…](https://devopslearning.medium.com/new-addition-to-the-ai-engineering-master-bundle-aws-certified-ai-practitioner-practice-123d7481e6ae) · `aws`
+- ✍️ [Understanding Advanced OpenShift Route Capabilities](https://medium.com/@damindubandara/understanding-advanced-openshift-route-capabilities-257002391bbc) · `kubernetes`
+- ✍️ [IaaS vs PaaS vs SaaS for Project Managers: Which Cloud Model Costs Less? (Free Excel Template)](https://medium.com/@ejockin/iaas-vs-paas-vs-saas-for-project-managers-which-cloud-model-costs-less-free-excel-template-225def7daab9) · `aws`
+- ✍️ [Two Teams, Eight GPU Devices Each. One Has 80 GB, the Other 640 GB.](https://medium.com/@subham11/two-teams-eight-gpu-devices-each-one-has-80-gb-the-other-640-gb-58314836fd58) · `devops` `kubernetes`
+- ✍️ [Google Cloud Free Trial vs Always Free Tier: What Gets Billed](https://dev.to/catking/google-cloud-free-trial-vs-always-free-tier-what-gets-billed-189m) · `dev.to cloud`
+- ✍️ [Make Your SSH Key Quantum-Safe in 5 Minutes](https://medium.com/@jayeshm.2318/make-your-ssh-key-quantum-safe-in-5-minutes-c9f2aecdbdd2) · `devops`
+- ✍️ [How to Test Terraform Modules: Native Tests, Mocks and Drift Checks That Catch Mistakes Early](https://blog.stackademic.com/how-to-test-terraform-modules-native-tests-mocks-and-drift-checks-that-catch-mistakes-early-c3e4026c2b28) · `aws` `devops` `terraform`
+- ✍️ [Same RTX PRO 6000, three clouds: Nebius vs EcoHash vs Hyperstack, and the off switch that changes your bill](https://dev.to/frasertests/same-rtx-pro-6000-three-clouds-nebius-vs-ecohash-vs-hyperstack-and-the-off-switch-that-changes-1lmj) · `dev.to cloud`
+- ✍️ [you finally shipped a distroless image. then prod broke and there’s no shell](https://whodeven.medium.com/you-finally-shipped-a-distroless-image-then-prod-broke-and-theres-no-shell-ede9a73a17e1) · `devops` `docker` `kubernetes`
+- ✍️ [Black Box Testing a Legacy Backend With No Tests: Building a Safety Net From the Outside](https://blog.stackademic.com/black-box-testing-a-legacy-backend-with-no-tests-building-a-safety-net-from-the-outside-e3a93488cd3f) · `devops`
+- 🚨 [Elevated errors when creating Workers with static assets](https://www.cloudflarestatus.com/incidents/hv3mif375if3) · `Cloudflare Status`
+- ✍️ [How to Deploy React.js and Express.js on Ubuntu with Nginx in 2026](https://medium.com/@zenlinker/how-to-deploy-react-js-and-express-js-on-ubuntu-with-nginx-in-2026-1b60df950cc6) · `devops`
+- ✍️ [Self-Hosting an LLM? Calculate the Cost of a Finished Task](https://blog.stackademic.com/self-hosting-an-llm-calculate-the-cost-of-a-finished-task-fc2a3987abf3) · `devops`
+- ✍️ [Why per-token LLM price tables mislead your cost estimate](https://dev.to/shawn-chen/why-per-token-llm-price-tables-mislead-your-cost-estimate-4nh) · `dev.to cloud`
+- ✍️ [Building the Testing Pyramid Backwards: How to Add Tests to a Legacy Backend That Has None](https://blog.stackademic.com/building-the-testing-pyramid-backwards-how-to-add-tests-to-a-legacy-backend-that-has-none-0ed498b850d4) · `devops`
+- ✍️ [Advent of Cyber 2026 / Day 23: IAM Home Alone: Understanding AWS IAM and Cloud Privilege Escalation](https://medium.com/@jaswanthbommi/advent-of-cyber-2026-day-23-iam-home-alone-understanding-aws-iam-and-cloud-privilege-escalation-95dc667cfbcd) · `aws-security` `cloud-security`
+- ✍️ [AWS Emulator + AWS Glue: build and test Glue jobs on your laptop, deploy the same code to AWS](https://medium.com/@dataaiwithprasad/aws-emulator-aws-glue-build-and-test-glue-jobs-on-your-laptop-deploy-the-same-code-to-aws-6dac135574bd) · `aws`
+- ✍️ [Is Azure Data Engineer Training in Hyderabad Worth It in 2027?](https://blog.stackademic.com/is-azure-data-engineer-training-in-hyderabad-worth-it-in-2027-66fe3bb95289) · `azure`
+- ✍️ [Mobile Visual Testing with Appium and Percy: Setup & Best Practices](https://nikhilmartinez.medium.com/mobile-visual-testing-with-appium-and-percy-setup-best-practices-b9f2986d7d68) · `ci-cd`
+- ✍️ [A Container Is Not a Sandbox: How to Run AI Agents Safely on Kubernetes](https://blog.stackademic.com/a-container-is-not-a-sandbox-how-to-run-ai-agents-safely-on-kubernetes-3c8cf9c521fa) · `kubernetes`
+- ✍️ [Grok 3 Mini vs Gemini 2.5 Flash: The Hidden Agent Tax No Benchmark Measures](https://dev.to/metechtech/grok-3-mini-vs-gemini-25-flash-the-hidden-agent-tax-no-benchmark-measures-2630) · `dev.to cloud`
+- ✍️ [AWS IAM Policy Evaluation Logic: Why You Get AccessDenied](https://dev.to/pavan_yn/aws-iam-policy-evaluation-logic-why-you-get-accessdenied-bjh) · `dev.to cloud`
+- ✍️ [On-Premises vs Cloud GPU TCO: 3-Year H100 Cost and Break-Even Utilization](https://dev.to/jackhb/on-premises-vs-cloud-gpu-tco-3-year-h100-cost-and-break-even-utilization-175h) · `dev.to cloud`
+- ✍️ [A User Has Logged In From Two Countries Here’s how I’d look into it](https://medium.com/@letshackit/a-user-has-logged-in-from-two-countries-heres-how-i-d-look-into-it-b903f63e6c7f) · `cloud-security`
+- ✍️ [In 2027 the Energy Deliverable Is a Connection Date, Not a Megawatt](https://dev.to/gcceconomictimes/in-2027-the-energy-deliverable-is-a-connection-date-not-a-megawatt-98) · `dev.to cloud`
+- ✍️ [SC-500 practice, week 10: 5 questions (the quiet holiday shift)](https://dev.to/cdsecuritylab/sc-500-practice-week-10-5-questions-the-quiet-holiday-shift-40nh) · `dev.to cloud`
+- ✍️ [How to Cut Your AWS EC2 & RDS Dev Bill by 65% in 2027: Cron/Lambda vs AWS Instance Scheduler vs Idlefy](https://dev.to/rudakov_master/how-to-cut-your-aws-ec2-rds-dev-bill-by-65-in-2027-cronlambda-vs-aws-instance-scheduler-vs-3o3d) · `dev.to cloud`
+- ✍️ [How to Cut Your AWS EC2 & RDS Dev Bill by 65% in 2027: Cron/Lambda vs AWS Instance Scheduler vs…](https://medium.com/@rudakov.master2/how-to-cut-your-aws-ec2-rds-dev-bill-by-65-in-2027-cron-lambda-vs-aws-instance-scheduler-vs-1731ca4397b2) · `aws`
 - 🚨 [Maintenance: LAX (Los Angeles) on 2026-12-24](https://www.cloudflarestatus.com/incidents/70oar7ckx3a3) · `Cloudflare Status`
 - ✍️ [sudo Kept the Caller's TZ, and a Review Timestamp Moved 21 Hours](https://dev.to/hexisteme/sudo-kept-the-callers-tz-and-a-review-timestamp-moved-21-hours-3kpd) · `dev.to devops`
 
 ## 2026-12-23
 
+- ✍️ [NovaPay — AI-Agent-Driven Bug Fix & Regression Testing on AWS](https://medium.com/@TomRenz/novapay-ai-agent-driven-bug-fix-regression-testing-on-aws-e9888b9e776c) · `aws`
 - ✍️ [Idlefy vs AWS Instance Scheduler vs CloudAvocado in 2027: What It Really Costs to Stop Idle Dev VMs](https://dev.to/rudakov_master/idlefy-vs-aws-instance-scheduler-vs-cloudavocado-in-2027-what-it-really-costs-to-stop-idle-dev-vms-2on6) · `dev.to cloud` `dev.to devops`
 - ✍️ [Proxy-Seller vs TrueProxies vs Webshare in 2027: Real Price per GB and per IP](https://dev.to/rudakov_master/proxy-seller-vs-trueproxies-vs-webshare-in-2027-real-price-per-gb-and-per-ip-29hb) · `dev.to devops`
 - ✍️ [Five IDs, Five People? Sizing a MonkeyAI Model Grant by Hand](https://dev.to/codehub_1304/five-ids-five-people-sizing-a-monkeyai-model-grant-by-hand-1c9d) · `dev.to devops`
@@ -37,6 +81,7 @@ _Last updated: 2026-12-24 00:01 UTC · 6740 posts from the last 30 days_
 - ✍️ [Zero Trust for AI Agents: Always assume breach has happened](https://systemweakness.com/zero-trust-for-ai-agents-always-assume-breach-has-happened-f79618507626) · `devops`
 - ✍️ [ingress2gateway: Ingress-NGINX to Gateway API, Tested](https://medium.com/@amareswer/ingress2gateway-ingress-nginx-to-gateway-api-tested-7dff3e6ffaf5) · `devops` `kubernetes`
 - ✍️ [Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch](https://thenewstack.io/rust-beats-cuda-gpus/) · `The New Stack`
+- ☁️ [Amazon ECS Service Connect now supports FIPS mode for service-to-service communication](https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/) · `AWS`
 - ✍️ [What is Docker?](https://medium.com/the-60-second-programmer/what-is-docker-20cfd4331499) · `devops` `docker`
 - ✍️ [When Your Holiday Code Freeze Leaves the Agents Holding the Keys](https://abduljaleelkavungal.medium.com/when-your-holiday-code-freeze-leaves-the-agents-holding-the-keys-346bb52c43e6) · `devops`
 - ✍️ [Learning Docker: A Practical Beginner’s Guide](https://medium.com/@technie_learner/learning-docker-a-practical-beginners-guide-d48cc3b9a252) · `devops` `docker`
@@ -44,6 +89,7 @@ _Last updated: 2026-12-24 00:01 UTC · 6740 posts from the last 30 days_
 - ✍️ [IAM Home Alone / Advent of Cyber 2026 — Day 23 / TryHackMe Walkthrough](https://medium.com/@n3xbug/iam-home-alone-advent-of-cyber-2026-day-23-tryhackme-walkthrough-f97488caaf18) · `aws` `cloud-security`
 - ✍️ [Your AI coding agent is not an architect. We have the 30-day mess to prove it](https://medium.com/@md_shahariar_alom/your-ai-coding-agent-is-not-an-architect-we-have-the-30-day-mess-to-prove-it-5bd92f72ca57) · `docker`
 - ✍️ [The 10 Undeniable DevOps Skills for 2027](https://medium.com/@osomudeyazudonu/the-10-undeniable-devops-skills-for-2027-303902db4acb) · `kubernetes` `sre`
+- ☁️ [Upgrade Bring Your Own License (BYOL) WorkSpaces in place](https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/) · `AWS`
 - ✍️ [Logging in to Keycloak with Kubernetes service account tokens](https://medium.com/@assahbismarkabah/logging-in-to-keycloak-with-kubernetes-service-account-tokens-af67d93700bb) · `kubernetes`
 - 🛠 [Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation](https://blog.cloudflare.com/tepd-disaggregation/) · `Cloudflare`
 - ✍️ [Paperless-ngx on a Small VPS: Can You Restore Your Archive?](https://medium.com/@analytics_84469/paperless-ngx-vps-sizing-restore-guide-853e8abb4cc7) · `docker`
@@ -62,6 +108,7 @@ _Last updated: 2026-12-24 00:01 UTC · 6740 posts from the last 30 days_
 - ✍️ [Your Container Has No Idea How Big It Is](https://medium.com/@siddhu.netflix/your-container-has-no-idea-how-big-it-is-98f973f1a082) · `docker` `kubernetes`
 - ✍️ [The Kernel Is Gaslighting Your Container](https://medium.com/@siddhu.netflix/the-kernel-is-gaslighting-your-container-27e0c68cf174) · `docker` `kubernetes`
 - 🛠 [Secret scanning adds CrowdStrike and GoDaddy detectors](https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/) · `GitHub`
+- 🛠 [Kubernetes v1.38: Per-Pod PID Limits in Alpha](https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/) · `Kubernetes`
 - ✍️ [AWS CloudFront + S3: Hosting a React Application – Enterprise Architecture and Production Deployment](https://dev.to/ramthearchitect/aws-cloudfront-s3-hosting-a-react-application-enterprise-architecture-and-production-deployment-f20) · `dev.to cloud` `dev.to devops`
 - ✍️ [Continuous Delivery vs Continuous Deployment (vs CI): Key Differences](https://dev.to/robonito/continuous-delivery-vs-continuous-deployment-vs-ci-key-differences-4pn2) · `dev.to devops`
 - ✍️ [IAM Home Alone: Day 23](https://medium.com/@r3dT/iam-home-alone-day-23-e54c48b6394d) · `iam`
@@ -116,6 +163,7 @@ _Last updated: 2026-12-24 00:01 UTC · 6740 posts from the last 30 days_
 - ✍️ [Crossing the Boundary: Orchestration vs. Choreography](https://dev.to/bpalermo11/crossing-the-boundary-orchestration-vs-choreography-2m7d) · `dev.to cloud`
 - ✍️ [The Ivanti incident: rotating the original secret is not the end of recovery](https://medium.com/@awarelyro/the-ivanti-incident-rotating-the-original-secret-is-not-the-end-of-recovery-7a5778d7e94c) · `devsecops`
 - ✍️ [Autoscaling Without the Bill Shock: Scale the Pods, Cap the Cluster](https://medium.com/@chandradevisetti/autoscaling-without-the-bill-shock-scale-the-pods-cap-the-cluster-fac6822dbe22) · `aws` `kubernetes`
+- ☁️ [Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/) · `AWS`
 - ✍️ [Docker Exit Code 255: Causes, Crash Tests and Fixes](https://medium.com/@rahul.fiem/docker-exit-code-255-causes-crash-tests-and-fixes-31a76d921309) · `docker`
 - ✍️ [Huawei Named a Leader in the Gartner® Magic Quadrant™ for CSP 5G Core Network Infrastructure Solutions](https://www.huawei.com/en/news/2025/10/5gc-mqleader) · `Huawei`
 - ✍️ [Umask, Package Management and Process Management](https://dev.to/tejas_shinkar/umask-package-management-and-process-management-583b) · `dev.to cloud`
@@ -241,6 +289,7 @@ Would you use something like this?](https://dev.to/shimeng_wang/do-your-devices-
 - ✍️ [Which supplier permissions can you remove without breaking support?](https://medium.com/@awarelyro/which-supplier-permissions-can-you-remove-without-breaking-support-2f3c2277f811) · `cloud-security`
 - ✍️ [Google Genie 4](https://aiadvances.org/google-genie-4-866b7a7c6a18) · `google-cloud-platform`
 - ✍️ [Google Genie 4](https://medium.com/@ananthsgouri/google-genie-4-866b7a7c6a18) · `google-cloud-platform`
+- ✍️ [Google Genie 4](https://ai.plainenglish.io/google-genie-4-866b7a7c6a18) · `google-cloud-platform`
 - ✍️ [Create Your Own Destiny](https://arkaleadership.medium.com/create-your-own-destiny-16c54465ba3a) · `iam`
 - ✍️ [100 Million Relationships in 3 Seconds: Learnings from Netflix’s Real-Time Ads Entity Graph…](https://medium.com/@meghasaini/100-million-relationships-in-3-seconds-learnings-from-netflixs-real-time-ads-entity-graph-c1214b2fe834) · `google-cloud-platform`
 - ✍️ [When Should Survivor Cut to Commercial? Building a Scene-Aware Ad Break and Pod Auction Platform](https://chasestockwelltech.medium.com/when-should-survivor-cut-to-commercial-building-a-scene-aware-ad-break-and-pod-auction-platform-53260d287202) · `google-cloud-platform`
@@ -2099,6 +2148,7 @@ Here’s What Happened.](https://medium.com/@Katoria1/i-put-kepler-through-three
 - ☁️ [AWS Identity and Access Management launches Cross Organization Delegation and Access](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/) · `AWS`
 - ✍️ [Your First Enterprise AI Project: What Tutorials Don’t Teach You](https://medium.com/@tiwarineelu59/your-first-enterprise-ai-project-what-tutorials-dont-teach-you-a45fcb08698c) · `aws`
 - ✍️ [One in three HTTPS sites still accepts TLS 1.0: certificates and protocols across 3.4 million sites](https://dev.to/rustxj/one-in-three-https-sites-still-accepts-tls-10-certificates-and-protocols-across-34-million-sites-2de) · `dev.to devops`
+- ☁️ [AWS Continuum for penetration testing now includes post-quantum TLS checks](https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-pq-tls-checks/) · `AWS`
 - ✍️ [Historical Change Comparison & IMEI Traceability in conciliacion‑lineas](https://dev.to/zaerohell/historical-change-comparison-imei-traceability-in-conciliacion-lineas-26fj) · `dev.to cloud`
 - ✍️ [A free 90-minute Kubernetes workshop in your browser: namespaces, the reconcile loop, operators…](https://medium.com/@tym83/a-free-90-minute-kubernetes-workshop-in-your-browser-namespaces-the-reconcile-loop-operators-cbccc251f189) · `devops` `kubernetes`
 - ✍️ [Anthropic wants AI agents to control physical hardware — interest was 46 times higher than expected](https://thenewstack.io/anthropic-arm-hardware-standard/) · `The New Stack`
@@ -2350,6 +2400,7 @@ Here’s What Happened.](https://medium.com/@Katoria1/i-put-kepler-through-three
 - ☁️ [Google Cloud: AlloyDB for PostgreSQL Feature Database server compatibility with PostgreSQL version 19 is available in Previe](https://docs.cloud.google.com/release-notes#December_16_2026) · `Google Cloud`
 - ☁️ [Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery](https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery/) · `AWS`
 - ☁️ [Amazon EMR on EC2 is now available in Middle East (Saudi Arabia) and South America (Chile)](https://aws.amazon.com/about-aws/whats-new/2026/12/emr-ec2-saudi-arabia-chile/) · `AWS`
+- ☁️ [Amazon Connect Customer now supports voicemail for contact center agents](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-voicemail-ga/) · `AWS`
 - ✍️ [HCP Terraform Is Back Online. Here’s How to Resume Production Deployments.](https://medium.com/@kavyaunscripted/hcp-terraform-is-back-online-heres-how-to-resume-production-deployments-cbbc5d2c07c3) · `cloud-security`
 - ✍️ [How to Pick a Test Ratio That Fits Your Team’s Size](https://medium.com/@mark.w.1987/how-to-pick-a-test-ratio-that-fits-your-teams-size-8d4bf7808763) · `ci-cd`
 - ✍️ [What Is a Container, Really? From the First Unix Process to AI Agent Sandboxes](https://medium.com/@anas-issath/what-is-a-container-really-from-the-first-unix-process-to-ai-agent-sandboxes-86d9896c9dcc) · `devsecops` `docker`
@@ -3527,6 +3578,7 @@ CVE-2026–142748](https://medium.com/@geetasingh98365/implementing-azure-waf-cu
 - ✍️ [AI-generated tests: When they verify and when they lie](https://thenewstack.io/ai-generated-tests-false-passes/) · `The New Stack`
 - ✍️ [SQL Server em Docker: um banco para desenvolvimento e testes em poucos minutos](https://marcelopalenzuela.medium.com/sql-server-em-docker-um-banco-para-desenvolvimento-e-testes-em-poucos-minutos-3092035d018b) · `docker`
 - ✍️ [Phishing URL Classification with PostgreSQL and Machine Learning](https://medium.com/@0albayrak.emre/phishing-url-classification-with-postgresql-and-machine-learning-49af14dd1a7f) · `docker`
+- 🚨 [ACTION REQUIRED: Migrate Direct Link Keys from HPCS to Secrets Manager](https://cloud.ibm.com/status?query=ACTION+REQUIRED%3A+Migrate+Direct+Link+Keys+from+HPCS+to+Secrets+Manager&selected=announcement) · `IBM Cloud Status`
 - ✍️ [When One FDE Ships AI-Written Code in Your Production Repo: A DevOps Engineer’s 7-Step Security…](https://medium.com/@chinthamanikrish/when-one-fde-ships-ai-written-code-in-your-production-repo-a-devops-engineers-7-step-security-058725e85d91) · `devsecops`
 - ✍️ [Let’s follow one commit through a secure pipeline](https://medium.com/@fdfarrel23/lets-follow-one-commit-through-a-secure-pipeline-bd64e988943a) · `devsecops`
 - ✍️ [Why curated and hardened container images must be part of the software supply chain](https://thenewstack.io/curated-hardened-container-images/) · `The New Stack`
@@ -6847,4 +6899,3 @@ Run your ML in Fabric on Snowflake Data](https://blog.infostrux.com/snowflake-op
 - 🚨 [Degraded Availability for MAI Code 2 in Copilot](https://www.githubstatus.com/incidents/d56dzxzzlw0b) · `GitHub Status`
 - ☁️ [Amazon RDS for SQL Server now supports up to 500 databases per instance](https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sqlserver-supports-500-databases-per-instance) · `AWS`
 - ☁️ [Google Cloud: Apigee hybrid Announcement v1.15.11 On November 24, 2026, we released an updated version of the Apigee hybrid ](https://docs.cloud.google.com/release-notes#November_24_2026) · `Google Cloud`
-- ☁️ [Know the identity behind the role: Authorize and audit with trusted identity propagation](https://aws.amazon.com/blogs/security/know-the-identity-behind-the-role-authorize-and-audit-with-trusted-identity-propagation/) · `AWS`
