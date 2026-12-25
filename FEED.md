@@ -1,12 +1,52 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-25 00:01 UTC · 6974 posts from the last 30 days_
+_Last updated: 2026-12-25 04:02 UTC · 7010 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2026-12-25
 
+- ✍️ [Your Kyverno ClusterPolicy Can Still Be There and Do Nothing](https://medium.com/@subham11/your-kyverno-clusterpolicy-can-still-be-there-and-do-nothing-225a378c1729) · `cloud-security` `kubernetes`
+- ✍️ [Why Static Thresholds Fail for Cloud Alerts](https://medium.com/@sabhadiyaparth85/why-static-thresholds-fail-for-cloud-alerts-7350abc0ea68) · `cloud-security`
+- ✍️ [Staging Passed. Production Broke. What a Canary Release Fixes](https://dev.to/gautam_gupta_0c13c8486c70/staging-passed-production-broke-what-a-canary-release-fixes-3n6) · `dev.to devops`
+- ✍️ [Model Access Review: Check the Editor's Field Mapping First](https://dev.to/codego_3211/model-access-review-check-the-editors-field-mapping-first-46h2) · `dev.to devops`
+- ✍️ [MonkeyAI Model Editor: Did a Toggle-Only Save Touch a List?](https://dev.to/codepro_4664/monkeyai-model-editor-did-a-toggle-only-save-touch-a-list-4pef) · `dev.to devops`
+- ✍️ [Member Created, Model Missing: A Separate-Step Check for Team AI Access](https://dev.to/codecpp_5026/member-created-model-missing-a-separate-step-check-for-team-ai-access-3ka7) · `dev.to devops`
+- ✍️ [One Successful Sign-In Does Not Sign Off a Model Rollout](https://dev.to/datacpp_3670/one-successful-sign-in-does-not-sign-off-a-model-rollout-kao) · `dev.to devops`
+- ✍️ [Auditing an AWS Account for Misconfigurations: A Read-Only CLI Walkthrough](https://dev.to/sotatekjapan/auditing-an-aws-account-for-misconfigurations-a-read-only-cli-walkthrough-37bb) · `dev.to cloud` `dev.to devops`
+- ✍️ [Docker Explained: Why Modern Developers Use Containers](https://medium.com/@susitharansarangan/docker-explained-why-modern-developers-use-containers-f923dbdee06f) · `docker`
+- ✍️ [How to Run a Local LLM Offline in 2027: The Complete Ollama Guide](https://medium.com/devops-weekly-update/how-to-run-a-local-llm-offline-in-2027-the-complete-ollama-guide-ddc935ecb425) · `devops`
+- ✍️ [A Member Lost a Model Nobody Edited? Check the Group, Not the Model](https://dev.to/dataio_4921/a-member-lost-a-model-nobody-edited-check-the-group-not-the-model-34f4) · `dev.to devops`
+- ✍️ [Before an AI Pilot: Hand-Check Who Should See a Model](https://dev.to/devio_3007/before-an-ai-pilot-hand-check-who-should-see-a-model-4nn0) · `dev.to devops`
+- ✍️ [Every case needs different paperwork: three small tables instead of one checklist](https://dev.to/morganvale/every-case-needs-different-paperwork-three-small-tables-instead-of-one-checklist-21op) · `dev.to devops`
+- ✍️ [An Onboarding Agent's JSON Can Pass Schema and Still Skip the Model Grant](https://dev.to/devcpp_268/an-onboarding-agents-json-can-pass-schema-and-still-skip-the-model-grant-347b) · `dev.to devops`
+- ✍️ [Auditing HTTP Security Headers and TLS Certificates in CI with Node.js](https://dev.to/robert_screenshotrender/auditing-http-security-headers-and-tls-certificates-in-ci-with-nodejs-3m9c) · `dev.to devops`
+- ✍️ [Which Azure Certification Should You Take First? AZ-900, AI-901 or AZ-104](https://medium.com/@guilherme.benfica/which-azure-certification-first-d315544871d6) · `azure`
+- ✍️ [Benchmarking Two Sub-$3.50 Asia-Pacific Linux VMs (464 MiB RAM, Debian 13): EPYC Genoa, NVMe FIO & Evening-Peak Routing](https://dev.to/_cfe1a931bfc889c84f7d5/benchmarking-two-sub-350-asia-pacific-linux-vms-464-mib-ram-debian-13-epyc-genoa-nvme-fio--2c9a) · `dev.to cloud`
+- ✍️ [llm-d Deep Dive M06: KV-cache-aware routing](https://gyliu513.medium.com/llm-d-deep-dive-m06-kv-cache-aware-routing-417b9ceae2b2) · `kubernetes`
+- ✍️ [AWS Certified Security — A Practical Study Plan That Worked](https://medium.com/@harshalsant0/aws-certified-security-a-practical-study-plan-that-worked-a70a938437b9) · `aws`
+- ✍️ [llm-d Deep Dive T03: Tokenizers, prefix hashing and ZMQ event streams](https://gyliu513.medium.com/llm-d-deep-dive-t03-tokenizers-prefix-hashing-and-zmq-event-streams-6be4dfa16d68) · `kubernetes`
+- ✍️ [Removing a Secret From Git: Why Deleting It Is Not Enough, and What Actually Works](https://medium.com/system-design-architecture-deep-dives/removing-a-secret-from-git-why-deleting-it-is-not-enough-and-what-actually-works-1d48b8db2704) · `devops` `devsecops`
+- ✍️ [Dear Santa, Love, Your App: A Christmas Letter From Your Overworked Software](https://medium.com/@hello_whitecloak/dear-santa-love-your-app-a-christmas-letter-from-your-overworked-software-e971a9c4cc95) · `devops`
+- ✍️ [Why Static Cloud IAM Linters Miss Service-Account Fan-Out and Dummy Conditions](https://dev.to/purvanshbhatt/why-static-cloud-iam-linters-miss-service-account-fan-out-and-dummy-conditions-51o) · `dev.to cloud`
+- ✍️ [How to Add and Verify HTTP Security Headers with Cloudflare Workers](https://medium.com/@htetaungyin/how-to-add-and-verify-http-security-headers-with-cloudflare-workers-7eff2729f85f) · `cloud-security`
+- ✍️ [boto3 says SignatureDoesNotMatch, but your keys are fine](https://medium.com/@nikhilhugar45/boto3-says-signaturedoesnotmatch-but-your-keys-are-fine-46c1dd612d19) · `aws`
+- ✍️ [AWS Context and the Ontology of Ooty Rasoi](https://raji-krishnamoorthy.medium.com/aws-context-and-the-ontology-of-ooty-rasoi-c4d59211b111) · `aws`
+- ✍️ [One Configuration Change Took Down Every Server. Why Not Canary the Config?](https://medium.com/@theturtlecode/one-configuration-change-took-down-every-server-why-not-canary-the-config-d7177013f834) · `devops`
+- ✍️ [Compliance as code: tracking, flagging and fixing misconfigurations with AWS Config](https://towardsaws.com/compliance-as-code-tracking-flagging-and-fixing-misconfigurations-with-aws-config-3970ef01ca0f) · `devops` `terraform`
+- ✍️ [AWS Serverless MCP Server Vulnerability: How Text an AI Agent Reads Can Create IAM Roles…](https://medium.com/@kiranyenaganti9/aws-serverless-mcp-server-vulnerability-how-text-an-ai-agent-reads-can-create-iam-roles-f378f5fbe341) · `aws`
+- ✍️ [Exit code 137 does not mean “out of memory”, and OOMKilled=true does not prove it either](https://medium.com/@razmik.xachikyan.00/exit-code-137-does-not-mean-out-of-memory-and-oomkilled-true-does-not-prove-it-either-75015483ddd8) · `devops` `docker`
+- ✍️ [The Patch Is Not the Lesson. The Default Was.](https://dantorbz.medium.com/the-patch-is-not-the-lesson-the-default-was-d68f7e929c5f) · `sre`
+- ✍️ [SC-500 practice, week 10: 5 questions (the quiet holiday shift)](https://dev.to/cdsecuritylab/sc-500-practice-week-10-5-questions-the-quiet-holiday-shift-35nb) · `dev.to cloud`
+- ✍️ [Migrating AWS Glue 4.0 to Glue 6.1 in a Data Mesh: Iceberg, Terraform, CI/CD, PySpark ETL](https://medium.com/@fominomato/migrating-aws-glue-4-0-to-glue-6-1-in-a-data-mesh-iceberg-terraform-ci-cd-pyspark-etl-4ffe7574b8ff) · `aws` `terraform`
+- ✍️ [CloudWatch or Prometheus + Grafana? Same 10,000 Metrics, $39 or $3,000](https://medium.com/@neehad_10768/cloudwatch-or-prometheus-grafana-same-10-000-metrics-39-or-3-000-574654222f20) · `aws` `devops` `kubernetes`
+- ✍️ [Beyond Coding Agents: Architecting the Software Factory](https://medium.com/@prashubellam/beyond-coding-agents-architecting-the-software-factory-5a6174648f1f) · `devops`
+- ✍️ [Why Didn’t Fixes #318 Close My GitHub Issue After Merge?](https://medium.com/@learningpathx/why-didnt-fixes-318-close-my-github-issue-after-merge-81056935ffd4) · `devops`
+- ✍️ [Interruptible GPUs are not always cheaper: 14 price pairs read on 25 Dec 2026, and 4 where on-demand wins](https://dev.to/everxcloud/interruptible-gpus-are-not-always-cheaper-14-price-pairs-read-on-25-dec-2026-and-4-where-2gm7) · `dev.to cloud`
+- ✍️ [Snapshot and Diff: How I Catch a Cloud Phone Drifting Before a Platform Does](https://dev.to/growthmktg/snapshot-and-diff-how-i-catch-a-cloud-phone-drifting-before-a-platform-does-10oe) · `dev.to cloud`
+- ✍️ [Testing Cloud Workflows Retries in Seoul: Measured Backoff Overhead and Two Subtle Traps](https://medium.com/@ccman82/testing-cloud-workflows-retries-in-seoul-measured-backoff-overhead-and-two-subtle-traps-ad69492b5138) · `devops` `google-cloud-platform`
+- ✍️ [EPCC: The Explore, Plan, Code, Commit Loop That AWS Packaged for Claude Code](https://medium.com/@richardhightower/epcc-the-explore-plan-code-commit-loop-that-aws-packaged-for-claude-code-853933619967) · `aws`
 - ✍️ [Cloudflare Durable Objects SQLite Export Benchmark Index](https://dev.to/pyvrenblog/cloudflare-durable-objects-sqlite-export-benchmark-index-1gdj) · `dev.to cloud`
 
 ## 2026-12-24
@@ -7078,7 +7118,3 @@ Run your ML in Fabric on Snowflake Data](https://blog.infostrux.com/snowflake-op
 - ☁️ [Google Cloud: BigQuery Feature You can use cross-cloud connections to query data in AWS, Azure, and Salesforce Data 360 from](https://docs.cloud.google.com/release-notes#November_25_2026) · `Google Cloud`
 - ☁️ [AWS IAM extends trusted identity propagation to IAM federation and IAM Roles Anywhere, and simplifies it in IAM Identity Center](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/) · `AWS`
 - ☁️ [Statement on the Jury Verdict in the U.S. District Court for the Eastern District of New York](https://www.huawei.com/en/news/2026/11/statement-on-jury-verdict) · `Huawei` `Huawei News`
-- ☁️ [Introducing context-aware rules for AWS Network Firewall](https://aws.amazon.com/blogs/security/introducing-context-aware-rules-for-aws-network-firewall/) · `AWS`
-- 🚨 [Disruption with Code Completions and Next Edit Suggestions](https://www.githubstatus.com/incidents/m0wx9qml7yjh) · `GitHub Status`
-- ☁️ [Introducing AWS Network Firewall Next Generation policy](https://aws.amazon.com/blogs/security/introducing-aws-network-firewall-next-generation-policy/) · `AWS`
-- ✍️ [Building CI/CD Pipelines for Machine Learning on AWS](https://medium.com/@kiritkumar809/building-ci-cd-pipelines-for-machine-learning-on-aws-142c87e9040c) · `ci-cd`
