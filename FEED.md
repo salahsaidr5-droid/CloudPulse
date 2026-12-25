@@ -1,17 +1,72 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-24 18:09 UTC · 6934 posts from the last 30 days_
+_Last updated: 2026-12-25 00:01 UTC · 6974 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
+## 2026-12-25
+
+- ✍️ [Cloudflare Durable Objects SQLite Export Benchmark Index](https://dev.to/pyvrenblog/cloudflare-durable-objects-sqlite-export-benchmark-index-1gdj) · `dev.to cloud`
+
 ## 2026-12-24
 
+- ✍️ [Stop Hardcoding Tools Inside Your AI Agents: Build a Stateless Python MCP Server on Cloud Run](https://medium.com/@theflyboy/stop-hardcoding-tools-inside-your-ai-agents-build-a-stateless-python-mcp-server-on-cloud-run-fe44b1e280dc) · `google-cloud-platform`
+- ✍️ [NVIDIA AI Operations Certification Exam (NCP-AIO)](https://futuredon.medium.com/nvidia-ai-operations-certification-exam-ncp-aio-78c4017226a9) · `kubernetes`
+- ✍️ [Verification Is the Bottleneck: Why Our AI-Native Dev Environments Run on TiDB Branches](https://dev.to/ryantsuji/verification-is-the-bottleneck-why-our-ai-native-dev-environments-run-on-tidb-branches-2369) · `dev.to devops`
+- ✍️ [AWS Cloud Security Roadmap, Phase 0 / Ch.3: Shell, Git and Python for Automation (Health Checks, Safe Git, a Log Parser)](https://dev.to/ichraf_sassi/aws-cloud-security-roadmap-phase-0-ch3-shell-git-and-python-for-automation-health-checks-2b4p) · `dev.to devops`
+- ✍️ [Agentic DevOps on a $5 Budget: Shipping a TypeScript Service with AI Agents and Pull-Based GitOps](https://medium.com/@carmaujica2/agentic-devops-on-a-5-budget-shipping-a-typescript-service-with-ai-agents-and-pull-based-gitops-bd41bbc6a38f) · `aws` `devops`
+- ✍️ [My First 100 Medium Followers. THANK YOU !!](https://sulthanularif.medium.com/my-first-100-medium-followers-thank-you-4c0c3848acd8) · `google-cloud-platform`
+- ✍️ [The MCP Authorization Trust Gap: Why Your LLM Still Trusts a Sticky Note Saying 'I Am Authorized](https://dev.to/ooyu_a97cfac41c3/the-mcp-authorization-trust-gap-why-your-llm-still-trusts-a-sticky-note-saying-i-am-authorized-2dbj) · `dev.to devops`
+- ✍️ [Building a Cyber Defender Workflow Around GPT-6.2](https://medium.com/illumination/building-a-cyber-defender-workflow-around-gpt-6-2-11b9a0bfb9b7) · `devsecops`
+- ✍️ [Running NVIDIA GPUs on Kubernetes and Serving LLMs with vLLM Without the Usual Footguns](https://dev.to/mshew001/running-nvidia-gpus-on-kubernetes-and-serving-llms-with-vllm-without-the-usual-footguns-n13) · `dev.to devops`
+- ✍️ [DailiTech Migrates LINE MAN Wongnai's 5,000 Servers and 10 PB to AWS Thailand](https://dev.to/mango7777/dailitech-migrates-line-man-wongnais-5000-servers-and-10-pb-to-aws-thailand-13gh) · `dev.to devops`
+- ✍️ [GitHub Actions runner pricing in 2026 (free minutes and self-hosted costs)](https://dev.to/openrunners/github-actions-runner-pricing-in-2026-free-minutes-self-hosted-costs-and-10-providers-3465) · `dev.to devops`
+- ✍️ [Building a Secure PostgreSQL Backend with AWS Amplify Gen 3: A Practical Walkthrough](https://medium.com/@calebackom/building-a-secure-postgresql-backend-with-aws-amplify-gen-3-a-practical-walkthrough-fe30ef8c29c7) · `aws`
+- ✍️ [Per-client margin at a logistics operator with Amazon Athena and DuckDB](https://medium.com/@liams_o/per-client-margin-at-a-logistics-operator-with-amazon-athena-and-duckdb-1c238990fa5c) · `aws`
+- ✍️ [Bots Attacked My Site. My Server Knew. I Didn't.](https://dev.to/digiapex_83e73b1ca343c8ff/bots-attacked-my-site-my-server-knew-i-didnt-1d45) · `dev.to devops`
+- ✍️ [Review and approve each change: what Microsoft’s GPT-Ada note says about staged migrations](https://medium.com/@thomaseide/review-and-approve-each-change-what-microsofts-gpt-ada-note-says-about-staged-migrations-a497f052db42) · `devops`
+- ✍️ [Linux Memory Explained: Buffers, Cache, Swap and When to Worry](https://dev.to/sovrab/linux-memory-explained-buffers-cache-swap-and-when-to-worry-58hn) · `dev.to devops`
+- ✍️ [Advisory Summary: CVE-2026-115731 — Puppet Enterprise](https://dev.to/exultia-tech/advisory-summary-cve-2026-115731-puppet-enterprise-1o3h) · `dev.to devops`
+- ✍️ [An Absent Authorization Object Is Not an Empty Model Grant](https://dev.to/roronoa_/an-absent-authorization-object-is-not-an-empty-model-grant-2iln) · `dev.to devops`
+- ✍️ [An AI Bill Delta Is Not a Usage Trend: Check Entry Type](https://dev.to/odd_background_328/an-ai-bill-delta-is-not-a-usage-trend-check-entry-type-1lpf) · `dev.to devops`
+- ✍️ [Count Model Grant Targets Before Deleting a Team Group](https://dev.to/jaryn_123/count-model-grant-targets-before-deleting-a-team-group-4dj8) · `dev.to devops`
+- ✍️ [Azure Cost Optimization: How to Stop and Start Azure Application Gateway](https://medium.com/@shanukathushara/azure-cost-optimization-how-to-stop-and-start-azure-application-gateway-428d155ba2c9) · `azure`
+- ✍️ [How I Went From Writing Code to Thinking About Architecture](https://medium.com/@mehtarupali78/how-i-went-from-writing-code-to-thinking-about-architecture-d3bbcf97acc6) · `aws`
+- ✍️ [The 3 AM Incident That Got One Engineer Promoted and Another One Thanked](https://medium.com/prodrescue-business/postgresql-lock-queue-incident-staff-promotion-2d520d0a04c4) · `devops`
+- ✍️ [Incident Response Training for Engineering Teams: A 60-Minute Tabletop Exercise](https://medium.com/prodrescue-business/incident-response-training-for-engineering-teams-a-60-minute-tabletop-exercise-8db49fa5f2fc) · `devops` `kubernetes`
+- ✍️ [MariaDB to Redshift: Follow One UPDATE Through Five Pipelines](https://medium.com/@shubham_7842/mariadb-to-redshift-follow-one-update-through-five-pipelines-73b22f70a759) · `aws`
+- ✍️ [Building ContainerGuard: A Python-Based Container Security Assessment Platform](https://medium.com/@youssef03014/building-containerguard-a-python-based-container-security-assessment-platform-7804eb662908) · `devsecops` `docker`
+- ✍️ [Dale a cada pull request su propio ordenador desechable](https://medium.com/@alejandro.cedeno/dale-a-cada-pull-request-su-propio-ordenador-desechable-a3ddc2f8b4bd) · `aws` `devops`
+- ✍️ [Production Is Down: A First 10 Minutes Checklist for Backend Engineers](https://medium.com/engineering-playbook/production-is-down-a-first-10-minutes-checklist-for-backend-engineers-5cb47d05fc09) · `devops`
+- ✍️ [Stop Asserting, Start Evaluating: Reliability Engineering for Agentic Cloud Ops](https://ai.plainenglish.io/stop-asserting-start-evaluating-reliability-engineering-for-agentic-cloud-ops-16466cba016d) · `aws` `devops` `kubernetes`
+- ✍️ [Undefined in JavaScript and Deployments: Trace the Missing Value Before You Patch the App](https://medium.com/@egshopmart/undefined-in-javascript-and-deployments-trace-the-missing-value-before-you-patch-the-app-757a1e2b174a) · `devops`
+- 🛠 [How to build your own DBaaS](https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/) · `CNCF`
+- ✍️ [Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it](https://thenewstack.io/letta-frontiermemory-kimi-benchmark/) · `The New Stack`
+- ✍️ [ADS Explained: How AHV Balances VMs (and How It Differs From DRS)](https://medium.com/@infrainternals/ads-explained-how-ahv-balances-vms-and-how-it-differs-from-drs-e2bc1b179cae) · `devops`
+- ✍️ [Load Testing Kafka to Iceberg: MSK Connect vs. Self-Hosted Kafka Connect at Zeta Global](https://medium.com/@shahsoumil519/load-testing-kafka-to-iceberg-msk-connect-vs-self-hosted-kafka-connect-at-zeta-global-06d4dcba54f0) · `aws`
+- ✍️ [How Attackers Escalate Privileges Through Misconfigured AWS IAM Roles and How to Stop Them](https://systemweakness.com/how-attackers-escalate-privileges-through-misconfigured-aws-iam-roles-and-how-to-stop-them-6301df7d49ef) · `cloud-security` `devsecops`
+- ✍️ [From $5.76 to $0.52: What Reviewing a Production Service Revealed](https://medium.com/@webcarlos/from-5-76-to-0-52-what-reviewing-a-production-service-revealed-b72bec50cda2) · `devops`
+- ✍️ [Terraform Cloud VPS](https://dev.to/muhammad_zeeshan_c5b0bf5b/terraform-cloud-vps-3008) · `dev.to cloud`
+- 🛠 [Automations cron trigger and more in Copilot for JetBrains](https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/) · `GitHub`
+- ✍️ [hetzner-server-manager: manage Hetzner Cloud servers from one panel](https://dev.to/alfiosalanitri/hetzner-server-manager-manage-hetzner-cloud-servers-from-one-panel-392k) · `dev.to cloud`
+- ✍️ [10,000 Malicious AI Agent Skills: Inside LeaderboardCoup and the New Supply-Chain Crisis](https://ahmad2point0.medium.com/10-000-malicious-ai-agent-skills-inside-leaderboardcoup-and-the-new-supply-chain-crisis-cb6cc36985f0) · `devsecops`
+- ✍️ [Skip GPT-6.2 Cyber & Gemini Titanium Whitelists: Uncensored & Abliterated LLM API Guide](https://medium.com/@symingtonwei/skip-gpt-6-2-cyber-gemini-titanium-whitelists-uncensored-abliterated-llm-api-guide-1af0d4d6d751) · `devsecops`
+- ✍️ [A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air](https://thenewstack.io/fermion-neutrino-2-local/) · `The New Stack`
+- ✍️ [Phone farm or cloud phones: which one costs less?](https://dev.to/statech777/phone-farm-or-cloud-phones-which-one-costs-less-a12) · `dev.to cloud`
+- ✍️ [Merry Christmas, Ya Filthy Animal / TryHackMe Advent of Cyber 2026 Day 24 Walkthrough](https://touqeerpathan.medium.com/merry-christmas-ya-filthy-animal-tryhackme-advent-of-cyber-2026-day-24-walkthrough-404b1edf5ec3) · `cloud-security`
+- ✍️ [PART 11 — Microsoft Foundry for Beginners: Conditional Branching with Power Fx](https://medium.com/@meetalpa/part-11-microsoft-foundry-for-beginners-conditional-branching-with-power-fx-693998e14922) · `azure`
+- ✍️ [IAM Home Alone / TryHackMe Advent of Cyber 2026 Day 23 Walkthrough](https://touqeerpathan.medium.com/iam-home-alone-tryhackme-advent-of-cyber-2026-day-23-walkthrough-62e356611c92) · `cloud-security`
+- ✍️ [PART 10 — Microsoft Foundry for Beginners: Add Human Approval to a Refund Workflow](https://medium.com/@meetalpa/part-10-microsoft-foundry-for-beginners-add-human-approval-to-a-refund-workflow-62a0eb02110c) · `azure`
+- ✍️ [Huawei, Zain Bahrain Seal Five-Year Strategic Framework to Build Experience-Leading 5G-A Network](https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year) · `Huawei`
+- ✍️ [PART 8 — Microsoft Foundry for Beginners: Ground an Agent in Your Documents with File Search](https://medium.com/@meetalpa/part-8-microsoft-foundry-for-beginners-ground-an-agent-in-your-documents-with-file-search-c547f92947a7) · `azure`
+- ☁️ [Amazon EC2 M8a instances now available in the Europe (London) Region](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/) · `AWS`
+- ✍️ [Encrypted cloud storage: price per TB compared (Internxt, pCloud, Sync.com, Proton Drive, Tresorit)](https://dev.to/ricco020/encrypted-cloud-storage-price-per-tb-compared-internxt-pcloud-synccom-proton-drive-tresorit-39b3) · `dev.to cloud`
 - ✍️ [Moving a website to post-quantum TLS without breaking it](https://medium.com/@rizwanzafar_79035/moving-a-website-to-post-quantum-tls-without-breaking-it-8f0bac1de1d1) · `devops`
 - ✍️ [Kubernetes PVC Pending and FailedMount: How to Fix Both](https://dev.to/clinerds/kubernetes-pvc-pending-and-failedmount-how-to-fix-both-5ff9) · `dev.to devops`
 - ✍️ [Kubernetes Node NotReady: Causes, Timeline and Safe Fixes](https://dev.to/clinerds/kubernetes-node-notready-causes-timeline-and-safe-fixes-292o) · `dev.to devops`
 - ✍️ [Kubernetes CrashLoopBackOff: 5 Causes and How to Fix Them](https://dev.to/clinerds/kubernetes-crashloopbackoff-5-causes-and-how-to-fix-them-4cc8) · `dev.to devops`
-- ✍️ [Cloudflare WAF vs AWS WAF: $200 Flat vs $0.60–$10.60/M Request Metering](https://dev.to/mundoscope/cloudflare-waf-vs-aws-waf-200-flat-vs-060-1060m-request-metering-3gjh) · `dev.to devops`
+- ✍️ [Cloudflare WAF vs AWS WAF: $200 Flat vs $0.60–$10.60/M Request Metering](https://dev.to/mundoscope/cloudflare-waf-vs-aws-waf-200-flat-vs-060-1060m-request-metering-3gjh) · `dev.to cloud` `dev.to devops`
 - ✍️ [AI Attackers Hit Staging Sites First: The One Check to Run](https://dev.to/readtheinference/ai-attackers-hit-staging-sites-first-the-one-check-to-run-3d6c) · `dev.to devops`
 - ✍️ ["App is damaged and can't be opened" on macOS: what fixed it for my Tauri app](https://dev.to/beginnerdeveloper/app-is-damaged-and-cant-be-opened-what-fixed-it-for-my-tauri-app-15bn) · `dev.to devops`
 - ✍️ [PDF Certification vs Approval Signatures (DocMDP)](https://dev.to/pkiscope/pdf-certification-vs-approval-signatures-docmdp-12jl) · `dev.to devops`
@@ -19,6 +74,7 @@ _Last updated: 2026-12-24 18:09 UTC · 6934 posts from the last 30 days_
 - ✍️ [How to Audit and Clean Up an Enterprise Firewall Rulebase Without Breaking Production](https://dev.to/usmansec/how-to-audit-and-clean-up-an-enterprise-firewall-rulebase-without-breaking-production-21d4) · `dev.to devops`
 - ✍️ [Cognito Shared Managed Login Branding: One Style for 100 App Clients](https://dev.to/damogallagher/cognito-shared-managed-login-branding-one-style-for-100-app-clients-5dkk) · `dev.to devops`
 - ✍️ [AWS Accounts Can Now Be Reopened Self-Service: 90 Days, Root Only, and an SCP](https://dev.to/damogallagher/aws-accounts-can-now-be-reopened-self-service-90-days-root-only-and-an-scp-15dm) · `dev.to devops`
+- ✍️ [Zong, in Collaboration with Huawei, Has Deployed Pakistan's First Large-Scale 5G Indoor Network, Setting a Benchmark for the Digital National Gateway](https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g) · `Huawei`
 - ✍️ [My AI Agents Ran 62 Rounds and Shipped Nothing. Here's the Circuit Breaker I Added](https://dev.to/youngsol_kim/my-ai-agents-ran-62-rounds-and-shipped-nothing-heres-the-circuit-breaker-i-added-1fa6) · `dev.to devops`
 - ✍️ [What cloud adoption teaches us about AI-DLC](https://medium.com/@calebcarloss/what-cloud-adoption-teaches-us-about-ai-dlc-f2e7aab6772c) · `aws`
 - ✍️ [470 Pieces, One Dream: Building My Future, One Brick at a Time](https://medium.com/@official_jatingupta/470-pieces-one-dream-building-my-future-one-brick-at-a-time-2c38a2e9fa65) · `google-cloud-platform`
@@ -151,6 +207,7 @@ _Last updated: 2026-12-24 18:09 UTC · 6934 posts from the last 30 days_
 - ✍️ [N8N with Docker](https://medium.com/@feryramadhanc_/n8n-with-docker-bae12845b5a1) · `docker`
 - ✍️ [Who Chooses the Runtime After Restore?](https://medium.com/@okydwiprass10/who-chooses-the-runtime-after-restore-6a32a89838ae) · `cloud-security` `devsecops`
 - ✍️ [Azure Cloud Consulting Services](https://medium.com/@goognuseo2/azure-cloud-consulting-services-152cc466f945) · `azure`
+- ☁️ [Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/) · `AWS`
 - ✍️ [Your AI Fixer Is Graded on Silence. That’s the Problem.](https://medium.com/@dkyrkos/your-ai-fixer-is-graded-on-silence-thats-the-problem-17c93023e893) · `devsecops`
 - ✍️ [Kubernetes Storage: Choosing Between Longhorn and TopoLVM — Is Distributed Storage Always the Best…](https://medium.com/@alisoltanahmadiorginal/kubernetes-storage-choosing-between-longhorn-and-topolvm-is-distributed-storage-always-the-best-5cdb64eb23e0) · `kubernetes`
 - ✍️ [SRE interview questions, answered by people who already have the job](https://medium.com/@last9/sre-interview-questions-answered-by-people-who-already-have-the-job-73e5317236cc) · `sre`
@@ -7025,20 +7082,3 @@ Run your ML in Fabric on Snowflake Data](https://blog.infostrux.com/snowflake-op
 - 🚨 [Disruption with Code Completions and Next Edit Suggestions](https://www.githubstatus.com/incidents/m0wx9qml7yjh) · `GitHub Status`
 - ☁️ [Introducing AWS Network Firewall Next Generation policy](https://aws.amazon.com/blogs/security/introducing-aws-network-firewall-next-generation-policy/) · `AWS`
 - ✍️ [Building CI/CD Pipelines for Machine Learning on AWS](https://medium.com/@kiritkumar809/building-ci-cd-pipelines-for-machine-learning-on-aws-142c87e9040c) · `ci-cd`
-- ☁️ [Operator management capabilities in the IBM Cloud catalog are being deprecated](https://cloud.ibm.com/status?query=Operator+management+capabilities+in+the+IBM+Cloud+catalog+are+being+deprecated&selected=release-notes) · `IBM Cloud Status`
-- 🚨 [Export and Import Dashboards as JSON now available](https://cloud.ibm.com/status?query=Export+and+Import+Dashboards+as+JSON+now+available&selected=release-notes) · `IBM Cloud Status`
-- 🚨 [End of support reminder for public subnets in the Chennai region](https://cloud.ibm.com/status?query=End+of+support+reminder+for+public+subnets+in+the+Chennai+region&selected=release-notes) · `IBM Cloud Status`
-
-## 2026-11-24
-
-- ☁️ [AWS Network Firewall introduces automated internet firewall mode (Preview)](https://aws.amazon.com/blogs/security/aws-network-firewall-introduces-automated-internet-firewall-mode-preview/) · `AWS`
-- ☁️ [Amazon Bedrock adds bedrock-runtime endpoint support for OpenAI Daybreak Red in AWS GovCloud (US)](https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/) · `AWS`
-- ✍️ [Kubernetes Is Only One Piece of the DevOps Puzzle](https://medium.com/@mannchandarana/kubernetes-is-only-one-piece-of-the-devops-puzzle-e9df2cc1679f) · `ci-cd`
-- ✍️ [Kubernetes Is Only One Piece: Persistent Data, Deploying on AWS EKS and the DevOps Toolchain Around…](https://medium.com/@mannchandarana/kubernetes-is-only-one-piece-persistent-data-deploying-on-aws-eks-and-the-devops-toolchain-around-98fabc940a54) · `ci-cd`
-- ☁️ [Amazon OpenSearch Serverless is now available in the Africa (Cape Town) Region](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-serverless-available-cape-town-region/) · `AWS`
-- ☁️ [Delegate user access to AI agents with Amazon Cognito token exchange](https://aws.amazon.com/blogs/security/delegate-user-access-to-ai-agents-with-amazon-cognito-token-exchange/) · `AWS`
-- ☁️ [AWS CloudFormation makes resource coverage comprehensive with 206 new types](https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-coverage-expansion/) · `AWS`
-- ☁️ [CVE-2026-135614 - Sensitive data redaction bypass in the troubleshooting tool in Amazon ECS MCP Server](https://aws.amazon.com/security/security-bulletins/rss/2026-200-aws/) · `AWS`
-- ☁️ [CVE-2026-135414 - Server-side request forgery in snapshot repository registration in Amazon OpenSearch Service](https://aws.amazon.com/security/security-bulletins/rss/2026-201-aws/) · `AWS`
-- ☁️ [CVE-2026-134066 - Query injection via schema-derived identifiers in Graph Explorer](https://aws.amazon.com/security/security-bulletins/rss/2026-199-aws/) · `AWS`
-- ☁️ [AWS completed its second ISO/IEC 42001:2023 surveillance audit](https://aws.amazon.com/blogs/security/aws-completed-its-second-iso-iec-420012023-surveillance-audit/) · `AWS`
