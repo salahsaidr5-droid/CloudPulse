@@ -1,12 +1,48 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-27 00:01 UTC · 7399 posts from the last 30 days_
+_Last updated: 2026-12-27 03:43 UTC · 7435 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2026-12-27
 
+- ✍️ [Amazon ECS Deployments Too Slow? How I Cut Deploy Time by 65%](https://medium.com/@nagulesh03/amazon-ecs-deployments-too-slow-how-i-cut-deploy-time-by-65-8ae35a14cf4b) · `aws` `devops`
+- ✍️ [LLM Gateways: The Control Plane Between Your Apps and Every Model](https://ratnadeepdeyroy.medium.com/llm-gateways-the-control-plane-between-your-apps-and-every-model-bb2525689b1a) · `devops`
+- ✍️ [CVE-2026–98432: The Linux Kernel Vulnerability Every DevOps Engineer Should Understand](https://iampankajaswal.medium.com/cve-2026-98432-the-linux-kernel-vulnerability-every-devops-engineer-should-understand-77c4f1107235) · `devops`
+- ✍️ [Netflix Runs 300+ AI Models on One Platform. Here’s How](https://medium.com/@jayeshm.2318/netflix-runs-300-ai-models-on-one-platform-heres-how-d93809699806) · `devops`
+- ✍️ [QuickSight vs Athena vs Glue: how to spot BI service questions on CLF-C02](https://dev.to/no_by/quicksight-vs-athena-vs-glue-how-to-spot-bi-service-questions-on-clf-c02-22mf) · `dev.to cloud`
+- ✍️ [Debian’s anacron Had a Hidden Root Backdoor for a Year. 6 Things to Do Today.](https://medium.com/@sohamnayak04/debians-anacron-had-a-hidden-root-backdoor-for-a-year-6-things-to-do-today-32f134a50187) · `devops`
+- ✍️ [HCP Terraform Went Dark for Almost 6 Days. Be Ready](https://medium.com/@jayeshm.2318/hcp-terraform-went-dark-for-almost-6-days-be-ready-d2837bba6eb8) · `devops` `terraform`
+- ✍️ [CLF-C02 Sample Questions with Explanations: What an Effective Study Session Looks Like](https://dev.to/no_by/clf-c02-sample-questions-with-explanations-what-an-effective-study-session-looks-like-2g8f) · `dev.to cloud`
+- ✍️ [How to Identify Which AWS Services Are Draining Your Budget](https://medium.com/@davyd.ramirez/how-to-identify-which-aws-services-are-draining-your-budget-0ddf46711962) · `aws` `devops`
+- ✍️ [10 Free AWS Cloud Practitioner Practice Resources (2027 Edition)](https://dev.to/no_by/10-free-aws-cloud-practitioner-practice-resources-2027-edition-4919) · `dev.to cloud`
+- ✍️ [I Deleted My Docker Container. Why Did My Data Disappear?](https://dev.to/yash_sonawane25/i-deleted-my-docker-container-why-did-my-data-disappear-285c) · `dev.to devops`
+- ✍️ [(2026-12-27) Drupal Vulnerability Added to CISA KEV and Critical WordPress Plugin Vulnerabilities Discovered](https://dev.to/jeff_shin/2026-12-27-drupal-vulnerability-added-to-cisa-kev-and-critical-wordpress-plugin-vulnerabilities-529a) · `dev.to devops`
+- ✍️ [25 Ways to Reduce Your AWS Monthly Bill](https://medium.com/@davyd.ramirez/25-ways-to-reduce-your-aws-monthly-bill-cbaa6e455a5c) · `aws` `devops`
+- ✍️ [AWS S3 Explained: Storage, Security, Versioning, and Cost Optimization](https://medium.com/@vaikuntaraojagalingi/aws-s3-explained-storage-security-versioning-and-cost-optimization-808a20a62a41) · `aws` `terraform`
+- ✍️ [How to Stop GitHub Copilot Code Review Billing from Shifting to Your Org](https://dev.to/mango7777/how-to-stop-github-copilot-code-review-billing-from-shifting-to-your-org-32bn) · `dev.to devops`
+- ✍️ [Unit 42 Alert: 531 Poisoned /index.md Sites and Two Real Defenses for AI Coding Agents](https://dev.to/n_aquark_g/unit-42-alert-531-poisoned-indexmd-sites-and-two-real-defenses-for-ai-coding-agents-3d4b) · `dev.to devops`
+- ✍️ [CLF-C02 Billing and Pricing: Savings Plans, On-Demand and the AWS Pricing Calculator](https://dev.to/no_by/clf-c02-billing-and-pricing-savings-plans-on-demand-and-the-aws-pricing-calculator-5jk) · `dev.to cloud`
+- ✍️ [AWS Global Infrastructure for CLF-C02: Regions, Availability Zones and Edge Locations](https://dev.to/no_by/aws-global-infrastructure-for-clf-c02-regions-availability-zones-and-edge-locations-5b54) · `dev.to cloud`
+- ✍️ [The AWS Shared Responsibility Model: CLF-C02 Questions Most People Miss](https://dev.to/no_by/the-aws-shared-responsibility-model-clf-c02-questions-most-people-miss-3ecn) · `dev.to cloud`
+- ✍️ [The Ultimate NGINX Guide: Architecture, Reverse Proxy, Load Balancing & More](https://medium.com/@zenlinker/the-ultimate-nginx-guide-architecture-reverse-proxy-load-balancing-more-1b75980a3659) · `devops`
+- ✍️ [Preparing for the 100-Day TLS Cliff (CA/B SC-081v3) & Chrome 164 CA Distrust: Offline ASN.1 DER Auditing with Node.js 24](https://dev.to/nhan_cua_chung_ta/preparing-for-the-100-day-tls-cliff-cab-sc-081v3-chrome-164-ca-distrust-offline-asn1-der-21le) · `dev.to devops`
+- ✍️ [EU CRA Article 14 Is Live: Engineering a Zero-Dep Rust CycloneDX 1.6, OpenVEX v0.2.0 & 24-Hour ENISA Early-Warning Gate](https://dev.to/nhan_cua_chung_ta/eu-cra-article-14-is-live-engineering-a-zero-dep-rust-cyclonedx-16-openvex-v020-24-hour-13pd) · `dev.to devops`
+- ✍️ [From Raw Screen Recording to Captioned Release Clip: An MCP Video Workflow for Claude Code and Cursor](https://dev.to/shopstacknotes/from-raw-screen-recording-to-captioned-release-clip-an-mcp-video-workflow-for-claude-code-and-18fj) · `dev.to devops`
+- ✍️ [Vybase Hosting, R2 Storage, Serverless Functions, and Background Queues](https://dev.to/vybase/vybase-hosting-r2-storage-serverless-functions-and-background-queues-1i27) · `dev.to cloud`
+- ✍️ [We cut 23 GitHub Actions crons to once a week, kept the old ones as comments, and 46 tests failed on the change](https://dev.to/rulestack/we-cut-23-github-actions-crons-to-once-a-week-kept-the-old-ones-as-comments-and-46-tests-failed-4035) · `dev.to devops`
+- ✍️ [Before You Touch main.cf: Probing Outbound Port 25 DROP vs RST and FCrDNS on a Linux VPS](https://dev.to/nokyccloudhq/before-you-touch-maincf-probing-outbound-port-25-drop-vs-rst-and-fcrdns-on-a-linux-vps-46ao) · `dev.to devops`
+- ✍️ [Multi-Dimensional Cloud Cost Reporting: CUR vs. Cost Explorer](https://dev.to/no_by/multi-dimensional-cloud-cost-reporting-cur-vs-cost-explorer-pbe) · `dev.to cloud`
+- ✍️ [FinOps Exam Question: Decommissioning Legacy Systems After Cloud Migration](https://dev.to/no_by/finops-exam-question-decommissioning-legacy-systems-after-cloud-migration-3dm5) · `dev.to cloud`
+- ✍️ [How to Become an AI Infrastructure & GPU Data Center Engineer in 2027: Skills, Rack Physics, and the NVIDIA NCA-AIIO Roadmap](https://dev.to/asgacademy/how-to-become-an-ai-infrastructure-gpu-data-center-engineer-in-2027-skills-rack-physics-and-2o7n) · `dev.to devops`
+- ✍️ [FinOps Ledger Question 35: Usage-Based Cost Allocation for Cloud Exam Prep](https://dev.to/no_by/finops-ledger-question-35-usage-based-cost-allocation-for-cloud-exam-prep-4gof) · `dev.to cloud`
+- ✍️ [Agent vs Automation Governance: Why Enterprises Are Solving the Wrong Problem](https://dev.to/metechtech/agent-vs-automation-governance-why-enterprises-are-solving-the-wrong-problem-1e1e) · `dev.to cloud`
+- ✍️ [16 Days to EU Data Act Article 29 (Jan 12, 2027): Auditing AWS/GCP/Azure Egress Fees with BigInt Math & Local MCP](https://dev.to/nhan_cua_chung_ta/16-days-to-eu-data-act-article-29-jan-12-2027-auditing-awsgcpazure-egress-fees-with-bigint-1len) · `dev.to cloud`
+- ✍️ [A little about Myself](https://medium.com/@asjn611/a-little-about-myself-ad253f964301) · `aws`
+- ✍️ [An Introduction to Dynamic MIG](https://medium.com/@david.b.chase/an-introduction-to-dynamic-mig-0d47b189b9c2) · `devops` `kubernetes`
+- ✍️ [Opsgenie End of Life: Your Options Before December 15, 2027](https://medium.com/reliability-engineering/opsgenie-end-of-life-de6ec6da62a7) · `sre`
+- ✍️ [How I Migrated ~40 TB from AWS Aurora to Databricks Without Disrupting the Product](https://medium.com/@waleedali.se/how-i-migrated-40-tb-from-aws-aurora-to-databricks-without-disrupting-the-product-b5abde91c5a9) · `aws`
 - ✍️ [AWS Certified CloudOps Engineer - Associate (SOA-C03) Study Guide (2026): Domain Weights, Core Traps, and Practice Questions](https://dev.to/juan_7c60262690ae7b4f7f68/aws-certified-cloudops-engineer-associate-soa-c03-study-guide-2026-domain-weights-core-2b9l) · `dev.to cloud`
 - ✍️ [launchd Ran My Python Job, glob Found Nothing, and the Exit Code Was 0](https://dev.to/hexisteme/launchd-ran-my-python-job-glob-found-nothing-and-the-exit-code-was-0-1ijb) · `dev.to devops`
 
