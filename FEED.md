@@ -1,12 +1,64 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-28 00:01 UTC · 7614 posts from the last 30 days_
+_Last updated: 2026-12-28 04:06 UTC · 7665 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2026-12-28
 
+- ✍️ [Why we chose Quickwit](https://agarwalvivek29.medium.com/why-we-chose-quickwit-c2b0b0e7822b) · `devops`
+- ✍️ [Decades of incidents taught us this: production knowledge should be written like a runbook, not a…](https://medium.com/@devopstribune/decades-of-incidents-taught-us-this-production-knowledge-should-be-written-like-a-runbook-not-a-fa5706fae0d4) · `devops`
+- ✍️ [Railway Hobby Plan Limits: What You Hit First, and How to See It Coming](https://medium.com/@humayedheem/railway-hobby-plan-limits-what-you-hit-first-and-how-to-see-it-coming-2bfe0a2355d2) · `devops`
+- ✍️ [Docker Finally Made Sense to Me: A Beginner's Guide to Containers 🐳](https://dev.to/tharusha_wickramaarachchi/docker-finally-made-sense-to-me-a-beginners-guide-to-containers-39o) · `dev.to devops`
+- ✍️ [Introducing Ferrum Edge — A Rust-Powered API Gateway, AI Gateway, Service Mesh and Developer Toolkit](https://dev.to/ferrum_edge/introducing-ferrum-edge-a-rust-powered-api-gateway-ai-gateway-service-mesh-and-developer-toolkit-f6d) · `dev.to devops`
+- ✍️ [VRB: A Rust Terminal UI for Browsing Vagrant Boxes](https://joachim8675309.medium.com/vrb-a-rust-terminal-ui-for-browsing-vagrant-boxes-5252728d6225) · `devops`
+- ✍️ [Other patterns to explain in one minute each](https://medium.com/@abhibhaiofficial/other-patterns-to-explain-in-one-minute-each-279e6e243b4c) · `devops`
+- ✍️ [The SAGA Pattern Explained: When Microservices Need a Plan B!](https://medium.com/@gama.sharma/the-saga-pattern-explained-when-microservices-need-a-plan-b-a7c8fb847b53) · `azure`
+- ✍️ [Catch Docker Compose & Kubernetes OOM Risks, Exposed DB Ports & Cloud Cost Drift Offline in Pure Python](https://dev.to/jessdevtools/catch-docker-compose-kubernetes-oom-risks-exposed-db-ports-cloud-cost-drift-offline-in-pure-2k14) · `dev.to devops`
+- ✍️ [Private Cloud With Zero Egress Tax: How MSPs Keep Margins on Bare Metal](https://dev.to/vikas_vicky/private-cloud-with-zero-egress-tax-how-msps-keep-margins-on-bare-metal-2def) · `dev.to cloud` `dev.to devops`
+- ✍️ [Why does DNS take so long to update, and how do you migrate a website with zero downtime?](https://dev.to/webnotesbd/why-does-dns-take-so-long-to-update-and-how-do-you-migrate-a-website-with-zero-downtime-j9l) · `dev.to devops`
+- ✍️ [Why your SHA-256 checksum does not match: it is the bytes, not the algorithm](https://dev.to/mkaamir/why-your-sha-256-checksum-does-not-match-it-is-the-bytes-not-the-algorithm-i3d) · `dev.to devops`
+- ✍️ [Measure Git Engineering Velocity, PR Cycle-Time P50/P95 & Auto-Generate Release Notes Offline in Pure Python](https://dev.to/jessdevtools/measure-git-engineering-velocity-pr-cycle-time-p50p95-auto-generate-release-notes-offline-in-4p3p) · `dev.to devops`
+- ✍️ [Capstone: Build a Scraping Pipeline With Python and Docker](https://medium.com/@ajaynarayan60/capstone-build-a-scraping-pipeline-with-python-and-docker-516a422794ab) · `docker`
+- ✍️ [The Code Was Reviewed. The Release Wasn’t](https://prajwalamte.medium.com/the-code-was-reviewed-the-release-wasnt-ed241d56badd) · `cloud-security` `devsecops`
+- ✍️ [GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC](https://dev.to/sarahvarghese/github-actions-security-checklist-for-2026-pin-shas-lock-down-pullrequesttarget-use-oidc-4ek8) · `dev.to devops`
+- ✍️ [Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need](https://dev.to/pulkitgovrani/writing-curl-commands-methods-headers-json-bodies-auth-and-the-flags-you-need-5emh) · `dev.to devops`
+- ✍️ [Before you release to production, do you check your code for security bugs?](https://medium.com/@manhnv_81641/before-you-release-to-production-do-you-check-your-code-for-security-bugs-a5c551d3aed3) · `devops`
+- ✍️ [Block Destructive SQL Migrations Before Production: Audit DROP, Unbounded DELETE & Slow Queries Offline in Pure Python](https://dev.to/jessdevtools/block-destructive-sql-migrations-before-production-audit-drop-unbounded-delete-slow-queries-3l9c) · `dev.to devops`
+- ✍️ [The Site Launched and Google Never Came: The noindex Tag Left Over From Staging](https://dev.to/hiba_e/the-site-launched-and-google-never-came-the-noindex-tag-left-over-from-staging-1c0l) · `dev.to devops`
+- ✍️ [Subsystem Request Failed on Channel 0? SFTP/SCP Fix (2026)](https://dev.to/masitings/subsystem-request-failed-on-channel-0-sftpscp-fix-2026-1nhj) · `dev.to devops`
+- ✍️ [GCP VPC Firewall Priorities: Why a Deny Rule at 500 Beats an Allow at 600](https://dev.to/no_by/gcp-vpc-firewall-priorities-why-a-deny-rule-at-500-beats-an-allow-at-600-43kd) · `dev.to cloud`
+- ✍️ [Azure Private Endpoint DNS: Why Your Key Vault FQDN Still Resolves Publicly](https://dev.to/no_by/azure-private-endpoint-dns-why-your-key-vault-fqdn-still-resolves-publicly-44ca) · `dev.to cloud`
+- ✍️ [Can your cloud provider read what you tell your AI? I tested it](https://medium.com/@adebowale.devsecops/can-your-cloud-provider-read-what-you-tell-your-ai-i-tested-it-6f30a837fac1) · `devsecops`
+- ✍️ [If you use Cloudflare R2 presigned uploads with users on Indian mobile networks, check for silent ETIMEDOUT failures. Here is how I traced it and fixed it with a tiny zero-secret Worker on my own domain. Anyone else seeing this on 5G?](https://dev.to/anzerayoob/if-you-use-cloudflare-r2-presigned-uploads-with-users-on-indian-mobile-networks-check-for-silent-4ah9) · `dev.to cloud`
+- ✍️ [Self-Hosting DeepSeek & Llama on H100 vs Cloud APIs in 2026: The Real Breakeven Math](https://dev.to/stackpulselabs/self-hosting-deepseek-llama-on-h100-vs-cloud-apis-in-2026-the-real-breakeven-math-23cl) · `dev.to cloud`
+- ✍️ [servercost-tco: A Tiny Python CLI to Catch VPS Renewal Traps & Normalize 730h GPU Pricing](https://dev.to/servercostindex1/servercost-tco-a-tiny-python-cli-to-catch-vps-renewal-traps-normalize-730h-gpu-pricing-2h3b) · `dev.to cloud`
+- ✍️ [Software Is Dead — 2027](https://medium.com/@aiinfrastructurelab/software-is-dead-2027-3f78fcf88f5d) · `docker`
+- ✍️ [Azure Monitor Pipeline Takes OTLP, App Service Goes Post-Quantum, AKS Sandboxes Agents with Kata…](https://vikumjayalath.medium.com/azure-monitor-pipeline-takes-otlp-app-service-goes-post-quantum-aks-sandboxes-agents-with-kata-1f2da6d16da7) · `azure` `devops` `kubernetes` `sre`
+- ✍️ [Google Cloud Cost, Part 10: A Saving Isn’t Real Until the Bill Shows It](https://medium.com/google-cloud/google-cloud-cost-part-10-a-saving-isnt-real-until-the-bill-shows-it-ad52cfac8be0) · `google-cloud-platform`
+- ✍️ [Setting Up Your First VPS & Securing SSH](https://erwansistandi.medium.com/setting-up-your-first-vps-securing-ssh-84fcb376bb88) · `devops`
+- ✍️ [99.9% SLO: What Is the Maximum Allowed Error Budget? (SRE Interview Question)](https://dev.to/no_by/999-slo-what-is-the-maximum-allowed-error-budget-sre-interview-question-4lp6) · `dev.to cloud`
+- ✍️ [One Forgotten Server Cost Knight Capital $460 Million in 45 Minutes.](https://medium.com/@reactbd/one-forgotten-server-cost-knight-capital-460-million-in-45-minutes-55404d064aae) · `devops`
+- ✍️ [AWS price changes this week, with Azure and Google Cloud: 21 December to 27 December 2026 (14 items)](https://dev.to/beamreachcloud/aws-price-changes-this-week-with-azure-and-google-cloud-21-december-to-27-december-2026-14-items-2gjk) · `dev.to cloud`
+- ✍️ [Automating Regression Testing with Claude on Amazon Bedrock: A Practical CI Workflow for AWS Teams](https://aws.plainenglish.io/automating-regression-testing-with-claude-on-amazon-bedrock-a-practical-ci-workflow-for-aws-teams-80d1221c33c9) · `aws`
+- ✍️ [Webhooks Straight into Amazon EventBridge](https://aws.plainenglish.io/webhooks-straight-into-amazon-eventbridge-b5a20e98e546) · `aws` `devops`
+- ✍️ [Azure Data Engineer Training Institute in Hyderabad at Version IT](https://aws.plainenglish.io/azure-data-engineer-training-institute-in-hyderabad-at-version-it-7044939b4b2d) · `aws`
+- ✍️ [Every Way to Log In to AWS, Explained: From Root Keys to OIDC](https://aws.plainenglish.io/every-way-to-log-in-to-aws-explained-from-root-keys-to-oidc-872976588439) · `aws`
+- ✍️ [AWS NAT Gateway Costs: Are You Paying $450 a Month to Reach S3?](https://aws.plainenglish.io/aws-nat-gateway-costs-are-you-paying-450-a-month-to-reach-s3-31ccd9af4b7c) · `aws`
+- ✍️ [High Availability Production Web Tier + Failover](https://aws.plainenglish.io/high-availability-production-web-tier-failover-f0200ed2e120) · `aws` `cloud-security`
+- ✍️ [Mocks Go Stale, Contracts Don’t: Pairing Recorded Mocks With Contract Testing on AWS](https://aws.plainenglish.io/mocks-go-stale-contracts-dont-pairing-recorded-mocks-with-contract-testing-on-aws-8b3752091ec0) · `aws`
+- ✍️ [How to Use AWS for Free in 2026 for Practice Projects (Without a Surprise Bill)](https://aws.plainenglish.io/how-to-use-aws-for-free-in-2026-for-practice-projects-without-a-surprise-bill-5bf8c2cdbdaa) · `aws`
+- ✍️ [One Paid Account, Eight Servers: The Inside Story of SyncJack](https://aws.plainenglish.io/one-paid-account-eight-servers-the-inside-story-of-syncjack-aba156ac6c9a) · `cloud-security`
+- ✍️ [Visualizing Amazon EKS failure domains in 2.5D with iso-topology](https://aws.plainenglish.io/visualizing-amazon-eks-failure-domains-in-2-5d-with-iso-topology-e8dc975544c2) · `aws` `kubernetes`
+- ✍️ [Terraform vs. AWS CloudFormation: Which Should You Use in the AI Era?](https://aws.plainenglish.io/terraform-vs-aws-cloudformation-which-should-you-use-in-the-ai-era-c0f508a337cf) · `aws` `terraform`
+- ✍️ [Why Graceful Shutdown Is a Reliability Feature, Not a Deployment Detail](https://blog.stackademic.com/why-graceful-shutdown-is-a-reliability-feature-not-a-deployment-detail-e12f7d34448d) · `docker` `kubernetes`
+- ✍️ [EKS Shows Which Nodes a CA Rotation Will Strand, CloudFormation Adds Stack Aliases, and Argo CD…](https://vikumjayalath.medium.com/eks-shows-which-nodes-a-ca-rotation-will-strand-cloudformation-adds-stack-aliases-and-argo-cd-6f0e52dfd4ab) · `kubernetes`
+- ✍️ [My AI guardrail caught 30% of attacks. One line of code made it 100%.](https://medium.com/@nashscloud/my-ai-guardrail-caught-30-of-attacks-one-line-of-code-made-it-100-37dc1004fd65) · `devsecops`
+- ✍️ [End-to-End DevSecOps: Securing the Application Lifecycle from Localhost to Production](https://medium.com/@armyost1/end-to-end-devsecops-securing-the-application-lifecycle-from-localhost-to-production-68b13b49c7ec) · `devsecops`
+- ✍️ [Are your guardrails still running after Kyverno 1.20?](https://medium.com/@merttpolat/are-your-guardrails-still-running-after-kyverno-1-20-902390553cb2) · `kubernetes`
+- ✍️ [Earn money renting out your GPU server: a monthly earnings table for RTX 4090, 5090, PRO 6000 and B300 (Dec 2026)](https://dev.to/everxcloud/earn-money-renting-out-your-gpu-server-a-monthly-earnings-table-for-rtx-4090-5090-pro-6000-and-22lk) · `dev.to cloud`
+- ✍️ [Microsoft Azure AI-103 vs AI-102 (2027 Guide): Foundry Agents, Prompt Shields & Free Practice Scenarios](https://dev.to/gabriel_nio/microsoft-azure-ai-103-vs-ai-102-2027-guide-foundry-agents-prompt-shields-free-practice-2p34) · `dev.to cloud`
 - ✍️ [SOC 2 evidence for Linux servers: what the auditor asks for, and the commands that produce it](https://dev.to/als-ops/soc-2-evidence-for-linux-servers-what-the-auditor-asks-for-and-the-commands-that-produce-it-10n) · `dev.to devops`
 
 ## 2026-12-27
@@ -7722,4 +7774,3 @@ Run your ML in Fabric on Snowflake Data](https://blog.infostrux.com/snowflake-op
 - ✍️ [Quiet or idle? How to tell before you delete](https://medium.com/@1vladislavzhigulin/quiet-or-idle-how-to-tell-before-you-delete-0004ea7b1a17) · `gcp`
 - ✍️ [Vertex AI Is Now Gemini Enterprise Agent Platform: What Changed and Why It Matters](https://medium.com/@aadyashukla2013_82747/vertex-ai-is-now-gemini-enterprise-agent-platform-what-changed-and-why-it-matters-72ee9ada6e3c) · `gcp`
 - ✍️ [Saudi Company Setup: Two Steps, Two Authorities](https://medium.com/@imranmirza.ae/saudi-company-setup-two-steps-two-authorities-97d1e789b40a) · `iam`
-- ✍️ [Build An Agentic Pitch Generator](https://dhirajpatra.medium.com/build-an-agentic-pitch-generator-4745edb1338a) · `gcp`
