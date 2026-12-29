@@ -1,14 +1,47 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2026-12-28 21:53 UTC · 7849 posts from the last 30 days_
+_Last updated: 2026-12-29 00:01 UTC · 7879 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
+## 2026-12-29
+
+- 🚨 [Maintenance: YYZ (Toronto) on 2026-12-29](https://www.cloudflarestatus.com/incidents/ar01p444osnd) · `Cloudflare Status`
+
 ## 2026-12-28
 
+- ✍️ [Delegating to GitHub Actions](https://dev.to/lois_aleghe_9996ad4e5536c/delegating-to-github-actions-1f2k) · `dev.to devops`
+- ✍️ [BigQuery Was Reading 48 Months to Show One: How to Cut Costs Without Hurting the Business](https://medium.com/@cedricnana/bigquery-was-reading-48-months-to-show-one-how-to-cut-costs-without-hurting-the-business-60827e75344a) · `terraform`
+- ✍️ [Why does docker compose up recreate my container?](https://dev.to/breezedelegate/why-does-docker-compose-up-recreate-my-container-2a39) · `dev.to devops`
+- ✍️ [Kubernetes Rolling Updates: maxSurge and maxUnavailable by the Numbers](https://dev.to/no_by/kubernetes-rolling-updates-maxsurge-and-maxunavailable-by-the-numbers-4hjo) · `dev.to devops`
+- ✍️ [Draft archive 3](https://dev.to/monthlygpu/monthly-gpu-rental-vs-hourly-cloud-for-inference-and-fine-tuning-when-flat-rate-wins-ja) · `dev.to cloud`
+- ✍️ [Why Filesystems Are Taking Over AI Workflows—And How I Wired BMAD Into My CI/CD Pipeline](https://dev.to/vedkumar_69/why-filesystems-are-taking-over-ai-workflows-and-how-i-wired-bmad-into-my-cicd-pipeline-mg8) · `dev.to devops`
+- ✍️ [Why 100% Uptime Is the Wrong Goal: Understanding SLI, SLO, SLA, and Error Budgets](https://medium.com/@shinjaehyun2018/why-100-uptime-is-the-wrong-goal-understanding-sli-slo-sla-and-error-budgets-70e16201055f) · `devops`
+- ✍️ [How to Direct Claude Code: Practical Prompting Techniques](https://dev.to/hippo0913/how-to-direct-claude-code-practical-prompting-techniques-1997) · `dev.to devops`
+- ✍️ [Building an AI SDLC That Actually Works](https://scottwhoughton.medium.com/building-an-ai-sdlc-that-actually-works-a29c9f43ecc8) · `devops` `devsecops`
+- ✍️ [Multi-Cloud Management Platform Integrations Compared (2026)](https://dev.to/noahcontrolplane/multi-cloud-management-platform-integrations-compared-2026-4bak) · `dev.to cloud` `dev.to devops`
+- ✍️ [Managed Kubernetes Fees, SLAs and Support Windows (2026)](https://dev.to/noahcontrolplane/managed-kubernetes-fees-slas-and-support-windows-2026-5dh7) · `dev.to cloud` `dev.to devops`
+- ✍️ [Reject groupIds Before It Becomes a Model Grant Proposal](https://dev.to/odd_background_328/reject-groupids-before-it-becomes-a-model-grant-proposal-26em) · `dev.to devops`
+- ✍️ [Best web hosting in Nepal: local and global comparison](https://dev.to/webhostlens/best-web-hosting-in-nepal-local-and-global-comparison-1pl8) · `dev.to cloud`
+- ✍️ [A Day Between Patch and Exploit: NemesIIS, AI-Found Vulnerabilities and .NET Teams](https://pub.towardsai.net/a-day-between-patch-and-exploit-nemesiis-ai-found-vulnerabilities-and-net-teams-453cdc8720bd) · `devsecops`
+- ✍️ [The Attacker Had a Valid Badge: From GitHub Actions OIDC to AWS Admin (Part 1)](https://infosecwriteups.com/valid-credentials-part-1-how-github-actions-oidc-becomes-an-attack-path-to-aws-cd1340dbbeb8) · `aws` `cloud-security`
+- ✍️ [GitHub Actions for Python Your CI Pipeline Is Production Infrastructure](https://medium.com/@anasahmedadawy/github-actions-for-python-your-ci-pipeline-is-production-infrastructure-351c0dec46ff) · `devops`
+- ✍️ [How we catch disguised proxies on shared containers with Mistral (0% false positives, $0.0014/review)](https://dev.to/giorebil/how-we-catch-disguised-proxies-on-shared-containers-with-mistral-0-false-positives-22bh) · `dev.to cloud` `dev.to devops`
+- ✍️ [Stop SFTP Consumers Reading Half an Upload: Stage, Verify, Rename](https://dev.to/bush_ccbf6c336963d71d742c/stop-sftp-consumers-reading-half-an-upload-stage-verify-rename-7kh) · `dev.to devops`
+- ✍️ [Let a Remote Staging Server Reach Your Local Webhook Receiver with SSH -R](https://dev.to/bush_ccbf6c336963d71d742c/let-a-remote-staging-server-reach-your-local-webhook-receiver-with-ssh-r-22if) · `dev.to devops`
+- ✍️ [Google Antigravity (AGY) vs Claude Code : guide pratique de choix et de cohabitation](https://dev.to/hippo0913/google-antigravity-agy-vs-claude-code-guide-pratique-de-choix-et-de-cohabitation-2k25) · `dev.to devops`
+- ✍️ [Why Azure AI Search Data Contributor Lets Agents Delete Data: RBAC Fix](https://medium.com/the-model-observer/why-azure-ai-search-data-contributor-lets-agents-delete-data-rbac-fix-e8cb56c62d39) · `azure`
+- ✍️ [Shared hardware is rarely the bottleneck: choosing between VPS and dedicated](https://dev.to/mohamednawar/shared-hardware-is-rarely-the-bottleneck-choosing-between-vps-and-dedicated-4gjg) · `dev.to cloud`
+- ✍️ [# Your API Returns HTTP 200. Your CI Pipeline Is Green. Would You Still Deploy?](https://medium.com/@ppsudipta_94760/your-api-returns-http-200-your-ci-pipeline-is-green-would-you-still-deploy-ebf709b47f16) · `devops`
+- ✍️ [Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.](https://thenewstack.io/claude-generated-ci-checks/) · `The New Stack`
+- ✍️ [Four questions about where company data actually sits](https://dev.to/mohamednawar/four-questions-about-where-company-data-actually-sits-2i5p) · `dev.to cloud`
+- ✍️ [Clean the file share before the cloud sees it](https://dev.to/mohamednawar/clean-the-file-share-before-the-cloud-sees-it-17bp) · `dev.to cloud`
+- ✍️ [RAG over S3 with Amazon Bedrock Knowledge Bases and S3 Vectors: Setup, Cost and Cleanup](https://dbxdev.medium.com/rag-over-s3-with-amazon-bedrock-knowledge-bases-and-s3-vectors-setup-cost-and-cleanup-9e94dfa24454) · `aws`
+- ✍️ [I Built AI Agents That Investigate a Failing Service and Propose the Fix](https://medium.com/@ishiyakunajib04/i-built-ai-agents-that-investigate-a-failing-service-and-propose-the-fix-74326becd73f) · `aws` `devops` `terraform`
+- ✍️ [Cloud, SaaS, and self-hosted Movable Type: scoping CVE-2026-139968](https://dev.to/katherinewestbrook/cloud-saas-and-self-hosted-movable-type-scoping-cve-2026-139968-2ie6) · `dev.to cloud`
 - 🚨 [Maintenance: YYZ (Toronto) on 2026-12-29](https://www.cloudflarestatus.com/incidents/r7294z9nt765) · `Cloudflare Status`
-- ✍️ [Your S3 Bill Is Mostly Egress: When R2 or Backblaze B2 Is Worth the Migration](https://dev.to/libme/your-s3-bill-is-mostly-egress-when-r2-or-backblaze-b2-is-worth-the-migration-d0l) · `dev.to devops`
+- ✍️ [Your S3 Bill Is Mostly Egress: When R2 or Backblaze B2 Is Worth the Migration](https://dev.to/libme/your-s3-bill-is-mostly-egress-when-r2-or-backblaze-b2-is-worth-the-migration-d0l) · `dev.to cloud` `dev.to devops`
 - ✍️ [Beyond Static IPs: What Proxy, Scraping, or Outbound-Networking Tool Do You Still Wish Existed?](https://dev.to/onebitproxy/beyond-static-ips-what-proxy-scraping-or-outbound-networking-tool-do-you-still-wish-existed-45lf) · `dev.to devops`
 - ✍️ [NemoChonk GGUF Got a Chat Template Fix. Test It in llama.cpp](https://dev.to/freelaptops/nemochonk-gguf-got-a-chat-template-fix-test-it-in-llamacpp-3lkb) · `dev.to devops`
 - ✍️ [Menjalankan AI Coding Model Menggunakan Google Colab, llama.cpp dan OpenTunnel](https://dev.to/hardyweb/menjalankan-ai-coding-model-menggunakan-google-colab-llamacpp-dan-opentunnel-3daa) · `dev.to cloud`
