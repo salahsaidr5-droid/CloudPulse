@@ -65,20 +65,6 @@
    "aws"
   ]
  },
- "https://medium.com/@andyblooman/gcp-security-part-2-egress-traffic-internet-security-6fa36567e726": {
-  "title": "GCP Security Part 2: Egress Traffic & Internet Security",
-  "date": "2026-11-29T19:22:08+00:00",
-  "tags": [
-   "gcp"
-  ]
- },
- "https://medium.com/@karani_ph/google-cloud-professional-agentic-architect-certification-what-you-need-to-know-before-the-exam-e06d44e302b4": {
-  "title": "Google Cloud Professional Agentic Architect Certification: What You Need to Know Before the Exam",
-  "date": "2026-11-29T14:39:41+00:00",
-  "tags": [
-   "gcp"
-  ]
- },
  "https://medium.com/@okanyenigun/dataproc-managed-service-for-apache-spark-in-gcp-explained-in-3-levels-fdda0f402002": {
   "title": "Dataproc & Managed Service for Apache Spark in GCP: Explained in 3 Levels",
   "date": "2026-11-30T19:03:05+00:00",
@@ -356,13 +342,6 @@
  "https://arkaleadership.medium.com/religion-and-spirituality-how-they-shape-your-life-9ab8c3bfd461": {
   "title": "Religion and Spirituality: How They Shape Your Life",
   "date": "2026-11-30T05:07:10+00:00",
-  "tags": [
-   "iam"
-  ]
- },
- "https://medium.com/@sujalsharma151/google-cloud-iam-roles-members-and-service-accounts-explained-a11272111e71": {
-  "title": "Google Cloud IAM: Roles, Members and Service Accounts Explained",
-  "date": "2026-11-29T14:01:01+00:00",
   "tags": [
    "iam"
   ]
@@ -1045,182 +1024,6 @@
   ],
   "cat": "official"
  },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/": {
-  "title": "Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor models",
-  "date": "2026-11-29T18:56:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/": {
-  "title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
-  "date": "2026-11-29T18:51:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/": {
-  "title": "AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets",
-  "date": "2026-11-29T18:29:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/": {
-  "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
-  "date": "2026-11-29T18:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-attributes-evaluation-scores-self-service-ai-agents/": {
-  "title": "Amazon Connect Customer now attributes evaluation scores to specific self-service AI agents",
-  "date": "2026-11-29T18:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider/": {
-  "title": "AWS publishes an open-source Terraform provider for agentic CX designer",
-  "date": "2026-11-29T18:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/": {
-  "title": "AWS Quick now includes Quick Docs (Preview)",
-  "date": "2026-11-29T17:37:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/": {
-  "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
-  "date": "2026-11-29T17:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/": {
-  "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
-  "date": "2026-11-29T17:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables/": {
-  "title": "Amazon S3 Metadata removes the monthly fee for live inventory tables",
-  "date": "2026-11-29T17:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-storage-lens-supports-s3-tables-metrics/": {
-  "title": "Amazon S3 Storage Lens now supports metrics for S3 Tables",
-  "date": "2026-11-29T17:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/": {
-  "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
-  "date": "2026-11-29T17:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/": {
-  "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost",
-  "date": "2026-11-29T17:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/": {
-  "title": "AgentCore payments introduces agentic commerce capabilities, with Stripe, PayPal and Amazon Pay",
-  "date": "2026-11-29T17:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-ai-case-assistance/": {
-  "title": "Amazon Connect Customer helps agents resolve cases faster with AI-powered case assistance",
-  "date": "2026-11-29T17:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/": {
-  "title": "Simplified external tool integration for AgentCore harness is now available in preview",
-  "date": "2026-11-29T17:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-m9i-instances-preview/": {
-  "title": "Announcing Amazon EC2 M9i instances (Preview)",
-  "date": "2026-11-29T16:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support/": {
-  "title": "Amazon Bedrock AgentCore runtime adds x86 support",
-  "date": "2026-11-29T16:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-system-tables/": {
-  "title": "Amazon EMR introduces system tables for observability, auditing, and usage analytics",
-  "date": "2026-11-29T16:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/announces-amazon-ec2-at-the-edge-preview/": {
-  "title": "AWS announces gated preview of Amazon EC2 at the edge",
-  "date": "2026-11-29T16:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-c9a-instances-preview/": {
-  "title": "Announcing new Amazon EC2 compute optimized C9a instances (Preview)",
-  "date": "2026-11-29T16:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
- "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/": {
-  "title": "Amazon Virtual Private Cloud (Amazon VPC) SSE connect helps secure network access",
-  "date": "2026-11-29T16:00:00+00:00",
-  "tags": [
-   "AWS"
-  ],
-  "cat": "official"
- },
  "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/": {
   "title": "AWS builds new paths from idea to app for developers",
   "date": "2026-12-01T03:30:48+00:00",
@@ -1667,22 +1470,6 @@
  "https://thenewstack.io/glm54-vs-sonnet55-coding/": {
   "title": "GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens",
   "date": "2026-11-30T14:00:00+00:00",
-  "tags": [
-   "The New Stack"
-  ],
-  "cat": "community"
- },
- "https://thenewstack.io/attribute-aws-ai-spend/": {
-  "title": "Three AI agents share one IAM role. Which one ran up the bill?",
-  "date": "2026-11-29T16:00:00+00:00",
-  "tags": [
-   "The New Stack"
-  ],
-  "cat": "community"
- },
- "https://thenewstack.io/ai-agent-data-reliability/": {
-  "title": "Why giving AI agents more data can actually make them less reliable",
-  "date": "2026-11-29T15:00:00+00:00",
   "tags": [
    "The New Stack"
   ],
@@ -64407,35 +64194,7 @@
    "aws"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://awstip.com/aws-account-suspension-field-report-part-2-the-day-aws-closed-the-doors-aa104d150cbe": {
   "title": "AWS Account Suspension Field Report — Part 2: The Day AWS Closed the Doors",
@@ -64444,35 +64203,7 @@
    "aws"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@mubashir1998/every-terraform-pr-that-touches-iam-leaves-the-reviewer-with-the-same-question-b927f6f71a98": {
   "title": "Every Terraform PR that touches IAM leaves the reviewer with the same question:",
@@ -64484,7 +64215,7 @@
    "terraform"
   ],
   "cat": "community",
-  "sent": false,
+  "sent": true,
   "sent_to": [
    "ac855f3e9de953cf",
    "f6a3372154e7096e",
@@ -64605,35 +64336,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@benjosiah90/postgresql-logical-vs-physical-backups-differences-tools-and-use-cases-95041da71c5a": {
   "title": "PostgreSQL Logical vs Physical Backups: Differences, Tools, and Use Cases",
@@ -64652,35 +64355,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/flymy-ai/a-linux-sandbox-for-every-job-full-vms-for-ai-agents-billed-by-the-second-26871eb864ed": {
   "title": "A Linux sandbox for every job: full VMs for AI agents, billed by the second",
@@ -64752,35 +64427,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/shuvo_h/hashicorp-vault-for-secrets-in-production-dynamic-credentials-policies-and-auto-unseal-1e3a": {
   "title": "HashiCorp Vault for Secrets in Production: Dynamic Credentials, Policies and Auto-Unseal",
@@ -64816,35 +64463,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/cybershieldprotect/ssh-config-explained-1i0i": {
   "title": "SSH Config Explained",
@@ -64889,35 +64508,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/viswaretas_kotra/how-do-you-stop-paying-for-idle-gpus-while-developing-ml-models-29c1": {
   "title": "How do you stop paying for idle GPUs while developing ML models?",
@@ -64953,35 +64544,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/jadenvo259/oracle-cloud-always-free-arm-limits-in-2026-2-ocpu-12-gb-ram-7-day-idle-rule-and-what-fits-33df": {
   "title": "Oracle Cloud Always Free ARM Limits in 2026: 2 OCPU / 12 GB RAM, 7-Day Idle Rule, and What Fits",
@@ -65000,35 +64563,7 @@
    "cloud-security"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@khalid.mtwaly/building-a-highly-available-site-to-site-vpn-between-google-cloud-and-aws-using-ha-vpn-and-bgp-4fd35c16ca65": {
   "title": "Building a Highly Available Site-to-Site VPN Between Google Cloud and AWS Using HA VPN and BGP",
@@ -65038,35 +64573,7 @@
    "gcp"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@grokybotster/stop-pasting-whole-cloudformation-templates-into-your-llm-8b159b52d1d7": {
   "title": "Stop Pasting Whole CloudFormation Templates Into Your LLM",
@@ -65112,35 +64619,7 @@
    "google-cloud-platform"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@tapan8000/azure-flex-consumption-took-away-my-debugging-tools-heres-what-i-do-now-5e08372c4d4a": {
   "title": "Azure Flex Consumption Took Away My Debugging Tools. Here’s What I Do Now.",
@@ -65150,35 +64629,7 @@
    "terraform"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@jlouis26/i-put-a-windows-vm-on-the-open-internet-it-got-898-failed-logins-in-five-minutes-0749fdf32ef8": {
   "title": "I put a Windows VM on the open internet. It got 898 failed logins in five minutes.",
@@ -65225,35 +64676,7 @@
    "iam"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/devops-simplified/stop-setting-kubernetes-memory-limits-far-above-requests-your-node-gets-overbooked-e25356f3e6cf": {
   "title": "Stop Setting Kubernetes Memory Limits Far Above Requests. Your Node Gets Overbooked",
@@ -65263,35 +64686,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://subashpalvel.medium.com/tool-use-sandboxing-least-privilege-isolating-autonomous-ai-agents-in-production-6b9604c98274": {
   "title": "Tool-Use Sandboxing & Least Privilege: Isolating Autonomous AI Agents in Production",
@@ -65321,35 +64716,7 @@
    "sre"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/reliability-engineering/incident-commander-ed27ea479c96": {
   "title": "Incident Commander: The Role and the First 15 Minutes",
@@ -65388,35 +64755,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@Biztechpulsehub/the-codebase-freeze-fixing-cursor-ai-indexing-stuck-at-0-cleanly-1d63a8ee29b8": {
   "title": "The Codebase Freeze: Fixing Cursor AI Indexing Stuck At 0% Cleanly",
@@ -65443,35 +64782,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@joshwilsonwill/adminer-fixed-a-9-8-login-page-bug-docker-latest-did-not-get-the-fix-8c626edf4532": {
   "title": "Adminer Fixed a 9.8 Login Page Bug. Docker Latest Did Not Get the Fix.",
@@ -65480,35 +64791,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/aeza__net/postgresql-connection-pooling-with-pgbouncer-37h2": {
   "title": "PostgreSQL connection pooling with PgBouncer",
@@ -65527,35 +64810,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/aiwithmohit/resume-is-not-exactly-once-make-agent-tool-calls-safe-to-run-twice-48c6": {
   "title": "Resume Is Not Exactly-Once: Make Agent Tool Calls Safe to Run Twice",
@@ -65591,35 +64846,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/affix_centersoftechserv/servicenow-cve-2026-138442-a-patch-level-check-and-log-review-for-instance-admins-5a1a": {
   "title": "ServiceNow CVE-2026-138442: A Patch-Level Check and Log Review for Instance Admins",
@@ -65637,35 +64864,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/buranhost/up-40-seconds-healthy-0-restarts-15-processes-killed-the-oom-that-docker-ps-does-not-show-3k62": {
   "title": "Up 40 seconds (healthy), 0 restarts, 15 processes killed: the OOM that docker ps does not show",
@@ -65674,35 +64873,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/ricco020/cron-and-timezones-tz-in-crontab-does-nothing-and-0230-jobs-on-dst-nights-cron-vs-systemd-3c32": {
   "title": "Cron and timezones: TZ= in crontab does nothing, and 02:30 jobs on DST nights (cron vs systemd timers)",
@@ -65738,35 +64909,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/juan_7c60262690ae7b4f7f68/aws-certified-machine-learning-engineer-associate-mla-c02-study-guide-2026-domain-weights-gee": {
   "title": "AWS Certified Machine Learning Engineer - Associate (MLA-C02) Study Guide (2026): Domain Weights, Core Traps, and Practice Questions",
@@ -65775,35 +64918,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/ccman82/gcs-decompressive-transcoding-how-one-missing-header-causes-2836x-egress-bills-and-broken-range-gkk": {
   "title": "GCS Decompressive Transcoding: How One Missing Header Causes 283.6x Egress Bills and Broken Range Requests",
@@ -65830,35 +64945,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/andy_8eb2193c535c2ea64ce8/before-switching-sandbox-providers-measure-the-idle-gap-4i4g": {
   "title": "Before switching sandbox providers, measure the idle gap",
@@ -65894,35 +64981,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/flashdatadev/fixing-video2dataset-403429-failures-bulk-internvid-howto100m-hd-vila-100m-audioset-to-21dm": {
   "title": "Fixing video2dataset 403/429 Failures: Bulk InternVid, HowTo100M, HD-VILA-100M & AudioSet to S3/GCS/R2",
@@ -65968,35 +65027,7 @@
    "devops"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@palnov.nikita/aws-ops-agent-from-alarm-to-root-cause-while-you-sleep-0c7d56210eb3": {
   "title": "AWS Ops Agent: From Alarm To Root Cause While You Sleep",
@@ -66006,35 +65037,7 @@
    "devops"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@sufian.ict07/the-20-of-aws-that-decides-the-solutions-architect-exam-cbde647b1d98": {
   "title": "The 20% of AWS That Decides the Solutions Architect Exam",
@@ -66043,35 +65046,7 @@
    "aws"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://vinayakpandey-7997.medium.com/step-up-mfa-for-sensitive-api-routes-with-cognito-api-gateway-and-a-lambda-authorizer-42bebf202d32": {
   "title": "Step-Up MFA for Sensitive API Routes with Cognito, API Gateway and a Lambda Authorizer",
@@ -66135,35 +65110,7 @@
    "azure"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@aegoognu/microsoft-azure-services-uae-1dd49b9508cc": {
   "title": "Microsoft Azure Services UAE",
@@ -66172,35 +65119,7 @@
    "azure"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@goognuseo2/microsoft-azure-consulting-services-1e82d5c93dfc": {
   "title": "Microsoft Azure Consulting Services",
@@ -66209,35 +65128,7 @@
    "azure"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@lcylcy1975/building-a-multi-agent-tower-as-a-student-what-i-learned-coordinating-ai-coding-agents-ec84141f6c43": {
   "title": "Building a Multi-Agent “Tower” as a Student: What I Learned Coordinating AI Coding Agents",
@@ -66301,35 +65192,7 @@
    "cloud-security"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://shanmugamchinnappa.medium.com/guardrails-are-a-harness-not-a-chat-filter-designing-ai-native-r-d-gates-for-brownfield-systems-29e848ee1451": {
   "title": "Guardrails Are a Harness, Not a Chat Filter: Designing AI-Native R&D Gates for Brownfield Systems",
@@ -66356,35 +65219,7 @@
    "iam"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@ravi.bhojani_11989/your-ai-agent-passed-99-of-tests-one-changed-setting-cut-it-to-48-60001d8e0ef5": {
   "title": "Your AI Agent Passed 99% of Tests. One Changed Setting Cut It to 48%.",
@@ -66412,35 +65247,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/engineering-playbook/retry-backoff-jitter-not-enough-retry-budget-21957092fb0b": {
   "title": "Exponential Backoff With Jitter Is a Senior Answer. Here Is the Staff One",
@@ -66459,35 +65266,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@seoxthetechio/aiops-isnt-a-tool-you-buy-it-s-a-4-phase-program-ff4be40111d6": {
   "title": "AIOps Isn’t a Tool You Buy, It’s a 4-Phase Program",
@@ -66505,35 +65284,7 @@
    "devops"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/the-dev-stack/building-high-performance-rest-apis-with-rust-and-axum-in-2027-f407a8acf500": {
   "title": "Building High-Performance REST APIs with Rust and Axum in 2027",
@@ -66551,35 +65302,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/devops-weekly-update/8-must-have-kubernetes-security-tools-for-2027-583f4d7688ca": {
   "title": "8 Must-Have Kubernetes Security Tools for 2027",
@@ -66589,35 +65312,7 @@
    "sre"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@arifkaguai10/installasi-dan-konfigurasi-kubernetes-single-node-di-ubuntu-afdcfce12fca": {
   "title": "Installasi dan Konfigurasi Kubernetes (Single Node) di Ubuntu",
@@ -66626,35 +65321,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@manojdec25/kubernetes-swap-turn-on-or-off-e1c28357a583": {
   "title": "Kubernetes — swap turn on or off ?",
@@ -66663,35 +65330,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@shifttotech7/what-is-devops-in-2027-it-was-declared-dead-in-2022-it-just-changed-its-job-title-5e4e14b35255": {
   "title": "What Is DevOps in 2027? It Was Declared Dead in 2022. It Just Changed Its Job Title.",
@@ -66700,35 +65339,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@ni8hin/kubernetes-services-clusterip-vs-nodeport-vs-loadbalancer-7a0ab48d6e2d": {
   "title": "Kubernetes Services: ClusterIP vs NodePort vs LoadBalancer",
@@ -66737,35 +65348,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://vinaycharlie07.medium.com/inside-the-digitalocean-outage-how-a-slow-database-query-triggered-a-retry-storm-323d45fae041": {
   "title": "Inside the DigitalOcean Outage: How a Slow Database Query Triggered a Retry Storm",
@@ -66774,35 +65357,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/devops-ai-decoded/how-to-back-up-and-restore-a-kubernetes-cluster-etcd-snapshots-and-velero-b22df0132beb": {
   "title": "How to Back Up and Restore a Kubernetes Cluster: etcd Snapshots and Velero",
@@ -66811,35 +65366,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@PanchalDhairya16/kubernetes-is-generic-but-do-you-really-understand-what-that-means-by-dhairya-panchal-3cc6b12e3aa6": {
   "title": "Kubernetes Is Generic. But Do You Really Understand What That Means? By Dhairya Panchal",
@@ -66848,35 +65375,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@sheharaanjana11/beyond-manual-deployments-terraform-and-git-fundamentals-for-infrastructure-ci-cd-5831a3ddfdb6": {
   "title": "Beyond Manual Deployments: Terraform and Git Fundamentals for Infrastructure CI/CD",
@@ -66886,35 +65385,7 @@
    "ci-cd"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@naufalhhdd/i-made-a-free-open-source-tool-that-checks-your-gmail-for-phishing-and-malware-e6e233a13568": {
   "title": "I made a free, open source tool that checks your Gmail for phishing and malware",
@@ -66932,35 +65403,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@curryshang0720/coolify-traefik-troubleshooting-client-version-1-24-fe09c063785f": {
   "title": "Coolify + Traefik Troubleshooting: “client version 1.24",
@@ -66978,35 +65421,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@curryshang0720/5-local-rag-bugs-everyone-hits-with-ollama-anythingllm-qdrant-in-docker-and-how-to-fix-them-badf6fe72b21": {
   "title": "5 Local RAG Bugs Everyone Hits With Ollama, AnythingLLM & Qdrant in Docker (And How to Fix Them)",
@@ -67015,35 +65430,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@curryshang0720/5-docker-networking-webhook-bugs-everyone-hits-self-hosting-n8n-ollama-with-exact-fixes-b2559a9a795a": {
   "title": "5 Docker Networking & Webhook Bugs Everyone Hits Self-Hosting n8n + Ollama (With Exact Fixes)",
@@ -67052,35 +65439,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@Dr_Sagar/deploying-a-food-delivery-time-predictor-with-mlflow-fastapi-and-docker-45f534cff2f3": {
   "title": "Deploying a Food Delivery Time Predictor with MLflow, FastAPI and Docker",
@@ -67089,35 +65448,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@ifandika/simple-demo-of-localstack-with-docker-compose-d42bb9ff8797": {
   "title": "Simple Demo of Localstack with Docker Compose",
@@ -67126,35 +65457,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@dilipkumargurijala18/dockerfile-instructions-explained-from-run-copy-add-env-arg-cmd-entrypoint-and-workdir-264ca3e744fd": {
   "title": "Dockerfile Instructions Explained: FROM, RUN, COPY, ADD, ENV, ARG, CMD, ENTRYPOINT, and WORKDIR",
@@ -67163,35 +65466,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://flyingbarron.medium.com/chaos-christmas-and-the-moon-9a04db953c82": {
   "title": "Chaos, Christmas, and the Moon",
@@ -67218,35 +65493,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/devopsjobupdates/pgbackrest-tutorial-postgresql-backups-wal-archiving-and-pitr-56jk": {
   "title": "pgBackRest Tutorial: PostgreSQL Backups, WAL Archiving and PITR",
@@ -67264,35 +65511,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/devopsjobupdates/kubernetes-descheduler-tutorial-rebalance-pods-without-downtime-407h": {
   "title": "Kubernetes Descheduler Tutorial: Rebalance Pods Without Downtime",
@@ -67302,35 +65521,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/devopsjobupdates/sops-tutorial-encrypt-kubernetes-secrets-for-git-with-age-900": {
   "title": "SOPS Tutorial: Encrypt Kubernetes Secrets for Git With age",
@@ -67339,35 +65530,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/luis_12/a-practical-post-quantum-readiness-checklist-omb-m-23-02-nist-fips-203204205-kcp": {
   "title": "A Practical Post-Quantum Readiness Checklist (OMB M-23-02 & NIST FIPS 203/204/205)",
@@ -67421,35 +65584,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/devopsjobupdates/victoriametrics-tutorial-prometheus-compatible-metrics-at-scale-dbg": {
   "title": "VictoriaMetrics Tutorial: Prometheus-Compatible Metrics at Scale",
@@ -67458,35 +65593,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/sukumaar/how-to-share-constant-values-in-terraform-3bek": {
   "title": "How to share constant values in Terraform?",
@@ -67495,35 +65602,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/sascha-ms/faster-cloudformation-deploys-in-dev-without-risking-production-5e2f": {
   "title": "Faster CloudFormation Deploys in Dev Without Risking Production",
@@ -67586,35 +65665,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://thenewstack.io/perplexity-agents-faster-sessions/": {
   "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
@@ -67632,35 +65683,7 @@
    "aws"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@mohitdaxini75/amazon-athena-is-now-powered-by-duckdb-what-changes-for-data-engineers-b77444c39036": {
   "title": "Amazon Athena Is Now Powered by DuckDB: What Changes for Data Engineers?",
@@ -67678,35 +65701,7 @@
    "aws"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@bhanu08502/fix-risky-aws-settings-automatically-with-cloud-custodian-lambda-and-eventbridge-fc108d29150e": {
   "title": "Fix risky AWS settings automatically with Cloud Custodian, Lambda and EventBridge",
@@ -67717,35 +65712,7 @@
    "devops"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@suhaimonline_7054/aws-for-azure-engineers-part-2-entra-id-vs-aws-iam-bb71e45272e5": {
   "title": "AWS for Azure Engineers (Part 2): Entra ID vs. AWS IAM",
@@ -67756,35 +65723,7 @@
    "devops"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@atharvarode/git-for-your-database-aurora-postgresql-branching-tested-33b3ac458c97": {
   "title": "Git for Your Database: Aurora PostgreSQL Branching, Tested",
@@ -67802,35 +65741,7 @@
    "aws"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@orrimon/hacking-an-on-call-ai-agent-with-a-fake-error-report-d04daad942f3": {
   "title": "Hacking an On-Call AI Agent with a Fake Error Report",
@@ -67895,35 +65806,7 @@
    "devsecops"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@reblinecybersec/from-manual-vapt-to-intelligent-security-automation-2ff1bf74e9e4": {
   "title": "From Manual VAPT to Intelligent Security Automation",
@@ -67995,35 +65878,7 @@
    "devops"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://ahmedagamy1.medium.com/stop-rebuilding-logging-in-every-service-use-a-sidecar-258619b2faab": {
   "title": "Stop Rebuilding Logging in Every Service. Use a Sidecar.",
@@ -68077,35 +65932,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/devops-weekly-update/7-ai-agents-that-automate-boring-devops-tasks-in-2027-e983f3a47580": {
   "title": "7 AI Agents That Automate Boring DevOps Tasks in 2027",
@@ -68115,35 +65942,7 @@
    "sre"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@yumengyang9/when-to-stop-a-kubernetes-pod-deletion-drill-53b07fc49673": {
   "title": "When to Stop a Kubernetes Pod Deletion Drill",
@@ -68153,35 +65952,7 @@
    "sre"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@wankheder5499/i-deployed-a-two-tier-app-on-amazon-eks-with-terraform-and-claude-code-a-beginners-end-to-end-bcfd2407e386": {
   "title": "I Deployed a Two-Tier App on Amazon EKS With Terraform and Claude Code: A Beginner’s End-to-End…",
@@ -68190,35 +65961,7 @@
    "terraform"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@alicecom/a-small-docker-stack-fits-in-4-gb-the-8-part-is-choosing-what-not-to-run-7d9260464fed": {
   "title": "A Small Docker Stack Fits in 4 GB. The $8 Part Is Choosing What Not to Run",
@@ -68227,35 +65970,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@aiinfrastructurelab/7-questions-i-ask-before-ai-ships-in-2027-557be6487dd2": {
   "title": "7 Questions I Ask Before AI Ships in 2027",
@@ -68273,35 +65988,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://medium.com/@techsuneel99/deployment-in-system-design-docker-kubernetes-ci-cd-blue-green-cf946004e8e8": {
   "title": "Deployment in System Design: Docker, Kubernetes, CI/CD & Blue-Green",
@@ -68310,35 +65997,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "7cffc73c6efccf78",
-   "85c98358b9d7135c",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dantorbz.medium.com/five-checks-before-you-merge-what-the-agent-wrote-4ab764bb8e3c": {
   "title": "Five Checks Before You Merge What the Agent Wrote",
@@ -68374,34 +66033,7 @@
    "Cloudflare Status"
   ],
   "cat": "status",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/": {
   "title": "Secret scanning adds Anthropic and Baseten detectors",
@@ -68410,34 +66042,7 @@
    "GitHub"
   ],
   "cat": "tools",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/hexisteme/launchd-ran-my-python-job-glob-found-nothing-and-the-exit-code-was-0-1ijb": {
   "title": "launchd Ran My Python Job, glob Found Nothing, and the Exit Code Was 0",
@@ -68456,35 +66061,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8",
-   "364d6850931bf2e0"
-  ]
+  "sent": true
  },
  "https://dev.to/ricco020/why-does-a-systemd-oneshot-run-its-cleanup-immediately-5h7n": {
   "title": "Why does a systemd oneshot run its cleanup immediately?",
@@ -68574,34 +66151,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": false,
-  "sent_to": [
-   "ac855f3e9de953cf",
-   "f6a3372154e7096e",
-   "a76684e28c6fa2eb",
-   "a01371de34a1df32",
-   "3540ad5b51cb445e",
-   "bb67d64d0c24fee9",
-   "877f8feaf09310bb",
-   "0261bf68dd8a70d6",
-   "a9d54de2cbe55f2d",
-   "4a064fb74565bef6",
-   "7cffc73c6efccf78",
-   "f22e10c02a07f355",
-   "513bfed0f2f6da8f",
-   "67a8293e59288fb4",
-   "c0faf40cafbb3578",
-   "f817916d26926a30",
-   "c9553a9a953717b4",
-   "e50895c01eed0894",
-   "85c98358b9d7135c",
-   "660c2859d1eec6b9",
-   "8ea2e7f775493638",
-   "03476a901640bc10",
-   "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
-  ]
+  "sent": true
  },
  "https://dev.to/no_by/dynamodb-streams-view-types-what-the-aws-dva-c02-exam-expects-you-to-know-21id": {
   "title": "DynamoDB Streams View Types: What the AWS DVA-C02 Exam Expects You to Know",
@@ -68636,7 +66186,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/cloudmasteritmx/la-historia-de-la-ia-en-una-mirada-de-las-reglas-al-aprendizaje-y-a-los-agentes-150l": {
@@ -68699,7 +66250,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/jhparmar/space-tpus-236b-databricks-desktop-ai-agents-live-dec-27-2026-3-am-ist-5eje": {
@@ -68764,7 +66316,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@support_90387/how-to-choose-your-first-cloud-certificate-aws-or-azure-0c80603e3d64": {
@@ -68801,7 +66354,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://awstip.com/amazon-bedrock-prompt-caching-90-cache-hits-higher-ai-bill-94a8443da5d6": {
@@ -68855,7 +66409,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@haydarcagri.akyol/how-we-ship-hpke-keys-for-mobile-tink-cloud-kms-and-secret-manager-c948a906cebb": {
@@ -68903,7 +66458,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@yemiadebayo/the-other-half-of-automated-aks-backups-cleaning-up-orphaned-pvcs-safely-baad89b070fd": {
@@ -68959,7 +66515,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@morrajuanjose/apiops-in-azure-api-management-extracting-is-easy-going-to-production-is-hard-ab967b019935": {
@@ -68995,7 +66552,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@sifatuzzahan/hackers-didnt-break-the-door-they-borrowed-your-vendor-s-key-85650ca817c3": {
@@ -69087,7 +66645,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@alicecom/a-cheap-vps-as-your-offsite-backup-target-where-restic-fits-and-where-it-doesnt-7b07eda7e4e8": {
@@ -69151,7 +66710,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/codetodeploy/node-js-graceful-shutdown-server-close-fc08f3284798": {
@@ -69226,7 +66786,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@maziz00/your-gitlab-pipeline-is-slow-check-the-runner-before-the-yaml-756355f672e5": {
@@ -69272,7 +66833,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/ibm-data-ai/littles-law-for-capacity-planning-pods-memory-and-cpu-7e293cc7d27b": {
@@ -69335,7 +66897,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@iamdaanial/seaweedfs-403-accessdenied-missing-bucket-15105228b645": {
@@ -69425,7 +66988,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/jeff_shin/2026-12-27-drupal-vulnerability-added-to-cisa-kev-and-critical-wordpress-plugin-vulnerabilities-529a": {
@@ -69560,7 +67124,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/no_by/clf-c02-billing-and-pricing-savings-plans-on-demand-and-the-aws-pricing-calculator-5jk": {
@@ -69596,7 +67161,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/no_by/aws-global-infrastructure-for-clf-c02-regions-availability-zones-and-edge-locations-5b54": {
@@ -69632,7 +67198,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/no_by/the-aws-shared-responsibility-model-clf-c02-questions-most-people-miss-3ecn": {
@@ -69668,7 +67235,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/vybase/vybase-hosting-r2-storage-serverless-functions-and-background-queues-1i27": {
@@ -69704,7 +67272,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/no_by/multi-dimensional-cloud-cost-reporting-cur-vs-cost-explorer-pbe": {
@@ -69776,7 +67345,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@nagulesh03/amazon-ecs-deployments-too-slow-how-i-cut-deploy-time-by-65-8ae35a14cf4b": {
@@ -69823,7 +67393,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@davyd.ramirez/25-ways-to-reduce-your-aws-monthly-bill-cbaa6e455a5c": {
@@ -69860,7 +67431,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@vaikuntaraojagalingi/aws-s3-explained-storage-security-versioning-and-cost-optimization-808a20a62a41": {
@@ -69897,7 +67469,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@asjn611/a-little-about-myself-ad253f964301": {
@@ -69942,7 +67515,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://ratnadeepdeyroy.medium.com/llm-gateways-the-control-plane-between-your-apps-and-every-model-bb2525689b1a": {
@@ -69987,7 +67561,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@jayeshm.2318/netflix-runs-300-ai-models-on-one-platform-heres-how-d93809699806": {
@@ -70042,7 +67617,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@zenlinker/the-ultimate-nginx-guide-architecture-reverse-proxy-load-balancing-more-1b75980a3659": {
@@ -70133,7 +67709,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/codehub_1304/auditing-a-monkeyai-onboarding-checklist-member-vs-model-grant-4blk": {
@@ -70259,7 +67836,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/phonevmhq/cloud-phone-daily-caps-and-proxy-bulk-cliffs-where-10-ips-cost-897-less-than-9-18d5": {
@@ -70304,7 +67882,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/nuvits/s3-object-storage-without-egress-nuvits-vs-aws-s3-vs-r2-vs-b2-17o3": {
@@ -70340,7 +67919,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/ahmed_eladly_37c660970148/learning-azure-from-zero-six-levels-and-one-question-to-find-yours-g28": {
@@ -70376,7 +67956,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/iictp/running-ai-on-kubernetes-whole-gpus-slow-starts-and-the-idle-cost-trap-3e0d": {
@@ -70412,7 +67993,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/james_anderson_h/5-ways-to-study-for-a-cloud-certification-without-cramming-the-week-before-58p": {
@@ -70457,7 +68039,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/certatlas/aws-saa-c03-study-roadmap-domain-weights-architecture-trade-offs-and-free-active-recall-2p14": {
@@ -70493,7 +68076,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/aanandhanbalasubramaniam06/23-microsoft-links-every-student-needs-51if": {
@@ -70539,7 +68123,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://maliwaddevops.medium.com/aws-top-20-scenario-based-interview-questions-and-answers-181-200-expert-mnc-level-03ac5fc1493c": {
@@ -70576,7 +68161,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://maliwaddevops.medium.com/aws-top-20-scenario-based-interview-questions-and-answers-161-180-expert-mnc-level-00c632f81492": {
@@ -70613,7 +68199,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://thecloudguru.medium.com/before-you-cut-your-aws-bill-by-170-a-month-check-the-2-a-m-build-2574c4cbcfd0": {
@@ -70649,7 +68236,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://maliwaddevops.medium.com/aws-top-20-scenario-based-interview-questions-and-answers-141-160-expert-mnc-level-308d20895f40": {
@@ -70686,7 +68274,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://maliwaddevops.medium.com/aws-top-20-scenario-based-interview-questions-and-answers-121-140-expert-mnc-level-a4fb874c46bb": {
@@ -70723,7 +68312,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://maliwaddevops.medium.com/aws-top-20-scenario-based-interview-questions-and-answers-101-120-expert-mnc-level-2a2adc6f3615": {
@@ -70760,7 +68350,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://maliwaddevops.medium.com/aws-top-20-scenario-based-interview-questions-and-answers-81-100-expert-mnc-level-35098fa290e0": {
@@ -70796,7 +68387,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://maliwaddevops.medium.com/aws-top-20-scenario-based-interview-questions-and-answers-61-80-advanced-mnc-level-c180c242733d": {
@@ -70832,7 +68424,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://maliwaddevops.medium.com/aws-top-20-scenario-based-interview-questions-and-answers-41-60-mnc-level-f76dd4d21b68": {
@@ -70868,7 +68461,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@waleedali.se/one-codebase-many-clients-how-i-built-a-multi-tenant-marketing-data-platform-on-google-cloud-0e8bd194431d": {
@@ -70941,7 +68535,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@ccman82/bigquery-collations-in-seoul-und-ci-filtering-used-27-7-times-the-slots-of-lower-1053aa8a8c64": {
@@ -71031,7 +68626,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@martin.linxfeld/cloud-engineering-platform-terraform-mcp-and-skills-e8cff3898429": {
@@ -71068,7 +68664,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@venkataramanaguptha/upgrading-from-net-8-to-net-10-on-azure-96fea4342f22": {
@@ -71104,7 +68701,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@hitesh88it/eight-azure-language-features-are-retiring-one-migration-pattern-covers-most-of-them-4cd312201682": {
@@ -71140,7 +68738,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@suyambulingam2025/error-9002-your-sql-server-log-is-full-read-one-column-before-you-touch-anything-dd7ab17ca43d": {
@@ -71185,7 +68784,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@subham11/your-ingress-yaml-converted-cleanly-the-404s-started-two-days-later-79b7450b307d": {
@@ -71294,7 +68894,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://maliwaddevops.medium.com/microsoft-azure-top-20-scenario-based-interview-questions-and-answers-21-40-a2191a9545c6": {
@@ -71330,7 +68931,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@moizsardar056/docker-networking-explained-bridge-host-overlay-and-secure-containers-e2b339316913": {
@@ -71367,7 +68969,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://linuxteck.medium.com/dev-tcp-bashs-secret-built-in-network-socket-62ab8171c44b": {
@@ -71440,7 +69043,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@arvindverma021/30-linux-interview-questions-production-troubleshooting-scenarios-every-devops-engineer-should-746a0e0cbb35": {
@@ -71477,7 +69081,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/golang-in-plain-english/go-docker-image-scratch-vs-distroless-vs-alpine-the-smallest-one-can-break-https-ab9281ef4e6d": {
@@ -71514,7 +69119,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://revisit-tech.medium.com/your-tls-certificate-expires-sooner-than-your-runbook-thinks-82edea6a1f8c": {
@@ -71560,7 +69166,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://revisit-tech.medium.com/your-green-vulnerability-scan-may-be-hiding-more-than-it-shows-426e67125082": {
@@ -71614,7 +69221,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://blog.stackademic.com/fixing-ollama-cuda-oom-silent-4k-context-truncation-ollama-ps-v1-kv-cache-bcc27edacc20": {
@@ -71659,7 +69267,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@codeness_dev/automate-ios-code-signing-in-ci-with-nothing-but-an-app-store-connect-api-key-94726355b479": {
@@ -71704,7 +69313,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@sre-devops-interview/paypal-sre-interview-experience-india-my-journey-as-a-fresher-44900c3e8ed8": {
@@ -71740,7 +69350,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@patrickkoss/the-app-logged-zero-errors-users-still-got-500s-00892fc7ec93": {
@@ -71793,7 +69404,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/": {
@@ -71866,7 +69478,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/ricco020/nuxt-3-when-should-you-generate-static-pages-or-run-a-node-server-2n2i": {
@@ -71965,7 +69578,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/malikjefferson261/your-cold-starts-are-costing-you-more-than-you-think-5ad9": {
@@ -72019,7 +69633,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/omayrashraf/beyond-shards-building-reliable-real-time-pipelines-with-amazon-kinesis-data-streams-queues-3f60": {
@@ -72073,7 +69688,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/gabriel_nio/aws-generative-ai-developer-professional-aip-c01-full-5-domain-breakdown-for-300-exam-prep-5dap": {
@@ -72109,7 +69725,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/gabriel_nio/rag-vs-fine-tuning-vs-prompt-engineering-on-aws-aif-c01-cost-accuracy-and-latency-trade-offs-5dm5": {
@@ -72145,7 +69762,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/hoshebartar/a-weekly-azure-cost-email-that-people-actually-read-four-rules-for-setting-one-up-by-hand-59dj": {
@@ -72181,7 +69799,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://dev.to/vikas_vicky/private-cloud-vs-public-cloud-cost-comparison-the-egress-tax-msps-miss-139g": {
@@ -72226,7 +69845,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@omayr.qureshi/beyond-shards-a-simpler-way-to-build-reliable-real-time-pipelines-with-amazon-kinesis-data-streams-f16508ef18de": {
@@ -72281,7 +69901,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://riasharma09.medium.com/can-you-solve-these-15-real-world-devops-problems-aws-kubernetes-docker-ci-cd-2ccb5a807fb0": {
@@ -72320,7 +69941,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@rmvook/cloudformation-the-right-way-an-s3-bucket-by-example-f79919b1e4b8": {
@@ -72375,7 +69997,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@vp.vinicius.pereira/the-limit-that-didnt-limit-anything-63b357713bf6": {
@@ -72420,7 +70043,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://prateeksrivastav598.medium.com/airflow-said-timeout-our-spark-executors-were-stuck-in-pending-on-gke-cf409b7b468f": {
@@ -72477,7 +70101,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@sujalsharma151/push-a-docker-image-to-azure-container-registry-861fbeb1cb0c": {
@@ -72513,7 +70138,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://maliwaddevops.medium.com/microsoft-azure-top-20-scenario-based-interview-questions-and-answers-41-60-882475a79d0a": {
@@ -72549,7 +70175,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@vivianeferrosilva/ctf-sq8-the-stream-cypher-creek-stream-works-ai-cloud-dificuldade-hard-5-flags-4df3978fe59f": {
@@ -72712,7 +70339,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/codetodeploy/why-your-python-code-works-locally-but-fails-in-production-608955eac779": {
@@ -72794,7 +70422,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "5cc4526f4df394d8"
+   "5cc4526f4df394d8",
+   "364d6850931bf2e0"
   ]
  },
  "https://medium.com/@razmik.xachikyan.00/memory-peak-says-100-of-the-limit-one-container-was-fine-another-at-79-was-about-to-die-9c80e4f426aa": {
@@ -72838,7 +70467,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/devops-weekly-update/how-to-add-ai-log-analysis-to-your-pipeline-in-5-steps-in-2027-4994d6bb2e9b": {
@@ -72881,7 +70511,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/als-ops/soc-2-evidence-for-linux-servers-what-the-auditor-asks-for-and-the-commands-that-produce-it-10n": {
@@ -72925,7 +70556,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/julian_cardozo_dev/8-repositorios-para-construir-agentes-con-claude-y-mcp-lo-que-la-lista-no-dice-1n1f": {
@@ -73025,7 +70657,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/reinaldo_freitas_2f1d4b5e/from-agent-intent-to-portable-proof-the-spu-protocol-control-loop-4d3g": {
@@ -73097,7 +70730,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/neotsangbrief/b2b-edge-and-frontend-cloud-pricing-vercel-vs-cloudflare-vs-netlify-9f9": {
@@ -73150,7 +70784,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/codelevel/aws-security-checklist-for-small-business-1hi8": {
@@ -73185,7 +70820,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/hozefam_10/telemetry-for-an-api-and-worker-on-azure-container-apps-4ob1": {
@@ -73220,7 +70856,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@paulnzube10/automating-joiner-mover-leaver-lifecycle-and-soc-2-audit-exports-in-okta-177d34a31437": {
@@ -73273,7 +70910,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@jose.l.puerta/five-security-gaps-five-approvals-hardening-a-payments-server-with-ai-agents-36609664af20": {
@@ -73328,7 +70966,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@jose.l.puerta/the-backup-job-reported-success-every-night-the-newest-backup-was-44-days-old-4ecbc4cff459": {
@@ -73373,7 +71012,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/towards-data-engineering/jwt-token-is-invalid-fixing-snowflake-foreign-connections-in-databricks-b578cebb3975": {
@@ -73419,7 +71059,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@scanachib/gestion-des-secrets-pour-les-agents-adk-bcf5a7c682da": {
@@ -73474,7 +71115,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@flosiewrites/aws-cloudtrail-investigation-using-splunk-e98657ef2834": {
@@ -73509,7 +71151,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@emelia99066/3-ai-code-review-prompts-that-catch-bugs-before-production-d59d62915d70": {
@@ -73554,7 +71197,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://blog.abant.ai/the-1-ranking-lies-too-what-leaderboardcoup-teaches-us-about-installing-third-party-skills-in-71b8ad646094": {
@@ -73599,7 +71243,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@chandradevisetti/graceful-shutdown-and-kubernetes-probes-the-deploy-is-not-done-when-the-new-pod-starts-1d12a594204a": {
@@ -73635,7 +71280,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@shinjaehyun2018/how-can-your-backups-survive-even-when-ransomware-steals-admin-credentials-67950732a983": {
@@ -73717,7 +71363,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@manohar.shetty507/deploying-openshift-virtualization-complete-installation-walkthrough-ae27239acde7": {
@@ -73761,7 +71408,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@uzmabibi424/running-ai-agents-on-kubernetes-a-production-guide-for-platform-engineers-78b80391a73f": {
@@ -73796,7 +71444,8 @@
    "03476a901640bc10",
    "fe7ae3b29e289257",
    "930b6c3a9cbe3be6",
-   "85c98358b9d7135c"
+   "85c98358b9d7135c",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@sifatuzzahan/the-login-page-was-the-exploit-no-password-needed-1e6bbff9d847": {
@@ -73849,7 +71498,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/ferrum_edge/introducing-ferrum-edge-a-rust-powered-api-gateway-ai-gateway-service-mesh-and-developer-toolkit-f6d": {
@@ -73893,7 +71543,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/vikas_vicky/private-cloud-with-zero-egress-tax-how-msps-keep-margins-on-bare-metal-2def": {
@@ -73956,7 +71607,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/sarahvarghese/github-actions-security-checklist-for-2026-pin-shas-lock-down-pullrequesttarget-use-oidc-4ek8": {
@@ -74036,7 +71688,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/no_by/azure-private-endpoint-dns-why-your-key-vault-fqdn-still-resolves-publicly-44ca": {
@@ -74071,7 +71724,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/anzerayoob/if-you-use-cloudflare-r2-presigned-uploads-with-users-on-indian-mobile-networks-check-for-silent-4ah9": {
@@ -74133,7 +71787,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/beamreachcloud/aws-price-changes-this-week-with-azure-and-google-cloud-21-december-to-27-december-2026-14-items-2gjk": {
@@ -74168,7 +71823,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/everxcloud/earn-money-renting-out-your-gpu-server-a-monthly-earnings-table-for-rtx-4090-5090-pro-6000-and-22lk": {
@@ -74212,7 +71868,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://aws.plainenglish.io/automating-regression-testing-with-claude-on-amazon-bedrock-a-practical-ci-workflow-for-aws-teams-80d1221c33c9": {
@@ -74247,7 +71904,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://aws.plainenglish.io/webhooks-straight-into-amazon-eventbridge-b5a20e98e546": {
@@ -74292,7 +71950,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://aws.plainenglish.io/every-way-to-log-in-to-aws-explained-from-root-keys-to-oidc-872976588439": {
@@ -74327,7 +71986,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://aws.plainenglish.io/aws-nat-gateway-costs-are-you-paying-450-a-month-to-reach-s3-31ccd9af4b7c": {
@@ -74362,7 +72022,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://aws.plainenglish.io/high-availability-production-web-tier-failover-f0200ed2e120": {
@@ -74407,7 +72068,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://aws.plainenglish.io/how-to-use-aws-for-free-in-2026-for-practice-projects-without-a-surprise-bill-5bf8c2cdbdaa": {
@@ -74442,7 +72104,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://aws.plainenglish.io/visualizing-amazon-eks-failure-domains-in-2-5d-with-iso-topology-e8dc975544c2": {
@@ -74488,7 +72151,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/google-cloud/google-cloud-cost-part-10-a-saving-isnt-real-until-the-bill-shows-it-ad52cfac8be0": {
@@ -74544,7 +72208,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://prajwalamte.medium.com/the-code-was-reviewed-the-release-wasnt-ed241d56badd": {
@@ -74616,7 +72281,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://agarwalvivek29.medium.com/why-we-chose-quickwit-c2b0b0e7822b": {
@@ -74751,7 +72417,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@aiinfrastructurelab/software-is-dead-2027-3f78fcf88f5d": {
@@ -74794,7 +72461,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/iinaveedahmed/postsec-what-security-looks-like-when-attackers-stop-getting-tired-2a1i": {
@@ -74847,7 +72515,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/campsite_studios/self-hosting-n8n-on-a-us6-vps-with-docker-compose-caddy-https-and-automated-postgres-backups-1k2d": {
@@ -74882,7 +72551,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/audrey_xu/software-supply-chain-security-for-nodejs-generate-an-sbom-gate-ci-on-npm-audit-block-tampered-1f4h": {
@@ -74944,7 +72614,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/samuelmbabhazi/docker-kept-the-volume-the-next-container-started-empty-2dn": {
@@ -74979,7 +72650,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/samuelmbabhazi/the-heartbeat-was-15010-seconds-old-my-app-moved-to-the-wrong-server-126j": {
@@ -75059,7 +72731,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/sascha-ms/escaping-the-cdk-deadly-embrace-with-weak-stack-references-3abe": {
@@ -75121,7 +72794,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/zoomapps/estimating-gpu-server-cost-before-you-buy-a-simple-calculator-model-5ai7": {
@@ -75194,7 +72868,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@matteosabaudo/how-shopify-set-out-to-capture-every-change-from-100-mysql-shards-5dde8c9af116": {
@@ -75249,7 +72924,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@biagolini/rag-hybrid-search-on-aws-text-based-keyword-search-with-bedrock-and-opensearch-serverless-b6fb54023006": {
@@ -75284,7 +72960,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://awstip.com/claude-opus-5-6-on-bedrock-the-upgrade-checklist-before-you-switch-a-regulated-workload-f5ca006baaf6": {
@@ -75346,7 +73023,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@sercanbilgic/is-this-video-worth-45-minutes-i-built-an-ai-summarizer-on-google-cloud-to-find-out-fc31bf8d0614": {
@@ -75430,7 +73108,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@sheshanhebron61/before-you-hit-enter-in-azure-cloud-shell-two-checks-every-cloud-learner-must-make-23ddcf14045b": {
@@ -75465,7 +73144,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@grrassolutions815/how-do-cloud-courses-online-help-working-professionals-learn-at-their-own-pace-c0f1d23470e1": {
@@ -75509,7 +73189,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@mohit.net2secure/cloud-security-in-india-protecting-business-data-in-the-digital-era-e210472382fc": {
@@ -75580,7 +73261,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@alphaitms007/enterprise-ai-is-outpacing-cloud-security-4-infrastructure-gaps-to-close-before-2027-0e27eaa8b2fc": {
@@ -75642,7 +73324,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@media_37906/what-are-the-benefits-of-devsecops-for-modern-software-teams-ff25d8f64752": {
@@ -75678,7 +73361,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@andrii.khomenko_35129/the-dependency-you-never-installed-4a1ae351dda1": {
@@ -75731,7 +73415,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@lenaester/before-an-ai-agent-pentests-your-systems-ask-what-it-is-allowed-to-do-c25e91801c60": {
@@ -75811,7 +73496,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@haske2803/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-c165e2e04e4a": {
@@ -75909,7 +73595,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@Dr_Sagar/kubernetes-for-beginners-part-2-train-and-serve-an-ml-model-the-mlops-way-3868abfe8cc7": {
@@ -75945,7 +73632,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@sgogate/why-enterprises-running-vmware-cloud-foundation-should-reconsider-their-kubernetes-strategy-f864d6cbc8cb": {
@@ -75980,7 +73668,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@imranfosec/upgrades-whats-new-in-kubernetes-1-38-dbabf5782c54": {
@@ -76015,7 +73704,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@sandeep.bogaram/prompting-is-declarative-programming-and-english-is-the-new-language-be16bfe8099a": {
@@ -76059,7 +73749,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@Quadrasystems./how-to-use-terraform-for-effective-gcp-resource-management-8389e1848046": {
@@ -76094,7 +73785,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@martin.linxfeld/terraform-module-library-courses-landing-zones-and-ai-72b91a371459": {
@@ -76129,7 +73821,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@pranavmetil/are-my-alerts-too-tight-worse-they-were-wrong-in-both-directions-33bb3c79801c": {
@@ -76173,7 +73866,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@hamida1.trimeche/auto-deploy-a-nestjs-api-to-your-own-vm-with-github-actions-and-docker-84c3aa732773": {
@@ -76208,7 +73902,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@atalaykeskin-gyro/container-health-checks-and-auto-restart-keeping-services-alive-9ce27efdee99": {
@@ -76252,7 +73947,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/@sushanttwayana1/how-i-deployed-my-first-rag-app-on-my-own-aws-server-c0782dfef6d4": {
@@ -76287,7 +73983,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/devops-simplified/docker-cmd-vs-entrypoint-pick-the-wrong-form-and-your-app-may-never-see-sigterm-88505b0bd533": {
@@ -76322,7 +74019,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://levelup.gitconnected.com/sign-verify-container-images-cosign-keyless-73394cb30c1c": {
@@ -76366,7 +74064,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://fenaravindhan.medium.com/a-one-character-gitignore-bug-ci-couldnt-build-what-ran-fine-locally-and-on-stage-29d5ef6c7c98": {
@@ -76410,7 +74109,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://medium.com/engineering-playbook/production-debugging-interview-senior-engineer-9b23b65eb0b2": {
@@ -76471,7 +74171,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://www.cloudflarestatus.com/incidents/r7294z9nt765": {
@@ -76505,7 +74206,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://www.cloudflarestatus.com/incidents/kxgowb1vekx6": {
@@ -76539,7 +74241,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://www.cloudflarestatus.com/incidents/03zacwwtenm2": {
@@ -76573,7 +74276,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://www.cloudflarestatus.com/incidents/4m4ump8uy66q": {
@@ -76607,7 +74311,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/": {
@@ -76641,7 +74346,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/": {
@@ -76675,7 +74381,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/": {
@@ -76709,7 +74416,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://azure.microsoft.com/updates?id=583246": {
@@ -76743,7 +74451,8 @@
    "8ea2e7f775493638",
    "03476a901640bc10",
    "fe7ae3b29e289257",
-   "930b6c3a9cbe3be6"
+   "930b6c3a9cbe3be6",
+   "5cc4526f4df394d8"
   ]
  },
  "https://dev.to/libme/your-s3-bill-is-mostly-egress-when-r2-or-backblaze-b2-is-worth-the-migration-d0l": {
@@ -80815,8 +78524,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/alexanderconstanza/engineering-fault-tolerant-external-api-integrations-watchdogs-lease-coordination-idempotency-16ek": {
   "title": "Engineering Fault-Tolerant External API Integrations: Watchdogs, Lease Coordination & Idempotency",
@@ -80825,8 +78533,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/sascha-ms/moving-lambda-to-graviton-without-guesswork-an-arm64-playbook-4811": {
   "title": "Moving Lambda to Graviton without guesswork: an arm64 playbook",
@@ -80835,8 +78542,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/rambozambo/your-agents-audit-trail-is-lying-to-you-and-how-to-check-452l": {
   "title": "Your Agent's Audit Trail Is Lying to You (and How to Check)",
@@ -80845,8 +78551,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/affix_centersoftechserv/papercut-ngmf-under-active-attack-a-version-check-and-compromise-review-runbook-35fd": {
   "title": "PaperCut NG/MF Under Active Attack: A Version Check and Compromise Review Runbook",
@@ -80855,8 +78560,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/pavoracloud/post-quantum-cryptography-on-aws-a-services-and-sdk-checklist-2ne2": {
   "title": "Post-Quantum Cryptography on AWS: A Services and SDK Checklist",
@@ -80900,8 +78604,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/naveenmalothu/time-to-declaude-getting-hands-on-with-the-new-open-source-claude-style-llm-3a4a": {
   "title": "Time to DeClaude: Getting Hands‑On with the New Open‑Source Claude‑Style LLM",
@@ -80910,8 +78613,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/siv_mak/self-hosting-litellm-proxy-with-docker-compose-on-a-350mo-european-nvme-vps-d99": {
   "title": "Self-Hosting LiteLLM Proxy with Docker Compose on a $3.50/mo European NVMe VPS",
@@ -80990,8 +78692,7 @@
    "dev.to devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/syncforgecloud/confluence-cloud-250gb-storage-limit-how-to-audit-stale-attachments-before-paying-20000-for-206o": {
   "title": "Confluence Cloud 250GB Storage Limit: How to Audit Stale Attachments Before Paying $20,000 for Enterprise",
@@ -81000,8 +78701,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/samtech_47/how-to-choose-the-best-it-support-company-in-dubai-for-your-business-4gfc": {
   "title": "How to Choose the Best IT Support Company in Dubai for Your Business",
@@ -81010,8 +78710,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/sunaldatanet1998/commvault-partner-in-india-what-happens-when-your-business-data-becomes-unavailable-4a4n": {
   "title": "Commvault Partner in India: What Happens When Your Business Data Becomes Unavailable?",
@@ -81020,8 +78719,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/tym83/upgrading-a-cloud-platform-and-all-its-applications-with-one-command-a-practical-guide-to-1mbf": {
   "title": "Upgrading a cloud platform and all its applications with one command: a practical guide to Cozystack upgrades",
@@ -81030,8 +78728,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/gde/from-aws-to-google-cloud-how-mcp-and-agentic-ai-can-transform-cloud-migration-4mjc": {
   "title": "From AWS to Google Cloud: How MCP and Agentic AI Can Transform Cloud Migration",
@@ -81180,8 +78877,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/mohit_net2secure/best-vps-hosting-in-india-bj5": {
   "title": "Best VPS Hosting In India",
@@ -81190,8 +78886,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dev.to/noor_ul_ain/managing-windows-server-storage-with-amazon-ec2-and-ebs-volumes-226h": {
   "title": "Managing Windows Server Storage with Amazon EC2 and EBS Volumes",
@@ -81200,8 +78895,7 @@
    "dev.to cloud"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://awstip.com/build-a-chatgpt-powered-ai-tool-using-aws-sagemaker-a9691870524e": {
   "title": "Build a ChatGPT-Powered AI tool using AWS Sagemaker",
@@ -81246,8 +78940,7 @@
    "aws"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@jenniferlucyyy17/powering-the-future-the-technology-behind-the-digital-world-b67e1d11a321": {
   "title": "Powering the Future: The Technology Behind the Digital World",
@@ -81258,8 +78951,7 @@
    "cloud-security"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@osenat.alonge/building-a-secure-multi-vpc-aws-infrastructure-for-an-online-learning-platform-with-terraform-06a059bfe7aa": {
   "title": "Building a Secure Multi-VPC AWS Infrastructure for an Online Learning Platform — with Terraform",
@@ -81375,8 +79067,7 @@
    "aws"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@Quadrasystems./maximizing-cost-savings-with-aws-server-migration-service-8ee59f6cd66b": {
   "title": "Maximizing cost savings with AWS Server Migration Service",
@@ -81420,8 +79111,7 @@
    "aws"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@ccman82/bigquery-bitmasks-in-seoul-storing-user-activity-with-bit-or-and-bit-count-78eb7211ed29": {
   "title": "BigQuery Bitmasks in Seoul: Storing User Activity with BIT_OR and BIT_COUNT",
@@ -81430,8 +79120,7 @@
    "google-cloud-platform"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@ccman82/bigquery-dynamic-sql-stopping-sql-injection-with-using-safe-cast-exception-handlers-5bf771bd1dcf": {
   "title": "BigQuery Dynamic SQL: Stopping SQL Injection With USING, SAFE_CAST & EXCEPTION Handlers",
@@ -81440,8 +79129,7 @@
    "google-cloud-platform"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@ccman82/bigquery-time-zones-and-daylight-saving-in-seoul-daily-reports-partition-pruning-and-repeated-7e85af9379fc": {
   "title": "BigQuery Time Zones and Daylight Saving in Seoul: Daily Reports, Partition Pruning, and Repeated…",
@@ -81450,8 +79138,7 @@
    "google-cloud-platform"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@ccman82/gcs-resumable-uploads-http-308-offset-probes-the-surprising-http-503-gap-error-fa7694b41bf8": {
   "title": "GCS Resumable Uploads: HTTP 308 Offset Probes & The Surprising HTTP 503 Gap Error",
@@ -81460,8 +79147,7 @@
    "google-cloud-platform"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/google-cloud/google-cloud-cost-part-11-put-carbon-next-to-cost-79d5f1c15c3a": {
   "title": "Google Cloud Cost, Part 11: Put Carbon Next to Cost",
@@ -81470,8 +79156,7 @@
    "google-cloud-platform"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@best.digital.online.courses/cloud-computing-courses-in-bangalore-a-career-guide-b43ad8cdd5f6": {
   "title": "Cloud Computing Courses in Bangalore: A Career Guide",
@@ -81480,8 +79165,7 @@
    "google-cloud-platform"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://eng-zakaria.medium.com/gcp-aws-azure-huawei-what-multi-cloud-means-day-to-day-e6ed3a17e0d6": {
   "title": "GCP, AWS, Azure, Huawei: what multi-cloud means day to day",
@@ -81525,8 +79209,7 @@
    "azure"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@paulnzube10/auditing-shadow-it-oauth-apps-and-unused-saas-licenses-in-microsoft-entra-id-7a53e534b55d": {
   "title": "Auditing Shadow IT OAuth Apps and Unused SaaS Licenses in Microsoft Entra ID",
@@ -81535,8 +79218,7 @@
    "azure"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@kaverigojre/ci-cd-is-not-enough-the-evolution-from-devops-to-platform-engineering-8d4191ded040": {
   "title": "CI/CD Is Not Enough: The Evolution from DevOps to Platform Engineering",
@@ -81615,8 +79297,7 @@
    "cloud-security"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@abhay.saini_90241/how-i-built-an-ai-powered-content-security-gate-on-aws-using-amazon-bedrock-and-rekognition-cc9ad49d8f9a": {
   "title": "How I Built an AI-Powered Content Security Gate on AWS Using Amazon Bedrock and Rekognition",
@@ -81695,8 +79376,7 @@
    "cloud-security"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@vwoods227/five-security-gaps-five-approved-changes-zero-outages-hardening-a-payments-platform-with-ai-8fc88d765b5e": {
   "title": "Five security gaps, five approved changes, zero outages: hardening a payments platform with AI…",
@@ -81706,8 +79386,7 @@
    "sre"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@intercertinc/fedramp-20x-understanding-the-new-certification-approach-for-cloud-providers-78dcd961d5fb": {
   "title": "FedRAMP 20x: Understanding the New Certification Approach for Cloud Providers",
@@ -81716,8 +79395,7 @@
    "cloud-security"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@hermannpoilpre/from-pull-request-to-cluster-a-locally-verifiable-supply-chain-security-blueprint-8046b5d5d393": {
   "title": "From Pull Request to Cluster: A Locally Verifiable Supply-Chain Security Blueprint",
@@ -81727,8 +79405,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://dkwebsolutions.medium.com/adalflow-was-backdoored-on-pypi-what-a-stealer-that-survives-uninstall-means-for-developers-d01a42f1cabb": {
   "title": "AdalFlow Was Backdoored on PyPI: What a Stealer That Survives Uninstall Means for Developers",
@@ -81737,8 +79414,7 @@
    "devsecops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@tomersein/8-ways-a-security-check-in-your-ci-quietly-stops-failing-and-how-zanadir-catches-them-137134bae021": {
   "title": "8 ways a security check in your CI quietly stops failing (and how zanadir catches them)",
@@ -81747,8 +79423,7 @@
    "devsecops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://vistainfosec2020.medium.com/cra-sbom-in-ci-bsi-tr-03183-2-cyclonedx-as-audit-evidence-7079181303b6": {
   "title": "CRA SBOM in CI: BSI TR-03183–2 CycloneDX as Audit Evidence.",
@@ -81757,8 +79432,7 @@
    "devsecops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@ananya.verma9815/authenticity-in-everyday-life-are-you-being-yourself-020ac95a2847": {
   "title": "Authenticity in Everyday Life: Are You Being Yourself?",
@@ -81767,14 +79441,15 @@
    "iam"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/devops-weekly-update/terraform-state-lock-error-unlock-it-safely-in-2027-d48f5e49f3a7": {
   "title": "Terraform State Lock Error? Unlock It Safely in 2027",
   "date": "2026-12-29T11:53:33+00:00",
   "tags": [
-   "devops"
+   "devops",
+   "terraform",
+   "sre"
   ],
   "cat": "community",
   "sent": false,
@@ -81848,8 +79523,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/engineering-playbook/safe-rollout-canary-interview-question-ecfc6bec50e0": {
   "title": "“How Would You Roll This Out Safely?” The Follow-Up That Quietly Decides Senior Design Rounds",
@@ -81858,8 +79532,7 @@
    "devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/engineering-playbook/linux-troubleshooting-interview-server-slow-e06459b44ad7": {
   "title": "“This Server Is Slow. You Have a Shell.” The Linux Troubleshooting Round Rewards a Checklist",
@@ -81868,8 +79541,7 @@
    "devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/engineering-playbook/tell-me-about-an-outage-you-caused-interview-e80a6b364e85": {
   "title": "“Tell Me About an Outage You Caused.” The Answer That Sinks Senior Candidates Is the Safe One.",
@@ -81878,8 +79550,7 @@
    "devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@paul.wagner795/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-0059d1757004": {
   "title": "Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes",
@@ -81888,8 +79559,7 @@
    "devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@noah.becker593/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-aff1431f772f": {
   "title": "Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes",
@@ -81898,8 +79568,7 @@
    "devops"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@zakirdev90/module-5-kubernetes-aaebeb3dc241": {
   "title": "Module-5 Kubernetes",
@@ -82013,8 +79682,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@areebahmeddd/good-fences-make-good-agents-c1a574f2b8dd": {
   "title": "Good Fences Make Good Agents",
@@ -82024,8 +79692,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://alexandrev.medium.com/after-nginx-ingress-controller-alternatives-and-migration-guide-6e48a723d5d8": {
   "title": "After NGINX Ingress Controller: Alternatives and Migration Guide",
@@ -82035,8 +79702,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@manojdec25/kubernetes-cgroup-v1-to-v2-smarter-resource-isolation-on-worker-nodes-f8a7dbe7325d": {
   "title": "Kubernetes cgroup v1 to v2 — Smarter Resource Isolation on Worker Nodes",
@@ -82080,8 +79746,7 @@
    "kubernetes"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://aws.plainenglish.io/im-a-devops-engineer-here-s-why-i-m-eyeing-platform-engineering-for-2027-6aae06a801f7": {
   "title": "I’m a DevOps Engineer. Here’s Why I’m Eyeing Platform Engineering for 2027.",
@@ -82195,8 +79860,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/devops-weekly-update/ollama-connection-refused-fix-the-local-api-in-2027-78df5a563f63": {
   "title": "Ollama Connection Refused? Fix the Local API in 2027",
@@ -82205,8 +79869,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/u11d-tech-blog/apple-container-vs-docker-understanding-the-trade-offs-for-macos-developers-3545d3129dd4": {
   "title": "Apple Container vs. Docker: Understanding the Trade-offs for macOS Developers",
@@ -82321,8 +79984,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@jessica-stha/falco-docker-runtime-threat-detection-9dc8beb2eb45": {
   "title": "Falco: Docker Runtime Threat Detection",
@@ -82366,8 +80028,7 @@
    "docker"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@nasirhayat.dev/jenkins-shared-library-reusable-pipeline-steps-6040e5a9373f": {
   "title": "Jenkins Shared Library, Reusable Pipeline Steps",
@@ -82376,8 +80037,7 @@
    "ci-cd"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@sandeep.bogaram/a-timeout-is-a-question-not-a-failure-b8b57fe1b9f1": {
   "title": "A Timeout Is a Question, Not a Failure",
@@ -82386,8 +80046,7 @@
    "sre"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://gartdevops.medium.com/one-bad-deploy-every-customer-how-id-ship-safely-in-multi-tenant-saas-ff95c7a02143": {
   "title": "One Bad Deploy, Every Customer: How I’d Ship Safely in Multi-Tenant SaaS",
@@ -82396,8 +80055,7 @@
    "sre"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/my-lifes-mirrow/how-to-run-a-heavy-linux-job-without-freezing-everything-else-2ba49077fe9d": {
   "title": "How to Run a Heavy Linux Job Without Freezing Everything Else",
@@ -82406,8 +80064,7 @@
    "sre"
   ],
   "cat": "community",
-  "sent": true,
-  "sent_to": []
+  "sent": true
  },
  "https://medium.com/@pcb.circuitbridge/postmortem-action-items-need-automated-tests-82b967ae613c": {
   "title": "Postmortem Action Items Need Automated Tests",
@@ -82416,7 +80073,1727 @@
    "sre"
   ],
   "cat": "community",
+  "sent": true
+ },
+ "https://cloud.ibm.com/status?query=Worker+node+fix+packs+are+available+for+IBM+Cloud+Kubernetes+Service&selected=release-notes": {
+  "title": "Worker node fix packs are available for IBM Cloud Kubernetes Service",
+  "date": "2026-11-30T00:00:00+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "status",
   "sent": true,
   "sent_to": []
+ },
+ "https://cloud.ibm.com/status?query=Addon+ACM+version+code2160code+is+available&selected=release-notes": {
+  "title": "Addon ACM version code2160code is available",
+  "date": "2026-12-28T00:00:00+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "status",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://cloud.ibm.com/status?query=Istio+cluster+addon+patch+updates&selected=release-notes": {
+  "title": "Istio cluster addon patch updates",
+  "date": "2026-12-11T00:00:00+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "status",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://cloud.ibm.com/status?query=A+patch+is+available+for+ACM+versions+code216code+and+code217code&selected=release-notes": {
+  "title": "A patch is available for ACM versions code216code and code217code",
+  "date": "2026-12-28T00:00:00+00:00",
+  "tags": [
+   "IBM Cloud Status"
+  ],
+  "cat": "status",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://www.cloudflarestatus.com/incidents/h5bbyki98fpt": {
+  "title": "Maintenance: SEA (Seattle) on 2026-12-31",
+  "date": "2026-12-29T19:28:29.988172+00:00",
+  "tags": [
+   "Cloudflare Status"
+  ],
+  "cat": "status",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://www.cloudflarestatus.com/incidents/732ayrtvyk6x": {
+  "title": "Maintenance: LAX (Los Angeles) on 2026-12-31",
+  "date": "2026-12-29T19:28:29.988186+00:00",
+  "tags": [
+   "Cloudflare Status"
+  ],
+  "cat": "status",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://www.cloudflarestatus.com/incidents/d0lxav9ybk6f": {
+  "title": "Maintenance: DFW (Dallas) on 2026-12-30",
+  "date": "2026-12-29T19:28:29.988200+00:00",
+  "tags": [
+   "Cloudflare Status"
+  ],
+  "cat": "status",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://www.cloudflarestatus.com/incidents/irzwz0qki7bt": {
+  "title": "Maintenance: MIA (Miami) on 2026-12-30",
+  "date": "2026-12-29T19:28:29.988212+00:00",
+  "tags": [
+   "Cloudflare Status"
+  ],
+  "cat": "status",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://dev.to/dave_pavlov/the-architecture-of-a-company-run-with-ai-agents-1pfi": {
+  "title": "The architecture of a company run with AI agents",
+  "date": "2026-12-29T19:28:42+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/robinzzz/promote-model-grants-to-a-group-check-coverage-before-you-drop-member-ids-5hbi": {
+  "title": "Promote Model Grants to a Group: Check Coverage Before You Drop Member IDs",
+  "date": "2026-12-29T19:24:51+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/syncforgecloud/sap-pipo-2027-sunset-tooling-breakdown-sap-migration-assessment-vs-figaf-vs-int4-vs-atlassian-68e": {
+  "title": "SAP PI/PO 2027 Sunset Tooling Breakdown: SAP Migration Assessment vs Figaf vs Int4 vs Atlassian Forge",
+  "date": "2026-12-29T19:21:27+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/potluck/open-source-coding-agent-clis-for-non-interactive-ci-on-your-own-machine-2026-openhands-vs-2d70": {
+  "title": "Open Source Coding Agent CLIs for Non-Interactive CI on Your Own Machine (2026): OpenHands vs OpenCode vs goose",
+  "date": "2026-12-29T19:16:31+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/loopguard/ai-agent-cost-calculator-waste-audit-in-30-seconds-5dab": {
+  "title": "AI agent cost calculator: waste audit in 30 seconds",
+  "date": "2026-12-29T19:02:46+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/echakiri/redis-misconf-rdb-snapshot-error-three-options-to-restore-disk-persistence-5dem": {
+  "title": "Redis MISCONF RDB Snapshot Error: three options to restore disk persistence",
+  "date": "2026-12-29T19:00:03+00:00",
+  "tags": [
+   "dev.to devops",
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/brigadirfound/ping-says-alive-users-say-dead-catching-silent-udpquic-drops-and-mtu-blackholes-in-one-2fj2": {
+  "title": "Ping Says Alive, Users Say Dead: Catching Silent UDP/QUIC Drops and MTU Blackholes in One Zero-Dependency Python Command",
+  "date": "2026-12-29T18:58:39+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/socfield_company/soc-wazuh-vs-automated-pentesting-continuous-blue-team-defense-vs-external-red-team-validation-5168": {
+  "title": "SOC & Wazuh vs. Automated Pentesting: Continuous Blue-Team Defense vs. External Red-Team Validation",
+  "date": "2026-12-29T18:54:05+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/szymon_kaczorowski/hunting-during-change-freeze-what-to-audit-while-production-is-locked-3bb7": {
+  "title": "Hunting During Change Freeze: What to Audit While Production Is Locked",
+  "date": "2026-12-29T18:50:39+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/bard/backpressure-not-umbrellas-engineering-boundaries-against-organizational-chaos-4d30": {
+  "title": "Backpressure, Not Umbrellas: Engineering Boundaries Against Organizational Chaos",
+  "date": "2026-12-29T18:44:12+00:00",
+  "tags": [
+   "dev.to devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/ange-trecy/i-thought-i-understood-scaling-three-times-2d65": {
+  "title": "I Thought I Understood Scaling. Three Times.",
+  "date": "2026-12-29T19:18:06+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/softochain/what-we-build-at-softochain-ai-software-and-the-infrastructure-under-it-40he": {
+  "title": "What we build at SoftoChain: AI, software and the infrastructure under it",
+  "date": "2026-12-29T19:15:31+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/gadohost/zero-downtime-nextjs-15-production-architecture-atomic-builds-http2-edge-managed-databases-39ja": {
+  "title": "Zero-Downtime Next.js 15 Production Architecture: Atomic Builds, HTTP/2 Edge & Managed Databases",
+  "date": "2026-12-29T18:21:28+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/wsvolidyrgxz/building-a-direct-app-store-on-cloudflare-pages-workers-with-nowpayments-ipn-2cgc": {
+  "title": "Building a Direct App Store on Cloudflare Pages + Workers with NOWPayments IPN",
+  "date": "2026-12-29T18:10:26+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/codelevel/papercut-2608-patch-fixes-seven-ng-and-mf-vulnerabilities-5ef2": {
+  "title": "PaperCut 26.0.8 patch fixes seven NG and MF vulnerabilities",
+  "date": "2026-12-29T17:33:53+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/anilkumawat/aws-cloud-computing-explained-simply-build-scale-and-deploy-like-a-pro-developer-3jkg": {
+  "title": "AWS Cloud Computing Explained Simply: Build, Scale, and Deploy Like a Pro Developer",
+  "date": "2026-12-29T17:23:24+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://dev.to/controlplanelab/finops-as-code-how-to-block-14k-cloud-bill-spikes-before-merge-38hb": {
+  "title": "FinOps as Code: How to Block $14K Cloud Bill Spikes Before Merge",
+  "date": "2026-12-29T17:18:34+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://dev.to/devopsjobupdates/goldilocks-tutorial-right-size-kubernetes-requests-with-vpa-4i39": {
+  "title": "Goldilocks Tutorial: Right-Size Kubernetes Requests With VPA",
+  "date": "2026-12-29T17:05:57+00:00",
+  "tags": [
+   "dev.to cloud"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://thenewstack.io/diy-ai-sre-limits/": {
+  "title": "Should you still roll your own AI SRE?",
+  "date": "2026-12-29T17:28:17+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://thenewstack.io/opencode-code-mode-api/": {
+  "title": "OpenCode 2.7 changes what AI agents can do even when shell access is blocked",
+  "date": "2026-12-29T17:26:10+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://thenewstack.io/claude-opus-vs-fable/": {
+  "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
+  "date": "2026-12-29T16:30:00+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://thenewstack.io/opencode-blood-web-framework/": {
+  "title": "Meet Blood, the new programming language from the company behind OpenCode",
+  "date": "2026-12-29T16:00:00+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://thenewstack.io/future-ide-coding-agents/": {
+  "title": "What comes after the IDE?",
+  "date": "2026-12-29T15:30:00+00:00",
+  "tags": [
+   "The New Stack"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://fenaravindhan.medium.com/letting-an-ai-assistants-mcp-connector-into-a-self-hosted-bi-tool-behind-alb-single-sign-on-bdb75f547802": {
+  "title": "Letting an AI assistant’s MCP connector into a self-hosted BI tool behind ALB single sign-on",
+  "date": "2026-12-29T19:13:03+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@uzmabibi424/elasticache-failed-over-in-30-seconds-your-app-stayed-broken-for-20-minutes-821f286d96b0": {
+  "title": "ElastiCache Failed Over in 30 Seconds. Your App Stayed Broken for 20 Minutes.",
+  "date": "2026-12-29T18:57:49+00:00",
+  "tags": [
+   "aws",
+   "kubernetes"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/engineering-playbook/aws-interview-questions-backend-engineers-9ce62aa07d88": {
+  "title": "40 AWS Interview Questions for Backend Engineers Where Little’s Law Beats the Console",
+  "date": "2026-12-29T18:57:07+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/engineering-playbook/amazon-system-design-interview-questions-9d4acbef9ace": {
+  "title": "30 Amazon System Design Interview Questions Where a Retry Storm Beats Your Architecture",
+  "date": "2026-12-29T18:32:43+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://pv-srinivas.medium.com/aws-iam-least-privilege-explained-with-a-real-policy-walkthrough-6ef44e50c2a6": {
+  "title": "AWS IAM Least Privilege, Explained With a Real Policy Walkthrough",
+  "date": "2026-12-29T18:21:40+00:00",
+  "tags": [
+   "aws",
+   "cloud-security",
+   "iam",
+   "devops"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://sathira98.medium.com/how-rockstar-survived-the-gta-6-download-apocalypse-6c7ebc961cd0": {
+  "title": "How Rockstar Survived the GTA 6 Download Apocalypse",
+  "date": "2026-12-29T18:12:08+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@naraharihegde73/from-models-to-systems-designing-an-enterprise-ai-platform-on-aws-f874bdfab556": {
+  "title": "From Models to Systems: Designing an Enterprise AI Platform on AWS",
+  "date": "2026-12-29T17:18:34+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://thesayfulla.medium.com/aws-s3-cors-75b321f5d782": {
+  "title": "AWS S3 CORS",
+  "date": "2026-12-29T17:16:52+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/engineering-playbook/cloud-cost-engineering-finops-interview-questions-1c9a5c82f4e2": {
+  "title": "30 Cloud Cost Engineering Interview Questions for Engineers Who Never Look at the Bill",
+  "date": "2026-12-29T17:09:59+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://anshuljagota.medium.com/zero-downtime-deployments-on-aws-f85984203546": {
+  "title": "Zero-Downtime Deployments on AWS",
+  "date": "2026-12-29T17:09:31+00:00",
+  "tags": [
+   "aws"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://maliwaddevops.medium.com/gcp-top-20-scenario-based-interview-questions-answers-181-200-5c7f9ad1b884": {
+  "title": "GCP — Top 20 Scenario-Based Interview Questions & Answers (181–200)",
+  "date": "2026-12-29T14:37:09+00:00",
+  "tags": [
+   "gcp"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://maliwaddevops.medium.com/gcp-top-20-scenario-based-interview-questions-answers-161-180-ec0c9b392e33": {
+  "title": "GCP — Top 20 Scenario-Based Interview Questions & Answers (161–180)",
+  "date": "2026-12-29T14:17:09+00:00",
+  "tags": [
+   "gcp"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/google-cloud/beyond-naive-vector-search-hybrid-retrieval-for-daily-updated-catalogs-on-bigquery-6cf52b4b273c": {
+  "title": "Beyond Naive Vector Search: Hybrid Retrieval for Daily-Updated Catalogs on BigQuery",
+  "date": "2026-12-29T18:56:36+00:00",
+  "tags": [
+   "google-cloud-platform"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@okanyenigun/google-cloud-logging-from-debugging-to-production-observability-b537e68d6c2a": {
+  "title": "Google Cloud Logging: From Debugging to Production Observability",
+  "date": "2026-12-29T17:53:14+00:00",
+  "tags": [
+   "google-cloud-platform"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@durgeshkadwe/building-a-centralized-apache-airflow-3-platform-6a39f57bd782": {
+  "title": "Building a centralized Apache Airflow 3 platform",
+  "date": "2026-12-29T16:30:49+00:00",
+  "tags": [
+   "google-cloud-platform"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://divparkhe.medium.com/cloud-identity-vs-workload-identity-federation-vs-workforce-identity-federation-cfec67510547": {
+  "title": "Cloud Identity vs. Workload Identity Federation vs. Workforce Identity Federation",
+  "date": "2026-12-29T14:45:43+00:00",
+  "tags": [
+   "google-cloud-platform"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@indu21101/a-year-of-learning-and-growing-2026-04c9e015a650": {
+  "title": "A year of learning and growing 2026",
+  "date": "2026-12-29T14:03:21+00:00",
+  "tags": [
+   "google-cloud-platform"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://izourne.medium.com/choosing-the-stack-for-a-healthcare-saas-what-survived-what-broke-and-what-id-change-f0b219c1fd8b": {
+  "title": "Choosing the Stack for a Healthcare SaaS: What Survived, What Broke, and What I’d Change",
+  "date": "2026-12-29T13:01:04+00:00",
+  "tags": [
+   "google-cloud-platform"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@alwinbenito17/best-cloud-managed-services-provider-in-india-408a4390f6dc": {
+  "title": "Best Cloud Managed Services Provider in India",
+  "date": "2026-12-29T12:13:48+00:00",
+  "tags": [
+   "google-cloud-platform",
+   "cloud-security"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@ccman82/bigquery-merge-duplicate-key-http-400-aborts-the-99-delta-wipe-footgun-34d3b13b74ba": {
+  "title": "BigQuery MERGE: Duplicate-Key HTTP 400 Aborts & The 99% Delta-Wipe Footgun",
+  "date": "2026-12-29T12:04:09+00:00",
+  "tags": [
+   "google-cloud-platform"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@hamida1.trimeche/who-can-reach-your-grafana-login-page-e886208f9b1a": {
+  "title": "Who can reach your Grafana login page?",
+  "date": "2026-12-29T18:33:41+00:00",
+  "tags": [
+   "azure",
+   "devops",
+   "kubernetes"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@farzeeenimran/how-to-apply-guardrails-to-foundry-llms-a-practical-guide-to-azure-ai-gateway-26f2b046dbcf": {
+  "title": "How to Apply Guardrails to Foundry LLMs: A Practical Guide to Azure AI Gateway",
+  "date": "2026-12-29T18:18:20+00:00",
+  "tags": [
+   "azure"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/selvi-infotech/azure-resource-groups-and-subscriptions-explained-like-youre-5-048d529f3ff1": {
+  "title": "Azure Resource Groups and Subscriptions, Explained Like You’re 5",
+  "date": "2026-12-29T18:00:32+00:00",
+  "tags": [
+   "azure"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@7iju65h645reteer/best-ai-coding-assistants-for-aws-azure-and-terraform-infrastructure-as-code-e7a8bb0a5c92": {
+  "title": "Best AI Coding Assistants for AWS, Azure, and Terraform Infrastructure-as-Code",
+  "date": "2026-12-29T17:08:36+00:00",
+  "tags": [
+   "azure"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@dasarpan67/from-ingress-to-gateway-api-on-aks-choosing-between-application-routing-application-gateway-for-8c29648106cd": {
+  "title": "From Ingress to Gateway API on AKS: Choosing Between Application Routing, Application Gateway for…",
+  "date": "2026-12-29T16:52:30+00:00",
+  "tags": [
+   "azure"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@paulnzube10/containing-a-stolen-laptop-and-hijacked-sessions-across-entra-id-okta-and-aws-b18a0579342b": {
+  "title": "Containing a Stolen Laptop and Hijacked Sessions Across Entra ID, Okta, and AWS",
+  "date": "2026-12-29T16:18:07+00:00",
+  "tags": [
+   "azure"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@ejikeetolue/my-2026-out-of-the-lab-into-the-arena-b7ec35320736": {
+  "title": "My 2026: Out of the Lab, Into the Arena",
+  "date": "2026-12-29T15:10:10+00:00",
+  "tags": [
+   "azure",
+   "cloud-security"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@futurelingit2/forgerock-online-training-a-practical-guide-to-building-an-identity-career-839041c0e12c": {
+  "title": "ForgeRock Online Training: A Practical Guide to Building an Identity Career",
+  "date": "2026-12-29T14:31:23+00:00",
+  "tags": [
+   "azure"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@kulkarnidhananjay89/the-http-error-wasnt-the-problem-my-troubleshooting-approach-was-3cc90118872c": {
+  "title": "The HTTP Error Wasn’t the Problem. My Troubleshooting Approach Was.",
+  "date": "2026-12-29T15:45:48+00:00",
+  "tags": [
+   "cloud-security"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@aviwentluniso/mistral-ai-reports-security-breach-affecting-vibe-coding-workspaces-0e2f2eeece2e": {
+  "title": "Mistral AI Reports Security Breach Affecting Vibe Coding Workspaces",
+  "date": "2026-12-29T15:21:16+00:00",
+  "tags": [
+   "cloud-security"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@vijay.cotocus/easy-ways-to-keep-your-apple-account-safe-966c331f1765": {
+  "title": "Easy Ways to Keep Your Apple Account Safe",
+  "date": "2026-12-29T15:15:22+00:00",
+  "tags": [
+   "cloud-security"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@khushi.trivedi/i-dont-write-go-why-is-a-go-cve-in-my-python-image-2e37728ecbbe": {
+  "title": "I don’t write Go. Why is a Go CVE in my Python image?",
+  "date": "2026-12-29T18:29:19+00:00",
+  "tags": [
+   "devsecops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@mary.abass/why-your-kubernetes-pod-wont-start-a-troubleshooting-guide-2157625a35f5": {
+  "title": "Why Your Kubernetes Pod Won’t Start: A Troubleshooting Guide",
+  "date": "2026-12-29T15:01:03+00:00",
+  "tags": [
+   "devsecops"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@andrii.khomenko_35129/one-package-two-versions-which-one-is-vulnerable-76cebeffddd7": {
+  "title": "One Package, Two Versions: Which One Is Vulnerable?",
+  "date": "2026-12-29T14:10:33+00:00",
+  "tags": [
+   "devsecops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@ananya.verma9815/authentic-leadership-through-self-discovery-15c8114d0e5e": {
+  "title": "Authentic Leadership Through Self-Discovery",
+  "date": "2026-12-29T12:05:04+00:00",
+  "tags": [
+   "iam"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@rh.vieira/meet-vterminal-ssh-remote-desktop-and-kubernetes-in-one-window-with-an-ai-that-asks-first-86035940defc": {
+  "title": "Meet VTerminal: SSH, Remote Desktop and Kubernetes in One Window, With an AI That Asks First",
+  "date": "2026-12-29T19:10:39+00:00",
+  "tags": [
+   "devops",
+   "kubernetes"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@mcpdesk/connect-your-ai-to-all-your-devices-and-servers-even-inside-virtual-machines-874d8cbacf2f": {
+  "title": "Connect your AI to all your devices and servers, even inside virtual machines",
+  "date": "2026-12-29T19:02:54+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@eftech93/three-bazel-optimizations-i-measured-and-didnt-build-and-the-one-test-i-split-d61595fbe333": {
+  "title": "Three Bazel optimizations I measured and didn’t build, and the one test I split",
+  "date": "2026-12-29T19:01:02+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@replytopramods.aws/honest-load-testing-ec8af7a873ad": {
+  "title": "Honest Load Testing",
+  "date": "2026-12-29T18:57:49+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@gadohost/zero-downtime-next-js-15-production-architecture-atomic-builds-http-2-edge-managed-databases-d971d760fb94": {
+  "title": "Zero-Downtime Next.js 15 Production Architecture: Atomic Builds, HTTP/2 Edge & Managed Databases",
+  "date": "2026-12-29T18:37:01+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@mxj007/the-month-attackers-stopped-phishing-developers-and-started-instructing-their-agents-e79b908d1bf2": {
+  "title": "The Month Attackers Stopped Phishing Developers and Started Instructing Their Agents",
+  "date": "2026-12-29T18:16:59+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@carvajaldaniel699/dns-cutover-when-can-you-shut-down-the-old-server-f29ce6815244": {
+  "title": "DNS Cutover: When Can You Shut Down the Old Server?",
+  "date": "2026-12-29T18:07:59+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@sergefabiano/every-night-my-ai-improves-itself-and-the-product-it-builds-265a9bb0ab9d": {
+  "title": "Every Night, My AI Improves Itself and the Product It Builds",
+  "date": "2026-12-29T18:05:24+00:00",
+  "tags": [
+   "devops"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://runaker.medium.com/the-silent-rack-part-34-four-hundred-thousand-ghosts-and-a-coder-that-scored-zero-58afbe3be132": {
+  "title": "The Silent Rack, Part 34: Four Hundred Thousand Ghosts and a Coder That Scored Zero",
+  "date": "2026-12-29T18:34:40+00:00",
+  "tags": [
+   "kubernetes"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@prakhar25789/system-design-storing-half-a-billion-small-files-every-day-407f8d02710d": {
+  "title": "System Design: Storing Half a billion Small files every day",
+  "date": "2026-12-29T17:48:54+00:00",
+  "tags": [
+   "kubernetes"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://zenmesh.medium.com/the-configmaps-that-outlive-their-jobs-943b59e3466e": {
+  "title": "The ConfigMaps That Outlive Their Jobs",
+  "date": "2026-12-29T17:37:15+00:00",
+  "tags": [
+   "kubernetes"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@vishakarajapaksha97/openriti-formerly-openchoreo-a-platform-that-hides-kubernetes-without-hiding-it-7701fae39557": {
+  "title": "OpenRiti, formerly OpenChoreo: a platform that hides Kubernetes without hiding it",
+  "date": "2026-12-29T17:34:13+00:00",
+  "tags": [
+   "kubernetes"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@luckydooda0419/i-locked-down-kubernetes-pod-traffic-and-broke-dns-a1df7c0f2b5b": {
+  "title": "I Locked Down Kubernetes Pod Traffic — and Broke DNS",
+  "date": "2026-12-29T17:18:21+00:00",
+  "tags": [
+   "kubernetes",
+   "sre"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@ericjalal.fi/your-namespaces-are-not-walls-i-drew-my-cluster-in-3d-to-check-bd80033a7ea6": {
+  "title": "Your namespaces are not walls. I drew my cluster in 3D to check",
+  "date": "2026-12-29T17:01:26+00:00",
+  "tags": [
+   "kubernetes"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://blog.dataengineerthings.org/five-data-platform-decisions-teams-regret-going-into-2027-572a94ef12aa": {
+  "title": "Five Data Platform Decisions Teams Regret Going Into 2027",
+  "date": "2026-12-29T17:56:32+00:00",
+  "tags": [
+   "terraform"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@rajagup05/bringing-existing-gcp-infrastructure-under-terraform-import-remote-state-vpc-vm-migration-d2c404455563": {
+  "title": "Bringing Existing GCP Infrastructure Under Terraform: Import, Remote State, VPC & VM Migration",
+  "date": "2026-12-29T15:17:53+00:00",
+  "tags": [
+   "terraform"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/engineering-playbook/terraform-interview-questions-senior-engineers-9abdc7a82e35": {
+  "title": "30 Terraform Interview Questions for Engineers Who Have Never Read Their Own Plan Output",
+  "date": "2026-12-29T14:37:59+00:00",
+  "tags": [
+   "terraform"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@amareswer/terraform-moved-block-vs-state-mv-rename-safely-8d2956736cb9": {
+  "title": "Terraform Moved Block vs state mv: Rename Safely",
+  "date": "2026-12-29T13:29:25+00:00",
+  "tags": [
+   "terraform"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@winnovative/a-pdf-service-in-a-container-html-in-pdf-out-3f9163d567cd": {
+  "title": "A PDF service in a container: HTML in, PDF out",
+  "date": "2026-12-29T19:06:38+00:00",
+  "tags": [
+   "docker"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@iamdaanial/self-host-zitadel-behind-a-reverse-proxy-f9331d4296fc": {
+  "title": "Self-Host ZITADEL Behind a Reverse Proxy",
+  "date": "2026-12-29T17:11:11+00:00",
+  "tags": [
+   "docker"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@khansaad92211/build-me-a-container-without-docker-a-linux-interview-explained-ed7ae53bc692": {
+  "title": "“Build Me a Container Without Docker”: A Linux Interview, Explained",
+  "date": "2026-12-29T16:17:29+00:00",
+  "tags": [
+   "docker"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@cybersecplayground/docker-for-hackers-installing-docker-on-windows-part-2-c87cdd47fee9": {
+  "title": "Docker For Hackers — Installing Docker on Windows — Part 2",
+  "date": "2026-12-29T15:41:42+00:00",
+  "tags": [
+   "docker"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@kartik.nvj/what-omegas-sandbox-refuses-before-it-ever-calls-docker-c4474a84453a": {
+  "title": "What Omega’s sandbox refuses before it ever calls Docker",
+  "date": "2026-12-29T15:41:01+00:00",
+  "tags": [
+   "docker"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://biacode.medium.com/adding-tailscale-to-a-container-that-is-already-running-d3993d5e2618": {
+  "title": "Adding Tailscale to a container that is already running",
+  "date": "2026-12-29T15:09:18+00:00",
+  "tags": [
+   "docker"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/opscrew/deploy-a-docker-compose-app-to-hetzner-with-github-actions-eb402548e661": {
+  "title": "Deploy a Docker Compose app to Hetzner with GitHub Actions",
+  "date": "2026-12-29T14:01:03+00:00",
+  "tags": [
+   "docker"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@kefdes21/the-genesis-of-all-docker-images-scratch-image-080d27de5f9f": {
+  "title": "The Genesis of all Docker images: SCRATCH image",
+  "date": "2026-12-29T13:58:40+00:00",
+  "tags": [
+   "docker"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
+ },
+ "https://medium.com/@axvi.dev/traefik-logged-a-500-my-app-never-sent-01d4c0a6ba8e": {
+  "title": "Traefik Logged a 500 My App Never Sent",
+  "date": "2026-12-29T13:29:18+00:00",
+  "tags": [
+   "docker"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@kulveer.singh/databricks-asset-bundles-infrastructure-as-code-done-right-4cc2e5751027": {
+  "title": "Databricks Asset Bundles: Infrastructure as Code Done Right",
+  "date": "2026-12-29T14:31:02+00:00",
+  "tags": [
+   "ci-cd"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/@yashrajkamble7727/why-ci-cd-matters-in-frontend-development-in-the-ai-era-0ef4771d661b": {
+  "title": "Why CI/CD Matters in Frontend Development in the AI Era",
+  "date": "2026-12-29T14:05:37+00:00",
+  "tags": [
+   "ci-cd"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/engineering-playbook/linux-production-debugging-interview-questions-d8399e730a26": {
+  "title": "30 Linux Production Debugging Interview Questions for Engineers Who Only Know top",
+  "date": "2026-12-29T15:45:01+00:00",
+  "tags": [
+   "sre"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/devops-weekly-update/nginx-502-bad-gateway-fix-it-step-by-step-in-2027-6e010ec0e145": {
+  "title": "Nginx 502 Bad Gateway? Fix It Step by Step in 2027",
+  "date": "2026-12-29T14:11:44+00:00",
+  "tags": [
+   "sre"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://medium.com/reliability-engineering/incident-severity-levels-3e5f0061bed7": {
+  "title": "Incident Severity Levels: SEV1 to SEV5, With Thresholds",
+  "date": "2026-12-29T13:17:43+00:00",
+  "tags": [
+   "sre"
+  ],
+  "cat": "community",
+  "sent": true,
+  "sent_to": []
+ },
+ "https://poojabolla.medium.com/kubernetes-troubleshooting-interview-questions-9-production-scenarios-with-real-kubectl-output-0e87e5abbf57": {
+  "title": "Kubernetes Troubleshooting Interview Questions: 9 Production Scenarios With Real kubectl Output",
+  "date": "2026-12-29T13:01:04+00:00",
+  "tags": [
+   "sre"
+  ],
+  "cat": "community",
+  "sent": false,
+  "sent_to": [
+   "ac855f3e9de953cf",
+   "f6a3372154e7096e",
+   "a76684e28c6fa2eb",
+   "a01371de34a1df32",
+   "3540ad5b51cb445e",
+   "bb67d64d0c24fee9",
+   "877f8feaf09310bb",
+   "0261bf68dd8a70d6",
+   "a9d54de2cbe55f2d",
+   "4a064fb74565bef6",
+   "7cffc73c6efccf78",
+   "f22e10c02a07f355",
+   "67a8293e59288fb4",
+   "c0faf40cafbb3578",
+   "f817916d26926a30",
+   "c9553a9a953717b4",
+   "e50895c01eed0894",
+   "85c98358b9d7135c",
+   "660c2859d1eec6b9",
+   "03476a901640bc10",
+   "930b6c3a9cbe3be6"
+  ]
  }
 }
