@@ -1,18 +1,63 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2027-01-01 00:01 UTC · 8095 posts from the last 30 days_
+_Last updated: 2027-01-01 04:51 UTC · 8131 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
 
 ## 2027-01-01
 
+- ✍️ [1,386 pull requests in a month: how our software factory works](https://dev.to/dmitryrechkin/1386-pull-requests-in-a-month-how-our-software-factory-works-2306) · `dev.to devops`
+- ✍️ [your tests failed at 2am. let AWS read the logs](https://medium.com/@bhargavprince51/your-tests-failed-at-2am-let-aws-read-the-logs-64f4d63e48a1) · `aws`
+- ✍️ [Thanos vs Mimir vs VictoriaMetrics: Choosing Long-Term Storage for Prometheus](https://medium.com/devops-ai-decoded/thanos-vs-mimir-vs-victoriametrics-choosing-long-term-storage-for-prometheus-9d815a6f73fc) · `devops`
+- ✍️ [5 Best MobaXterm Alternatives for Linux in 2027 (Compared)](https://ajaypatel9016.medium.com/5-best-mobaxterm-alternatives-for-linux-in-2027-compared-4113c43176aa) · `devops`
+- ✍️ [From 1st Jan 2027 , Is Not the Year to Learn More DevOps Tools.](https://medium.com/@PanchalDhairya16/from-1st-jan-2027-is-not-the-year-to-learn-more-devops-tools-79ae1a00b24e) · `devops` `kubernetes`
+- ✍️ [Post-quantum TLS: what is already on by default and what you still have to check](https://dev.to/witscode/post-quantum-tls-what-is-already-on-by-default-and-what-you-still-have-to-check-4em6) · `dev.to devops`
+- ✍️ [MonkeyAI: A New Group Member and the Model That Doesn't Appear](https://dev.to/victoribrahim892/monkeyai-a-new-group-member-and-the-model-that-doesnt-appear-3d32) · `dev.to devops`
+- ✍️ [Creating a MonkeyAI Member Is Not a Model Grant: One Onboarding Task](https://dev.to/zainabkhalil164/creating-a-monkeyai-member-is-not-a-model-grant-one-onboarding-task-1hc8) · `dev.to devops`
+- ✍️ [Docker “No Space Left on Device”? Fix It in 2027 (Complete Troubleshooting Guide)](https://medium.com/devops-weekly-update/docker-no-space-left-on-device-fix-it-in-2027-complete-troubleshooting-guide-cf086255e703) · `devops` `docker` `sre`
+- ✍️ [Cutting One Audience Off a Shared Model Record Without Disabling It](https://dev.to/lucasbrown94/cutting-one-audience-off-a-shared-model-record-without-disabling-it-cbp) · `dev.to devops`
+- ✍️ [Deploying Autonomous AI Agents in Enterprise Workflows Without Security Leaks](https://dev.to/nikhilgaria/deploying-autonomous-ai-agents-in-enterprise-workflows-without-security-leaks-20pe) · `dev.to devops`
+- ✍️ [From Freqtrade & TradingAgents to a 24/7 Unattended Live Bot: 5 Production Pitfalls Nobody Tells You About](https://dev.to/v_cezz/from-freqtrade-tradingagents-to-a-247-unattended-live-bot-5-production-pitfalls-nobody-tells-4k2i) · `dev.to devops`
+- ✍️ [Linux 7.0 Memory Tuning on a 16GB Host: Native zswap Over zram, GGUF Cache Eviction, Smart KSM Traps & a 4-Tier OOM Ladder](https://dev.to/fengfuwan/linux-70-memory-tuning-on-a-16gb-host-native-zswap-over-zram-gguf-cache-eviction-smart-ksm-5256) · `dev.to devops`
+- ✍️ [Model Access Audit: Covered, Uncovered, or Undetermined](https://dev.to/codepy_1473/model-access-audit-covered-uncovered-or-undetermined-24m7) · `dev.to devops`
+- ✍️ [Moving a Member Between Groups? Check Direct Model Grants First](https://dev.to/github_7727/moving-a-member-between-groups-check-direct-model-grants-first-e5n) · `dev.to devops`
+- ✍️ [Decoding AWS Certified Generative AI Developer Pro exam patterns — Part 7: Documents, audio, and…](https://raji-krishnamoorthy.medium.com/decoding-aws-certified-generative-ai-developer-pro-exam-patterns-part-7-documents-audio-and-ed45b1eb2e4c) · `aws`
+- ✍️ [One ID, Two Audiences: Audit MonkeyAI Model Grants by Field](https://dev.to/datacpp_8185/one-id-two-audiences-audit-monkeyai-model-grants-by-field-1i0h) · `dev.to devops`
+- ✍️ [A Practical External Attack-Surface Check: DNS, TLS, Headers, and Open Ports](https://dev.to/devyjones/a-practical-external-attack-surface-check-dns-tls-headers-and-open-ports-1b99) · `dev.to devops`
+- ✍️ [Alerts worth waking up for](https://agarwalvivek29.medium.com/alerts-worth-waking-up-for-e56b0f4fce11) · `devops`
+- ✍️ [CI Is Red. Stop Reading the Log From the Top.](https://medium.com/@saitodesu/ci-is-red-stop-reading-the-log-from-the-top-9874d78c6e59) · `ci-cd`
+- ✍️ [Decoding AWS Certified Generative AI Developer Pro exam patterns — Part 6: Who can call what, from…](https://raji-krishnamoorthy.medium.com/decoding-aws-certified-generative-ai-developer-pro-exam-patterns-part-6-who-can-call-what-from-9d5cf82a328f) · `aws`
+- ✍️ [Mac System Data Taking 50–200 GB? How to Audit and Safely Reclaim Space](https://medium.com/@yakwu/mac-system-data-taking-50-200-gb-how-to-audit-and-safely-reclaim-space-bc29edc2e72a) · `docker`
+- ✍️ [100 Day TLS Certificates Start March 15, 2027 The DevOps Playbook](https://medium.com/@krishnafattepurkar/100-day-tls-certificates-start-march-15-2027-the-devops-playbook-e004a5b0484e) · `aws` `devops` `kubernetes`
+- ✍️ [Beyond Device Discovery: Building Peer-to-Peer Sync for a Local-First App](https://dev.to/shimeng_wang/beyond-device-discovery-building-peer-to-peer-sync-for-a-local-first-app-3d6f) · `dev.to cloud`
+- ✍️ [Laravel Production Checklist: 19 Things to Check Before You Deploy](https://medium.com/@itxshakil/laravel-production-checklist-19-things-to-check-before-you-deploy-1d4aa80b6bb3) · `devops`
+- ✍️ [Building a Reliable Website Monitoring System With Python: From HTTP Checks to Automated Alerts](https://medium.com/@komalbaparmar007/building-a-reliable-website-monitoring-system-with-python-from-http-checks-to-automated-alerts-3074764f80cc) · `devops`
+- ✍️ [Cilium eBPF vs. Istio Service Mesh: Kubernetes Network Latency & mTLS Benchmarks](https://dev.to/hostingpodium/cilium-ebpf-vs-istio-service-mesh-kubernetes-network-latency-mtls-benchmarks-bc6) · `dev.to cloud`
+- ✍️ [Feast Deployment on Kubernetes](https://blog.devgenius.io/feast-deployment-on-kubernetes-a8eedb16ec16) · `kubernetes`
+- ✍️ [it’s jan 1, 12:15 am in india. utc still thinks it’s last year.](https://whodeven.medium.com/its-jan-1-12-15-am-in-india-utc-still-thinks-it-s-last-year-166d0745be20) · `devops`
+- ✍️ [How I Passed the Certified Kubernetes Administrator (CKA) Exam on My First Attempt](https://medium.com/@avinashbabu/how-i-passed-the-certified-kubernetes-administrator-cka-exam-on-my-first-attempt-47e28b505059) · `devops` `kubernetes`
+- ✍️ [When Agents Take Control: Cloud Security and Zero Trust for Multi-Agent Systems](https://medium.com/@adolfcg/when-agents-take-control-cloud-security-and-zero-trust-for-multi-agent-systems-209c41e80f74) · `cloud-security`
+- ✍️ [Microsoft Azure Administrator (AZ-104) Study Roadmap: Domain Weights, Core Tables & 4-Week Plan](https://dev.to/certatlas/microsoft-azure-administrator-az-104-study-roadmap-domain-weights-core-tables-4-week-plan-501h) · `dev.to cloud`
+- ✍️ [Production Incident #008: The Alarm Fired. Nobody Was Notified.](https://medium.com/@abdullahbinaminmeo/production-incident-008-the-alarm-fired-nobody-was-notified-35407ef73a19) · `aws` `sre`
+- ✍️ [Happy New Year 2027 from AWS Student Builder Group KLH / Learn AWS Cloud, Build & Ship in Hyderabad](https://dev.to/aws_sbg_klh/happy-new-year-2027-aws-sbg-klh-422i) · `dev.to cloud`
+- ✍️ [AWS China vs Global: Measured Partition Gaps Across 66 Services](https://dev.to/chinaready/aws-china-vs-global-measured-partition-gaps-across-66-services-5a4g) · `dev.to cloud`
+- ✍️ [Secrets Management: From .env Files to HashiCorp Vault](https://medium.com/@erwindev/secrets-management-from-env-files-to-hashicorp-vault-0a863b39086a) · `cloud-security` `devsecops`
+- ✍️ [AI-Native Cloud Infrastructure: Why Railway Is Winning the Speed War Against AWS](https://dev.to/metechtech/ai-native-cloud-infrastructure-why-railway-is-winning-the-speed-war-against-aws-252i) · `dev.to cloud`
+- ✍️ [An AI Agent Deleted Production in Nine Seconds. Could It Happen to You?](https://medium.com/@nebinfra/an-ai-agent-deleted-production-in-nine-seconds-could-it-happen-to-you-79428d8c1008) · `aws`
+- ✍️ [45 Official Docker Tags Lack the glibc Root Fix. Seven Failed a Harmless Setuid Check](https://arnab-k.medium.com/45-official-docker-tags-lack-the-glibc-root-fix-seven-failed-a-harmless-setuid-check-a6847fd93cc2) · `docker`
+- ✍️ [How I Built an AWS App Without Spending a Penny — CloudWatch](https://medium.com/@Abhiek187/how-i-built-an-aws-app-without-spending-a-penny-cloudwatch-b6b364024e1f) · `aws`
+- ✍️ [Why 60s DNS TTL Never Means 60s Failover: Practical Multi-Region Drill Boundaries](https://dev.to/kanta13jp1/why-60s-dns-ttl-never-means-60s-failover-practical-multi-region-drill-boundaries-3lif) · `dev.to cloud`
+- ✍️ [Upload Images to S3 or Cloudinary from NestJS with Presigned URLs](https://medium.com/@onivictor/upload-images-to-s3-or-cloudinary-from-nestjs-with-presigned-urls-dc5dcc3a97a0) · `aws`
+- ✍️ [Why unblended and amortized costs tell different stories](https://dev.to/reliableandlean/why-unblended-and-amortized-costs-tell-different-stories-2hac) · `dev.to cloud`
+- ✍️ [How We Automated Testing for an Air-Gapped Kubernetes Platform](https://itnext.io/how-we-automated-testing-for-an-air-gapped-kubernetes-platform-59a4ba4c8736) · `kubernetes`
 - 🚨 [Maintenance: EWR (Newark) on 2027-01-06](https://www.cloudflarestatus.com/incidents/9jk80y2dl40p) · `Cloudflare Status`
 - 🚨 [Maintenance: EWR (Newark) on 2027-01-08](https://www.cloudflarestatus.com/incidents/dxrdlnkbf4hy) · `Cloudflare Status`
 
 ## 2026-12-31
 
 - ✍️ [Agents made my next product nearly free to build. Running it is another story](https://dev.to/orbytlabs/agents-made-my-next-product-nearly-free-to-build-running-it-is-another-story-59ld) · `dev.to devops`
+- ✍️ [Pipelines and Products. And “Security” ??](https://aakashmudigonda.medium.com/pipelines-and-products-and-security-600f1ba80c7c) · `devsecops`
 - ✍️ [My deploy gate said GO when it had checked nothing](https://dev.to/mumernadeem/my-deploy-gate-said-go-when-it-had-checked-nothing-2ka3) · `dev.to devops`
 - ✍️ [When a Request Crosses Five Microservices, How Do You Find the Slow One?](https://medium.com/@shinjaehyun2018/when-a-request-crosses-five-microservices-how-do-you-find-the-slow-one-50cbb9237c44) · `devops`
 - ✍️ [Why WordPress Transactional Mail Fails After Cloud Migration (and the Dual-Track DNS Fix)](https://dev.to/slivenred/why-wordpress-transactional-mail-fails-after-cloud-migration-and-the-dual-track-dns-fix-2008) · `dev.to devops`
@@ -66,6 +111,7 @@ _Last updated: 2027-01-01 00:01 UTC · 8095 posts from the last 30 days_
 - ✍️ [How to Keep AI Agent Code Away From PHI: 3 Sandbox Isolation Levels and a 5-Day Pilot Plan](https://medium.com/@nicholasthoni/how-to-keep-ai-agent-code-away-from-phi-3-sandbox-isolation-levels-and-a-5-day-pilot-plan-328524794f6d) · `cloud-security` `devops` `kubernetes`
 - ✍️ [Learn AWS Cloud. Build Together. — AWS SBG KLH Website Is Live 🚀](https://dev.to/aws_sbg_klh/learn-aws-cloud-build-together-aws-sbg-klh-website-is-live-11hl) · `dev.to cloud`
 - ✍️ [My server was busy with nobody on it. The cause was my own loop](https://dev.to/manav_saliya/my-server-was-busy-with-nobody-on-it-the-cause-was-my-own-loop-5ge7) · `dev.to devops`
+- 🛠 [Kubernetes v1.38: Reporting Node Drain Progress](https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/) · `Kubernetes`
 - ✍️ [Six docker-compose.yml defaults to fix before you deploy to a VPS](https://dev.to/zabin_aldawsari/six-docker-composeyml-defaults-to-fix-before-you-deploy-to-a-vps-4kkj) · `dev.to devops`
 - ✍️ [Where software costs a company money, and what Azu changes](https://dev.to/eliasjpr/where-software-costs-a-company-money-and-what-azu-changes-1fh8) · `dev.to devops`
 - ✍️ [Hub & Spoke Multi-Cluster GitOps with FluxCD & EKS](https://medium.com/@satyamsareen007/hub-spoke-multi-cluster-gitops-with-fluxcd-eks-148b0ed215fe) · `kubernetes` `terraform`
@@ -8194,13 +8240,3 @@ For two weeks, nobody was…](https://medium.com/@mishfahkhan692/no-human-at-the
 - ✍️ [Production EKS Cluster Architecture on AWS](https://medium.com/@vaikuntaraojagalingi/production-eks-cluster-architecture-on-aws-d800f5c86e08) · `kubernetes`
 - ✍️ [See It, Classify It, Secure It: A Practical Guide to Cloud Data Discovery](https://medium.com/fasoo-global/see-it-classify-it-secure-it-a-practical-guide-to-cloud-data-discovery-0153cd33a50a) · `cloud-security`
 - ✍️ [Next.js Hot Reload Not Working in Docker? I Tested 8 Setups](https://medium.com/@mezzexmaz/next-js-hot-reload-not-working-in-docker-i-tested-8-setups-7d05e3946fd1) · `docker`
-- ✍️ [Measure Twice, Apply Once: Why I Never Run “terraform apply” Without Reading the Plan](https://medium.com/@harshdharmawat/measure-twice-apply-once-why-i-never-run-terraform-apply-without-reading-the-plan-ecc91cbe58d6) · `terraform`
-- ✍️ [Spirituality : the Antidote to Loneliness](https://arkaleadership.medium.com/spirituality-the-antidote-to-loneliness-07b356a6f734) · `iam`
-- ✍️ [AI agents write code faster than humans ever could. So why does it still take so long to ship?](https://thenewstack.io/engineers-become-process-engineers/) · `The New Stack`
-- ✍️ [AKS Left Running Overnight Is Burning Your Budget: A Practical Azure Cost Control Playbook](https://medium.com/@harshpardhi477/aks-left-running-overnight-is-burning-your-budget-a-practical-azure-cost-control-playbook-6f8030b8a261) · `azure`
-- ✍️ [Software supply chain security: why sign artifacts, addressing tampering, image swapping in the…](https://medium.com/@gabrielmirandaxl109/software-supply-chain-security-why-sign-artifacts-addressing-tampering-image-swapping-in-the-e704e8d1aeca) · `devsecops`
-- ✍️ [Your AI Coding Agent’s Deny Rules Don’t Stop Its Scripts](https://shublaisengwa.medium.com/your-ai-coding-agents-deny-rules-don-t-stop-its-scripts-92816f06a60a) · `devsecops`
-- ✍️ [Declarative deployments for Google Cloud Dataflow streaming jobs](https://medium.com/@bhisevishal/declarative-deployments-for-google-cloud-dataflow-streaming-jobs-b7ca7187e6a0) · `google-cloud-platform`
-- ✍️ [DevOPs 101 in the AI Era: You Don’t Need a Supercomputer, Just a Laptop and Curiosity](https://medium.com/@sumitsony/devops-101-in-the-ai-era-you-dont-need-a-supercomputer-just-a-laptop-and-curiosity-3f381ba6326f) · `docker`
-- ✍️ [How Multi-Region Conductor Works — Part 2](https://medium.com/orkes/how-multi-region-conductor-works-part-2-d8cc52d169d4) · `sre`
-- ✍️ [Autonomy Is a Ladder. Most Teams Start at the Top.](https://dantorbz.medium.com/autonomy-is-a-ladder-most-teams-start-at-the-top-51d83d4b9f1e) · `sre`
