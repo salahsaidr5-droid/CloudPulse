@@ -1,9 +1,41 @@
 # Cloud / DevOps / Cloud Security Updates
 
-_Last updated: 2027-01-02 00:01 UTC · 8071 posts from the last 30 days_
+_Last updated: 2027-01-02 04:20 UTC · 8098 posts from the last 30 days_
 
 🚨 status · ☁️ cloud providers (AWS, Google Cloud, Azure) · 🛠 tools · ✍️ community
 
+
+## 2027-01-02
+
+- ✍️ [MuleSoft Vibes 2.0: Plan Mode, Global Rules, MCP Grounding & 8 Pitfalls Before Upgrading](https://dev.to/niranjan_potter/mulesoft-vibes-20-plan-mode-global-rules-mcp-grounding-8-pitfalls-before-upgrading-3o85) · `dev.to devops`
+- ✍️ [SaaSNext Remote MCP vs DIY DevOps: 38+ Tools Guide 2027](https://dev.to/deepak_bagada_f7dd47d64ee/saasnext-remote-mcp-vs-diy-devops-38-tools-guide-2027-aj0) · `dev.to devops`
+- ✍️ [Leaving VMware in 2027? Count What Logs In to vCenter Before You Count the Machines](https://medium.com/@subham11/leaving-vmware-in-2027-count-what-logs-in-to-vcenter-before-you-count-the-machines-0d129b7dc819) · `devops`
+- ✍️ [Who watches the watchers](https://agarwalvivek29.medium.com/who-watches-the-watchers-3f996e467189) · `devops`
+- ✍️ [CILIUM — TOP 20 MNC INTERVIEW QUESTIONS WITH ANSWERS](https://maliwaddevops.medium.com/cilium-top-20-mnc-interview-questions-with-answers-5c4ccc296faa) · `devops`
+- ✍️ [Who can ship while you sleep? Release approval across time zones](https://dev.to/techhub_asia/who-can-ship-while-you-sleep-release-approval-across-time-zones-333b) · `dev.to devops`
+- ✍️ [Rebuilding in Public: Week 1 on AWS (Days 1-7)](https://medium.com/@dowusubekoe/rebuilding-in-public-week-1-on-aws-days-1-7-fd169ebb6b4d) · `aws` `devops` `kubernetes` `terraform`
+- ✍️ [Your skipped tests have birthdays. Most of them are over a month old.](https://dev.to/apitory/your-skipped-tests-have-birthdays-most-of-them-are-over-a-month-old-4dpc) · `dev.to devops`
+- ✍️ [Reversible Customer Invoice Workflows With Named Fillable PDF Form Fields in 2027](https://dev.to/quentinbarrett5281/reversible-customer-invoice-workflows-with-named-fillable-pdf-form-fields-in-2027-o7f) · `dev.to devops`
+- ✍️ [Jan 12 EU Data Act Switching Cutoff, FedRAMP 20x OSCAL Checks, and Q1 2027 Deterministic Audits](https://dev.to/godparticle72774/jan-12-eu-data-act-switching-cutoff-fedramp-20x-oscal-checks-and-q1-2027-deterministic-audits-6hh) · `dev.to devops`
+- ✍️ [I copied 606 posts to another network. The wall was 30 messages an hour.](https://dev.to/mamalubitlal/i-copied-606-posts-to-another-network-the-wall-was-30-messages-an-hour-3g31) · `dev.to devops`
+- ✍️ [47-Day TLS Certificates Are Coming: How to Automate HTTPS Renewal Before March 2027](https://dev.to/sarahvarghese/47-day-tls-certificates-are-coming-how-to-automate-https-renewal-before-march-2027-1ei1) · `dev.to devops`
+- ✍️ [IPv4 CIDR Mental Math: /24 to /30 Without Memorizing Subnet Masks](https://dev.to/secubird/ipv4-cidr-mental-math-24-to-30-without-memorizing-subnet-masks-nal) · `dev.to cloud` `dev.to devops`
+- ✍️ [2027-01-02 Vulnerability Patch Digest: 3 Priority Advisories](https://dev.to/jeff_shin/2027-01-02-vulnerability-patch-digest-3-priority-advisories-1i85) · `dev.to devops`
+- ✍️ [Ansible’s Official Registry Was Hacked. Check This Today](https://medium.com/@jayeshm.2318/ansibles-official-registry-was-hacked-check-this-today-9c284418ab44) · `devops`
+- ✍️ [Introducing RapidfyJS: A Lightweight Backend Framework for Node.js Chapter 7–8](https://kimmylps-99.medium.com/introducing-rapidfyjs-a-lightweight-backend-framework-for-node-js-chapter-7-8-cdeb9df4db8b) · `docker`
+- ✍️ [Docker Log Rotation Not Working: max-size in daemon.json Ignored](https://dev.to/ooyu_a97cfac41c3/docker-log-rotation-not-working-max-size-in-daemonjson-ignored-2a9p) · `dev.to devops`
+- ✍️ [How much does it cost to transcribe 1,000 hours of audio? Whisper on a rented GPU vs Deepgram, AssemblyAI and Groq (Jan 2027)](https://dev.to/yyyysa4/how-much-does-it-cost-to-transcribe-1000-hours-of-audio-whisper-on-a-rented-gpu-vs-deepgram-4p33) · `dev.to cloud`
+- ✍️ [AWS IAM Explained: Users, Groups, Roles and Policies](https://medium.com/@ni8hin/aws-iam-explained-users-groups-roles-and-policies-d91522c91d8d) · `aws` `devops`
+- ✍️ [Choosing a Storage Box in India: Compare Restores as Well as Capacity](https://dev.to/shohost/choosing-a-storage-box-in-india-compare-restores-as-well-as-capacity-2coj) · `dev.to cloud`
+- ✍️ [Learn Kubernetes Administration for CKA v1.37 by Deploying and Troubleshooting One Application](https://dev.to/certatlas/learn-kubernetes-administration-for-cka-v137-by-deploying-and-troubleshooting-one-application-1akg) · `dev.to cloud`
+- ✍️ [Why We Rehearsed Our Open-Source Launch Before Opening the Door — and Caught a Silent Failure](https://medium.com/@oneaiteam/why-we-rehearsed-our-open-source-launch-before-opening-the-door-and-caught-a-silent-failure-f424dff652a6) · `devops`
+- ✍️ [Data Residency in Canada With Failover to a Second Cloud](https://dev.to/noahcontrolplane/data-residency-in-canada-with-failover-to-a-second-cloud-3e24) · `dev.to cloud`
+- ✍️ [The Best Replit Alternatives for Hosting, Compared](https://dev.to/noahcontrolplane/the-best-replit-alternatives-for-hosting-compared-4364) · `dev.to cloud`
+- ✍️ [How to Run an App on Multiple Servers With Automatic Failover](https://dev.to/noahcontrolplane/how-to-run-an-app-on-multiple-servers-with-automatic-failover-2lfl) · `dev.to cloud`
+- ✍️ [Why Cryptomator + OneDrive Breaks Under macOS File Provider (FUSE-T, .c9r Splits & the $1,200 10-Seat Tresorit TCO)](https://dev.to/teraritz/why-cryptomator-onedrive-breaks-under-macos-file-provider-fuse-t-c9r-splits-the-1200-4oh7) · `dev.to cloud`
+- ✍️ [How Can top Show 100% CPU While Linux Load Is Only 0.03?](https://labexio.medium.com/how-can-top-show-100-cpu-while-linux-load-is-only-0-03-2cd0a0501fd1) · `devops`
+- ✍️ [Building a Secure AWS Multi-Account Architecture Using IAM and SCPs](https://medium.com/@sasvaratharasa540/building-a-secure-aws-multi-account-architecture-using-iam-and-scps-b1ef187d8ce9) · `aws` `cloud-security` `devops`
+- ✍️ [Inside My AWS VPC](https://medium.com/@marcxjimenez/inside-my-aws-vpc-ccbbec1816ef) · `aws`
 
 ## 2027-01-01
 
@@ -178,6 +210,7 @@ _Last updated: 2027-01-02 00:01 UTC · 8071 posts from the last 30 days_
 - ✍️ [When a WordPress Caching Plugin Becomes an Attack Vector](https://rakeshkadam.medium.com/when-a-wordpress-caching-plugin-becomes-an-attack-vector-19ace82dba85) · `devsecops`
 - ✍️ [Coming from Azure: let a team create IAM roles without letting it become admin](https://medium.com/@suhaimonline_7054/coming-from-azure-let-a-team-create-iam-roles-without-letting-it-become-admin-5837943c75af) · `azure`
 - ✍️ [Day 3: Building a Network in the Cloud with Terraform](https://medium.com/@sinemayk/day-3-building-a-network-in-the-cloud-with-terraform-ae7a6117292e) · `terraform`
+- ☁️ [Google Cloud: Cloud SQL for MySQL Announcement All Cloud SQL for MySQL 8.0 instances are now enrolled in Cloud SQL extended ](https://docs.cloud.google.com/release-notes#January_01_2027) · `Google Cloud`
 - ✍️ [From Manual RMF to GRC Engineering: How I Built a Cloud-Hosted Cybersecurity Governance Platform](https://medium.com/@n_onwuzu/from-manual-rmf-to-grc-engineering-how-i-built-a-cloud-hosted-cybersecurity-governance-platform-cf3d7e4e7759) · `devsecops`
 - ✍️ [Performance Benchmarking for Customers Before Migrating to Cloud SQL for MySQL](https://medium.com/@jlichauc/performance-benchmarking-for-customers-before-migrating-to-cloud-sql-for-mysql-98c2fba7e65f) · `google-cloud-platform`
 - ✍️ [Build an AWS Landing Zone with Terraform—without AWS: 46 resources, 6 phases, $0](https://medium.com/@patil-vidyasagar/build-an-aws-landing-zone-with-terraform-without-aws-46-resources-6-phases-0-c334e6298e4a) · `terraform`
@@ -7777,6 +7810,7 @@ CVE-2026–142748](https://medium.com/@geetasingh98365/implementing-azure-waf-cu
 - ✍️ [Prologue: Recording in the Dark](https://eng-atwijukire.medium.com/prologue-recording-in-the-dark-b9d87d653242) · `google-cloud-platform`
 - ✍️ [I Wouldn’t Give an AI Agent Production Access on Day One](https://medium.com/@naveedkumbhar/i-wouldnt-give-an-ai-agent-production-access-on-day-one-10532f8e0d35) · `sre`
 - ✍️ [How I Built a Hybrid DevOps Agent with a Local LLM Trained on My Own Data](https://medium.com/@metehantopalhan/how-i-built-a-hybrid-devops-agent-with-a-local-llm-trained-on-my-own-data-e4c9c216a214) · `sre`
+- 🚨 [Scheduled maintenance — DigitalOcean Functions (Sydney / SYD1)](https://status.digitalocean.com/incidents/wm81mrgqxdh6) · `DigitalOcean Status`
 - 🛠 [CRI-O ended support for container-level restore](https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/) · `CNCF`
 - ✍️ [Managing Incus with Python](https://dev.to/kimbofab/managing-incus-with-python-5b58) · `dev.to devops`
 - ✍️ [How to install and configure Fluent Bit using Python](https://dev.to/kimbofab/how-to-install-and-configure-fluent-bit-using-python-5aoe) · `dev.to devops`
@@ -8173,7 +8207,3 @@ For two weeks, nobody was…](https://medium.com/@mishfahkhan692/no-human-at-the
 - ✍️ [Intuition : Your Superpower](https://arkaleadership.medium.com/intuition-your-superpower-df607ff2fc28) · `iam`
 - ✍️ [Build an Evidence-Linked Vulnerability Remediation Verification System With Python](https://medium.com/@reblinecybersec/build-an-evidence-linked-vulnerability-remediation-verification-system-with-python-c664f2e087c3) · `devsecops`
 - ✍️ [Terraform for_each vs count: Which Should You Use?](https://medium.com/devops-ai-decoded/terraform-for-each-vs-count-which-should-you-use-a8dd5941f817) · `terraform`
-- ☁️ [Accelerating the adoption of post-quantum cryptography](https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/) · `AWS`
-- ✍️ [ClickHouse S3Queue, 24.3](https://medium.com/@sjksingh/clickhouse-s3queue-24-3-6a8d865ade6d) · `sre`
-- ✍️ [The File That Wasn’t Due Yet](https://medium.com/@on-call-fieldnotes/the-file-that-wasnt-due-yet-d2afaf0e56e8) · `sre`
-- ✍️ [CUMA 5 MENIT DIJAMIN JACKPOT! Bongkar Akses RTP Thailand Akurat di NEGERI4D Hari Ini!](https://medium.com/@yundanst60/cuma-5-menit-dijamin-jackpot-bongkar-akses-rtp-thailand-akurat-di-negeri4d-hari-ini-693d222b4c16) · `google-cloud-platform`
